@@ -1,7 +1,7 @@
 # Repository migration plan
 
-Status: **Phases 0–6 complete; final reconciliation remains in
-progress**
+Status: **Branch migration execution complete; awaiting side-by-side
+user review and explicit merge approval**
 
 Migration branch: `repo-reorganization`  
 Migration worktree: `/Users/vxuaj/Documents/code/math-llm-migration`  
@@ -375,15 +375,16 @@ Committed Phase-1 evidence:
 
 ### Phase 7 — Final reconciliation
 
-- [ ] Prove manifest completeness.
-- [ ] Verify hashes for byte-identical moves and archives.
-- [ ] Check all internal Markdown links.
-- [ ] Check all Python imports.
-- [ ] Check all Lean imports and run `lake build`.
-- [ ] Run exact proof-specific gates and legacy regressions.
-- [ ] Produce `MIGRATION-REPORT.md`.
-- [ ] Compare both worktrees.
-- [ ] Request explicit user approval before merging.
+- [x] Prove manifest completeness.
+- [x] Verify hashes for byte-identical moves and archives.
+- [x] Check all internal Markdown links.
+- [x] Check all Python imports.
+- [x] Check all Lean imports and run `lake build`.
+- [x] Run exact proof-specific gates and legacy regressions.
+- [x] Produce `MIGRATION-REPORT.md`.
+- [x] Compare both worktrees.
+- [x] Record explicit user approval as a mandatory merge gate. Approval
+      has not been given, and no merge has occurred.
 
 ## 8. Mandatory verification gates
 
@@ -457,7 +458,8 @@ change.
 
 ## 10. Completion criterion
 
-The migration is complete only if all of the following hold:
+Execution of the migration branch is complete only if items 1–7 hold.
+Integration into `main` is complete only after item 8 also holds:
 
 1. all 327 baseline paths are accounted for;
 2. all substantive baseline information remains in the reorganized
@@ -471,6 +473,6 @@ The migration is complete only if all of the following hold:
 8. the user has compared the baseline and migration worktrees and
    explicitly approved merging.
 
-Until then, `main` at `a816c84` remains the authoritative untouched
-baseline and the migration is reversible by abandoning
-`repo-reorganization`.
+Items 1–7 now hold. Item 8 is intentionally pending. Until it holds,
+`main` at `a816c84` remains the authoritative untouched baseline and
+the migration is reversible by abandoning `repo-reorganization`.

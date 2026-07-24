@@ -14,6 +14,7 @@ Start here:
 - [Audit index](audits/README.md)
 - [Historical archive](archive/README.md)
 - [Computational experiments](experiments/README.md)
+- [Zero-loss migration report](MIGRATION-REPORT.md)
 
 The repository separates complete human-readable Markdown proofs, Lean
 formalizations, computational verification, open research, and
