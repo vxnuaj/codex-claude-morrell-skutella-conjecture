@@ -1,0 +1,4 @@
+{"demands": ["5", "5", "2"], "K": 11, "cut_info": {"K": 11, "demands": ["5", "5", "2"], "bS": 0, "lo_in": 12, "cap": 11}, "note": "regenerate flow via t1zig.try_zig"}
+{"demands": ["7", "7", "3"], "K": 15, "cut_info": {"K": 15, "demands": ["7", "7", "3"], "bS": 0, "lo_in": 16, "cap": 15}, "note": "regenerate flow via t1zig.try_zig"}
+{"demands": ["11", "11", "4"], "K": 8, "cut_info": {"K": 8, "demands": ["11", "11", "4"], "bS": 0, "lo_in": 9, "cap": 8}, "note": "regenerate flow via t1zig.try_zig"}
+{"demands": ["13", "13", "5"], "K": 9, "cut_info": {"K": 9, "demands": ["13", "13", "5"], "bS": 0, "lo_in": 10, "cap": 9}, "note": "regenerate flow via t1zig.try_zig"}

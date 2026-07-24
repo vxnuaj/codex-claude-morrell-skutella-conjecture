@@ -1,0 +1,40 @@
+{"name": "prand-s777-4", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "5"], "n_routings": 3, "mode": "fixed", "status": "holds", "t": NaN, "iters": 0, "reason": "safe_routing", "secs": 0.0}
+{"name": "prand-s777-6", "n_nodes": 6, "n_arcs": 7, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 6, "mode": "fixed", "status": "holds", "t": -1.0, "iters": 2, "reason": "", "secs": 0.03}
+{"name": "prand-s777-2", "n_nodes": 6, "n_arcs": 11, "k": 3, "demands": ["4", "6", "9"], "n_routings": 14, "mode": "fixed", "status": "holds", "t": -3.0, "iters": 2, "reason": "", "secs": 0.02}
+{"name": "prand-s777-1", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "5", "6"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -6.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-17", "n_nodes": 4, "n_arcs": 5, "k": 3, "demands": ["1", "2", "3"], "n_routings": 3, "mode": "fixed", "status": "holds", "t": NaN, "iters": 0, "reason": "safe_routing", "secs": 0.0}
+{"name": "prand-s777-19", "n_nodes": 6, "n_arcs": 6, "k": 3, "demands": ["2", "3", "4"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -4.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-20", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["1", "2", "3"], "n_routings": 4, "mode": "fixed", "status": "holds", "t": -3.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-21", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["1", "2", "3"], "n_routings": 3, "mode": "fixed", "status": "holds", "t": -2.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-16", "n_nodes": 7, "n_arcs": 17, "k": 3, "demands": ["4", "6", "9"], "n_routings": 34, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 2, "reason": "", "secs": 0.02}
+{"name": "prand-s777-23", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -2.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-9", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "5"], "n_routings": 6, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 1, "reason": "", "secs": 0.03}
+{"name": "prand-s777-24", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "3", "5"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-10", "n_nodes": 8, "n_arcs": 13, "k": 3, "demands": ["2", "3", "5"], "n_routings": 40, "mode": "fixed", "status": "holds", "t": -1.0, "iters": 2, "reason": "", "secs": 0.03}
+{"name": "prand-s777-22", "n_nodes": 7, "n_arcs": 15, "k": 3, "demands": ["2", "3", "6"], "n_routings": 26, "mode": "fixed", "status": "holds", "t": -2.0, "iters": 1, "reason": "", "secs": 0.01}
+{"name": "prand-s777-27", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "3", "5"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-13", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["2", "3", "6"], "n_routings": 12, "mode": "fixed", "status": "holds", "t": 1e-07, "iters": 3, "reason": "", "secs": 0.08}
+{"name": "prand-s777-25", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["3", "4", "4"], "n_routings": 8, "mode": "fixed", "status": "holds", "t": 1e-07, "iters": 2, "reason": "", "secs": 0.04}
+{"name": "prand-s777-26", "n_nodes": 9, "n_arcs": 15, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 64, "mode": "fixed", "status": "holds", "t": -6.0, "iters": 9, "reason": "", "secs": 1.13}
+{"name": "prand-s777-1", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "5", "6"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -6.0, "iters": 0, "reason": "", "secs": 0.01}
+{"name": "prand-s777-2", "n_nodes": 6, "n_arcs": 11, "k": 3, "demands": ["4", "6", "9"], "n_routings": 14, "mode": "fixed", "status": "holds", "t": -3.0, "iters": 2, "reason": "", "secs": 0.03}
+{"name": "prand-s777-4", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "5"], "n_routings": 3, "mode": "fixed", "status": "holds", "t": NaN, "iters": 0, "reason": "safe_routing", "secs": 0.0}
+{"name": "prand-s777-16", "n_nodes": 7, "n_arcs": 17, "k": 3, "demands": ["4", "6", "9"], "n_routings": 34, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 2, "reason": "", "secs": 0.02}
+{"name": "prand-s777-17", "n_nodes": 4, "n_arcs": 5, "k": 3, "demands": ["1", "2", "3"], "n_routings": 3, "mode": "fixed", "status": "holds", "t": NaN, "iters": 0, "reason": "safe_routing", "secs": 0.0}
+{"name": "prand-s777-19", "n_nodes": 6, "n_arcs": 6, "k": 3, "demands": ["2", "3", "4"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -4.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-20", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["1", "2", "3"], "n_routings": 4, "mode": "fixed", "status": "holds", "t": -3.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-21", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["1", "2", "3"], "n_routings": 3, "mode": "fixed", "status": "holds", "t": -2.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-9", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "5"], "n_routings": 6, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 1, "reason": "", "secs": 0.01}
+{"name": "prand-s777-23", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -2.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-24", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "3", "5"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-22", "n_nodes": 7, "n_arcs": 15, "k": 3, "demands": ["2", "3", "6"], "n_routings": 26, "mode": "fixed", "status": "holds", "t": -2.0, "iters": 1, "reason": "", "secs": 0.01}
+{"name": "prand-s777-6", "n_nodes": 6, "n_arcs": 7, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 6, "mode": "fixed", "status": "holds", "t": -1.0, "iters": 2, "reason": "", "secs": 0.05}
+{"name": "prand-s777-27", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "3", "5"], "n_routings": 2, "mode": "fixed", "status": "holds", "t": -5.0, "iters": 0, "reason": "", "secs": 0.0}
+{"name": "prand-s777-13", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["2", "3", "6"], "n_routings": 12, "mode": "fixed", "status": "holds", "t": 1e-07, "iters": 3, "reason": "", "secs": 0.09}
+{"name": "prand-s777-25", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["3", "4", "4"], "n_routings": 8, "mode": "fixed", "status": "holds", "t": 1e-07, "iters": 2, "reason": "", "secs": 0.07}
+{"name": "prand-s777-10", "n_nodes": 8, "n_arcs": 13, "k": 3, "demands": ["2", "3", "5"], "n_routings": 40, "mode": "fixed", "status": "holds", "t": -1.0, "iters": 2, "reason": "", "secs": 0.02}
+{"name": "prand-s777-26", "n_nodes": 9, "n_arcs": 15, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 64, "mode": "fixed", "status": "holds", "t": -6.0, "iters": 9, "reason": "", "secs": 1.31}
+{"name": "prand-s777-3", "n_nodes": 9, "n_arcs": 24, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 700, "mode": "fixed", "status": "holds", "t": 1e-07, "iters": 11, "reason": "", "secs": 8.72}
+{"name": "prand-s777-28", "n_nodes": 9, "n_arcs": 24, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 2592, "mode": "fixed", "status": "inconclusive", "t": NaN, "iters": 19, "reason": "{'status': 'solver_1', 'message': 'Time limit reached. (HiGHS Status 13: Time limit reached)'}", "secs": 47.41}
+{"name": "prand-s777-7", "n_nodes": 9, "n_arcs": 16, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 704, "mode": "fixed", "status": "inconclusive", "t": NaN, "iters": 29, "reason": "{'status': 'solver_1', 'message': 'Time limit reached. (HiGHS Status 13: Time limit reached)'}", "secs": 53.87}
+{"name": "prand-s777-14", "n_nodes": 8, "n_arcs": 20, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 4864, "mode": "fixed", "status": "inconclusive", "t": NaN, "iters": 31, "reason": "{'status': 'solver_1', 'message': 'Time limit reached. (HiGHS Status 13: Time limit reached)'}", "secs": 66.83}

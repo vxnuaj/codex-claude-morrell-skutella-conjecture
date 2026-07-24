@@ -1,0 +1,25 @@
+[50] rule ok=150 fail=0
+[50] rule ok=150 fail=0
+[50] rule ok=150 fail=0
+[50] rule ok=150 fail=0
+[100] rule ok=300 fail=0
+[100] rule ok=300 fail=0
+[100] rule ok=300 fail=0
+[100] rule ok=300 fail=0
+[150] rule ok=450 fail=0
+[150] rule ok=450 fail=0
+[150] rule ok=450 fail=0
+[150] rule ok=450 fail=0
+[200] rule ok=600 fail=0
+[200] rule ok=600 fail=0
+[200] rule ok=600 fail=0
+[200] rule ok=600 fail=0
+[250] rule ok=750 fail=0
+T5 DONE 250 instances x3: rule succeeded 750, failed 0
+[250] rule ok=750 fail=0
+T5 DONE 250 instances x3: rule succeeded 750, failed 0
+[250] rule ok=750 fail=0
+T5 DONE 250 instances x3: rule succeeded 750, failed 0
+[250] rule ok=750 fail=0
+T5 DONE 250 instances x3: rule succeeded 750, failed 0
+T5_DONE

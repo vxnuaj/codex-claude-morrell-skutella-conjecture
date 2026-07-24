@@ -1,0 +1,183 @@
+{"name": "k2-s21-1", "n_nodes": 5, "n_arcs": 7, "k": 2, "demands": ["2", "3"], "n_routings": 8, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-1", "n_nodes": 5, "n_arcs": 7, "k": 2, "demands": ["2", "3"], "n_routings": 8, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.02}
+{"name": "k2-s21-1", "n_nodes": 5, "n_arcs": 7, "k": 2, "demands": ["2", "3"], "n_routings": 8, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.05}
+{"name": "k2-s21-102", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["2", "3"], "n_routings": 6, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-102", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["2", "3"], "n_routings": 6, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-102", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["2", "3"], "n_routings": 6, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 1, "secs": 0.0}
+{"name": "k2-s21-105", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 12, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-105", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-105", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.06}
+{"name": "k2-s21-128", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-128", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-128", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.05}
+{"name": "k2-s21-130", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 210, "status": "holds", "t": -0.499999999999997, "iters": 19, "secs": 16.1}
+{"name": "k2-s21-130", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 210, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 21, "secs": 28.71}
+{"name": "k2-s21-130", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 210, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 15, "secs": 10.83}
+{"name": "k2-s21-136", "n_nodes": 9, "n_arcs": 21, "k": 2, "demands": ["2", "3"], "n_routings": 68, "status": "holds", "t": -0.4999999999999978, "iters": 5, "secs": 0.21}
+{"name": "k2-s21-136", "n_nodes": 9, "n_arcs": 21, "k": 2, "demands": ["2", "3"], "n_routings": 68, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 9, "secs": 0.64}
+{"name": "k2-s21-136", "n_nodes": 9, "n_arcs": 21, "k": 2, "demands": ["2", "3"], "n_routings": 68, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 7, "secs": 0.46}
+{"name": "k2-s21-14", "n_nodes": 6, "n_arcs": 10, "k": 2, "demands": ["2", "3"], "n_routings": 12, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-14", "n_nodes": 6, "n_arcs": 10, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-14", "n_nodes": 6, "n_arcs": 10, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.06}
+{"name": "k2-s21-147", "n_nodes": 6, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 55, "status": "holds", "t": -0.4999999999999967, "iters": 9, "secs": 1.26}
+{"name": "k2-s21-147", "n_nodes": 6, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 55, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 9, "secs": 1.45}
+{"name": "k2-s21-147", "n_nodes": 6, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 55, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 11, "secs": 1.49}
+{"name": "k2-s21-153", "n_nodes": 7, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 24, "status": "holds", "t": -0.4999999999999991, "iters": 5, "secs": 0.19}
+{"name": "k2-s21-153", "n_nodes": 7, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 24, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 8, "secs": 0.45}
+{"name": "k2-s21-153", "n_nodes": 7, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 24, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 4, "secs": 0.1}
+{"name": "k2-s21-154", "n_nodes": 9, "n_arcs": 25, "k": 2, "demands": ["2", "3"], "n_routings": 252, "status": "holds", "t": -0.4999999999999972, "iters": 14, "secs": 9.16}
+{"name": "k2-s21-154", "n_nodes": 9, "n_arcs": 25, "k": 2, "demands": ["2", "3"], "n_routings": 252, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 21, "secs": 30.11}
+{"name": "k2-s21-154", "n_nodes": 9, "n_arcs": 25, "k": 2, "demands": ["2", "3"], "n_routings": 252, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 18, "secs": 22.76}
+{"name": "k2-s21-158", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-158", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-158", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.06}
+{"name": "k2-s21-160", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 28, "status": "holds", "t": -0.4999999999999885, "iters": 5, "secs": 0.18}
+{"name": "k2-s21-160", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 28, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 8, "secs": 0.9}
+{"name": "k2-s21-160", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 28, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 7, "secs": 0.54}
+{"name": "k2-s21-162", "n_nodes": 9, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 48, "status": "holds", "t": -0.4999999999999984, "iters": 6, "secs": 0.66}
+{"name": "k2-s21-162", "n_nodes": 9, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 48, "mode": "vard-max@0", "status": "holds", "t": 9.971821348451409e-16, "iters": 6, "secs": 0.53}
+{"name": "k2-s21-162", "n_nodes": 9, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 48, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 7, "secs": 0.5}
+{"name": "k2-s21-165", "n_nodes": 7, "n_arcs": 15, "k": 2, "demands": ["2", "3"], "n_routings": 36, "status": "holds", "t": -0.4999999999999935, "iters": 5, "secs": 0.17}
+{"name": "k2-s21-165", "n_nodes": 7, "n_arcs": 15, "k": 2, "demands": ["2", "3"], "n_routings": 36, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.05}
+{"name": "k2-s21-165", "n_nodes": 7, "n_arcs": 15, "k": 2, "demands": ["2", "3"], "n_routings": 36, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 3, "secs": 0.09}
+{"name": "k2-s21-166", "n_nodes": 6, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 10, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-166", "n_nodes": 6, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-166", "n_nodes": 6, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-170", "n_nodes": 7, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 45, "status": "holds", "t": -0.4999999999999878, "iters": 8, "secs": 0.68}
+{"name": "k2-s21-170", "n_nodes": 7, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 45, "mode": "vard-max@0", "status": "holds", "t": 9.408669700213149e-17, "iters": 9, "secs": 1.19}
+{"name": "k2-s21-170", "n_nodes": 7, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 45, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 9, "secs": 0.97}
+{"name": "k2-s21-172", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 21, "status": "holds", "t": -0.49999999999999545, "iters": 3, "secs": 0.11}
+{"name": "k2-s21-172", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 21, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 4, "secs": 0.11}
+{"name": "k2-s21-172", "n_nodes": 5, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 21, "mode": "vard-max@1", "status": "holds", "t": 3.9279690611238e-15, "iters": 3, "secs": 0.05}
+{"name": "k2-s21-173", "n_nodes": 6, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 30, "status": "holds", "t": -0.49999999999999234, "iters": 4, "secs": 0.1}
+{"name": "k2-s21-173", "n_nodes": 6, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 30, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.17}
+{"name": "k2-s21-173", "n_nodes": 6, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 30, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.07}
+{"name": "k2-s21-178", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 18, "status": "holds", "t": -0.49999999999999406, "iters": 4, "secs": 0.13}
+{"name": "k2-s21-178", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 18, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.17}
+{"name": "k2-s21-178", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 18, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.08}
+{"name": "k2-s21-187", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-187", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-187", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.04}
+{"name": "k2-s21-188", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-188", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-188", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.05}
+{"name": "k2-s21-189", "n_nodes": 6, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 88, "status": "holds", "t": -0.49999999999999983, "iters": 12, "secs": 3.43}
+{"name": "k2-s21-189", "n_nodes": 6, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 88, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 12, "secs": 4.08}
+{"name": "k2-s21-189", "n_nodes": 6, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 88, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 14, "secs": 4.41}
+{"name": "k2-s21-190", "n_nodes": 6, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 20, "status": "holds", "t": -0.49999999999999506, "iters": 4, "secs": 0.17}
+{"name": "k2-s21-190", "n_nodes": 6, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 20, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.15}
+{"name": "k2-s21-190", "n_nodes": 6, "n_arcs": 9, "k": 2, "demands": ["2", "3"], "n_routings": 20, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.21}
+{"name": "k2-s21-192", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 56, "status": "holds", "t": -0.4999999999999289, "iters": 5, "secs": 0.25}
+{"name": "k2-s21-192", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 56, "mode": "vard-max@0", "status": "holds", "t": 1.8081407646365778e-16, "iters": 10, "secs": 0.9}
+{"name": "k2-s21-192", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 56, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 8, "secs": 0.44}
+{"name": "k2-s21-196", "n_nodes": 9, "n_arcs": 27, "k": 2, "demands": ["2", "3"], "n_routings": 430, "status": "holds", "t": -0.4999999999999978, "iters": 18, "secs": 15.96}
+{"name": "k2-s21-196", "n_nodes": 9, "n_arcs": 27, "k": 2, "demands": ["2", "3"], "n_routings": 430, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 22, "secs": 26.36}
+{"name": "k2-s21-196", "n_nodes": 9, "n_arcs": 27, "k": 2, "demands": ["2", "3"], "n_routings": 430, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 20, "secs": 23.93}
+{"name": "k2-s21-197", "n_nodes": 10, "n_arcs": 29, "k": 2, "demands": ["2", "3"], "n_routings": 135, "status": "holds", "t": -0.49999999999995803, "iters": 4, "secs": 0.17}
+{"name": "k2-s21-197", "n_nodes": 10, "n_arcs": 29, "k": 2, "demands": ["2", "3"], "n_routings": 135, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 4, "secs": 0.16}
+{"name": "k2-s21-197", "n_nodes": 10, "n_arcs": 29, "k": 2, "demands": ["2", "3"], "n_routings": 135, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.22}
+{"name": "k2-s21-2", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-2", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-2", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.05}
+{"name": "k2-s21-20", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["2", "3"], "n_routings": 56, "status": "holds", "t": -0.49999999999996353, "iters": 4, "secs": 0.19}
+{"name": "k2-s21-20", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["2", "3"], "n_routings": 56, "mode": "vard-max@0", "status": "holds", "t": 2.206691436808511e-14, "iters": 5, "secs": 0.2}
+{"name": "k2-s21-20", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["2", "3"], "n_routings": 56, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.18}
+{"name": "k2-s21-200", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 150, "status": "holds", "t": -0.4999999999999982, "iters": 13, "secs": 8.4}
+{"name": "k2-s21-200", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 150, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 16, "secs": 14.33}
+{"name": "k2-s21-200", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 150, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 14, "secs": 10.04}
+{"name": "k2-s21-203", "n_nodes": 7, "n_arcs": 15, "k": 2, "demands": ["2", "3"], "n_routings": 30, "status": "holds", "t": -0.5, "iters": 3, "secs": 0.03}
+{"name": "k2-s21-203", "n_nodes": 7, "n_arcs": 15, "k": 2, "demands": ["2", "3"], "n_routings": 30, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.03}
+{"name": "k2-s21-203", "n_nodes": 7, "n_arcs": 15, "k": 2, "demands": ["2", "3"], "n_routings": 30, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.05}
+{"name": "k2-s21-204", "n_nodes": 8, "n_arcs": 22, "k": 2, "demands": ["2", "3"], "n_routings": 520, "status": "holds", "t": -0.4999999999999977, "iters": 24, "secs": 52.77}
+{"name": "k2-s21-204", "n_nodes": 8, "n_arcs": 22, "k": 2, "demands": ["2", "3"], "n_routings": 520, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 24, "secs": 105.94}
+{"name": "k2-s21-204", "n_nodes": 8, "n_arcs": 22, "k": 2, "demands": ["2", "3"], "n_routings": 520, "mode": "vard-max@1", "status": "holds", "t": 2.7622407243795404e-14, "iters": 26, "secs": 100.94}
+{"name": "k2-s21-206", "n_nodes": 8, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 592, "status": "inconclusive", "t": NaN, "iters": 15, "secs": 188.29}
+{"name": "k2-s21-206", "n_nodes": 8, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 592, "mode": "vard-max@0", "status": "inconclusive", "t": NaN, "iters": 15, "secs": 186.67}
+{"name": "k2-s21-206", "n_nodes": 8, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 592, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 30, "secs": 207.38}
+{"name": "k2-s21-208", "n_nodes": 6, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 56, "status": "holds", "t": -0.4999999999999988, "iters": 8, "secs": 0.4}
+{"name": "k2-s21-208", "n_nodes": 6, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 56, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 7, "secs": 0.35}
+{"name": "k2-s21-208", "n_nodes": 6, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 56, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 6, "secs": 0.18}
+{"name": "k2-s21-214", "n_nodes": 9, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 1050, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 225.57}
+{"name": "k2-s21-214", "n_nodes": 9, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 1050, "mode": "vard-max@0", "status": "inconclusive", "t": NaN, "iters": 26, "secs": 211.67}
+{"name": "k2-s21-214", "n_nodes": 9, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 1050, "mode": "vard-max@1", "status": "inconclusive", "t": NaN, "iters": 25, "secs": 206.73}
+{"name": "k2-s21-218", "n_nodes": 7, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 48, "status": "holds", "t": -0.4999999999999938, "iters": 8, "secs": 0.84}
+{"name": "k2-s21-218", "n_nodes": 7, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 48, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 7, "secs": 0.98}
+{"name": "k2-s21-218", "n_nodes": 7, "n_arcs": 13, "k": 2, "demands": ["2", "3"], "n_routings": 48, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 7, "secs": 0.7}
+{"name": "k2-s21-220", "n_nodes": 8, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 78, "status": "holds", "t": -0.49999999999999545, "iters": 3, "secs": 0.1}
+{"name": "k2-s21-220", "n_nodes": 8, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 78, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 4, "secs": 0.11}
+{"name": "k2-s21-220", "n_nodes": 8, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 78, "mode": "vard-max@1", "status": "holds", "t": 3.9279690611238e-15, "iters": 3, "secs": 0.05}
+{"name": "k2-s21-222", "n_nodes": 7, "n_arcs": 17, "k": 2, "demands": ["2", "3"], "n_routings": 85, "status": "holds", "t": -0.499999999999985, "iters": 7, "secs": 0.72}
+{"name": "k2-s21-222", "n_nodes": 7, "n_arcs": 17, "k": 2, "demands": ["2", "3"], "n_routings": 85, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 8, "secs": 1.17}
+{"name": "k2-s21-222", "n_nodes": 7, "n_arcs": 17, "k": 2, "demands": ["2", "3"], "n_routings": 85, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 8, "secs": 0.81}
+{"name": "k2-s21-227", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 28, "status": "holds", "t": -0.4999999999999946, "iters": 5, "secs": 0.2}
+{"name": "k2-s21-227", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 28, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 5, "secs": 0.2}
+{"name": "k2-s21-227", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 28, "mode": "vard-max@1", "status": "holds", "t": 6.661338147750939e-15, "iters": 5, "secs": 0.15}
+{"name": "k2-s21-230", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 45, "status": "holds", "t": -0.49999999999996886, "iters": 8, "secs": 0.76}
+{"name": "k2-s21-230", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 45, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 9, "secs": 1.22}
+{"name": "k2-s21-230", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 45, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 10, "secs": 1.35}
+{"name": "k2-s21-234", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 39, "status": "holds", "t": -0.49999999999999967, "iters": 5, "secs": 0.13}
+{"name": "k2-s21-234", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 39, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 6, "secs": 0.3}
+{"name": "k2-s21-234", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 39, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.16}
+{"name": "k2-s21-25", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-25", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-25", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 12, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 4, "secs": 0.11}
+{"name": "k2-s21-26", "n_nodes": 9, "n_arcs": 27, "k": 2, "demands": ["2", "3"], "n_routings": 406, "status": "holds", "t": -0.49999700000000313, "iters": 25, "secs": 312.06}
+{"name": "k2-s21-26", "n_nodes": 9, "n_arcs": 27, "k": 2, "demands": ["2", "3"], "n_routings": 406, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 26, "secs": 220.86}
+{"name": "k2-s21-26", "n_nodes": 9, "n_arcs": 27, "k": 2, "demands": ["2", "3"], "n_routings": 406, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 24, "secs": 160.75}
+{"name": "k2-s21-27", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 75, "status": "holds", "t": -0.49999999999999534, "iters": 5, "secs": 0.28}
+{"name": "k2-s21-27", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 75, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 6, "secs": 0.38}
+{"name": "k2-s21-27", "n_nodes": 7, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 75, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 8, "secs": 1.0}
+{"name": "k2-s21-31", "n_nodes": 8, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 57, "status": "holds", "t": -0.49999999999999967, "iters": 5, "secs": 0.14}
+{"name": "k2-s21-31", "n_nodes": 8, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 57, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.2}
+{"name": "k2-s21-31", "n_nodes": 8, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 57, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.17}
+{"name": "k2-s21-32", "n_nodes": 8, "n_arcs": 17, "k": 2, "demands": ["2", "3"], "n_routings": 68, "status": "holds", "t": -0.49999999999999306, "iters": 3, "secs": 0.11}
+{"name": "k2-s21-32", "n_nodes": 8, "n_arcs": 17, "k": 2, "demands": ["2", "3"], "n_routings": 68, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.26}
+{"name": "k2-s21-32", "n_nodes": 8, "n_arcs": 17, "k": 2, "demands": ["2", "3"], "n_routings": 68, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.36}
+{"name": "k2-s21-34", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 30, "status": "holds", "t": -0.49999999999999667, "iters": 3, "secs": 0.08}
+{"name": "k2-s21-34", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 30, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.11}
+{"name": "k2-s21-34", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 30, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 4, "secs": 0.1}
+{"name": "k2-s21-48", "n_nodes": 6, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 105, "status": "holds", "t": -0.49999999999999467, "iters": 12, "secs": 2.34}
+{"name": "k2-s21-48", "n_nodes": 6, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 105, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 10, "secs": 1.93}
+{"name": "k2-s21-48", "n_nodes": 6, "n_arcs": 14, "k": 2, "demands": ["2", "3"], "n_routings": 105, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 15, "secs": 4.44}
+{"name": "k2-s21-51", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["2", "3"], "n_routings": 80, "status": "holds", "t": -0.49999999999997685, "iters": 6, "secs": 0.34}
+{"name": "k2-s21-51", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["2", "3"], "n_routings": 80, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 10, "secs": 1.21}
+{"name": "k2-s21-51", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["2", "3"], "n_routings": 80, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 8, "secs": 0.93}
+{"name": "k2-s21-54", "n_nodes": 9, "n_arcs": 29, "k": 2, "demands": ["2", "3"], "n_routings": 368, "status": "holds", "t": -0.4999999999999959, "iters": 16, "secs": 15.15}
+{"name": "k2-s21-54", "n_nodes": 9, "n_arcs": 29, "k": 2, "demands": ["2", "3"], "n_routings": 368, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 18, "secs": 15.62}
+{"name": "k2-s21-54", "n_nodes": 9, "n_arcs": 29, "k": 2, "demands": ["2", "3"], "n_routings": 368, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 17, "secs": 17.69}
+{"name": "k2-s21-55", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-55", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-55", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.05}
+{"name": "k2-s21-62", "n_nodes": 7, "n_arcs": 19, "k": 2, "demands": ["2", "3"], "n_routings": 66, "status": "holds", "t": -0.4999999999999935, "iters": 5, "secs": 0.16}
+{"name": "k2-s21-62", "n_nodes": 7, "n_arcs": 19, "k": 2, "demands": ["2", "3"], "n_routings": 66, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.05}
+{"name": "k2-s21-62", "n_nodes": 7, "n_arcs": 19, "k": 2, "demands": ["2", "3"], "n_routings": 66, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 3, "secs": 0.11}
+{"name": "k2-s21-68", "n_nodes": 5, "n_arcs": 6, "k": 2, "demands": ["2", "3"], "n_routings": 6, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-68", "n_nodes": 5, "n_arcs": 6, "k": 2, "demands": ["2", "3"], "n_routings": 6, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-68", "n_nodes": 5, "n_arcs": 6, "k": 2, "demands": ["2", "3"], "n_routings": 6, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.03}
+{"name": "k2-s21-71", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 8, "status": "holds", "t": -0.49999999999999967, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-71", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 8, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.06}
+{"name": "k2-s21-71", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 8, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-75", "n_nodes": 8, "n_arcs": 20, "k": 2, "demands": ["2", "3"], "n_routings": 51, "status": "holds", "t": -0.49999999999999506, "iters": 4, "secs": 0.07}
+{"name": "k2-s21-75", "n_nodes": 8, "n_arcs": 20, "k": 2, "demands": ["2", "3"], "n_routings": 51, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 4, "secs": 0.1}
+{"name": "k2-s21-75", "n_nodes": 8, "n_arcs": 20, "k": 2, "demands": ["2", "3"], "n_routings": 51, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 5, "secs": 0.18}
+{"name": "k2-s21-8", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-8", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "k2-s21-8", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 10, "mode": "vard-max@1", "status": "holds", "t": -0.5, "iters": 4, "secs": 0.04}
+{"name": "k2-s21-88", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 195, "status": "holds", "t": -0.49999999999999734, "iters": 18, "secs": 8.72}
+{"name": "k2-s21-88", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 195, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 16, "secs": 6.95}
+{"name": "k2-s21-88", "n_nodes": 7, "n_arcs": 18, "k": 2, "demands": ["2", "3"], "n_routings": 195, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 17, "secs": 7.04}
+{"name": "k2-s21-9", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 35, "status": "holds", "t": -0.4999999999997927, "iters": 7, "secs": 0.66}
+{"name": "k2-s21-9", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 35, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 5, "secs": 0.4}
+{"name": "k2-s21-9", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 35, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 8, "secs": 0.77}
+{"name": "k2-s21-90", "n_nodes": 6, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 78, "status": "holds", "t": -0.49999999999999495, "iters": 11, "secs": 1.49}
+{"name": "k2-s21-90", "n_nodes": 6, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 78, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 12, "secs": 2.16}
+{"name": "k2-s21-90", "n_nodes": 6, "n_arcs": 12, "k": 2, "demands": ["2", "3"], "n_routings": 78, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 11, "secs": 1.94}
+{"name": "k2-s21-95", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 20, "status": "holds", "t": -0.49999999999999023, "iters": 4, "secs": 0.19}
+{"name": "k2-s21-95", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 20, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.07}
+{"name": "k2-s21-95", "n_nodes": 5, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 20, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 6, "secs": 0.31}
+{"name": "k2-s21-97", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 8, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-97", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 8, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "k2-s21-97", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 8, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "k2-s21-98", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 32, "status": "holds", "t": -0.49999999999999495, "iters": 5, "secs": 0.27}
+{"name": "k2-s21-98", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 32, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 7, "secs": 0.41}
+{"name": "k2-s21-98", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["2", "3"], "n_routings": 32, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 5, "secs": 0.25}

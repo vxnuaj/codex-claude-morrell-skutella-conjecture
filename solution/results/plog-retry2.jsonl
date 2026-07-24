@@ -1,0 +1,59 @@
+{"name": "pk3f-s32-244", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 35.96, "retry": true}
+{"name": "pk3f-s32-101", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 44.45, "retry": true}
+{"name": "pk3f-s32-4", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 49.81, "retry": true}
+{"name": "pk3f-s32-154", "mode": "fixed", "status": "holds", "t": -5.0, "reason": "", "secs": 80.99, "retry": true}
+{"name": "pk3f-s32-496", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 31.75, "retry": true}
+{"name": "pk3f-s32-330", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.518'}", "secs": 131.88, "retry": true}
+{"name": "pk3f-s32-64", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 139.37, "retry": true}
+{"name": "pk3f-s32-408", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 126.0, "retry": true}
+{"name": "pk3f-s32-300", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 11.41'}", "secs": 164.23, "retry": true}
+{"name": "pk3f-s32-363", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 4.341'}", "secs": 144.8, "retry": true}
+{"name": "pk3f-s32-81", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 5'}", "secs": 195.96, "retry": true}
+{"name": "pk3f-s32-605", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 75.27, "retry": true}
+{"name": "pk3f-s32-385", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3.539'}", "secs": 131.65, "retry": true}
+{"name": "pk3f-s32-343", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 5'}", "secs": 215.21, "retry": true}
+{"name": "pk3f-s32-514", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 5.045'}", "secs": 176.41, "retry": true}
+{"name": "pk3f-s32-624", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 7.969'}", "secs": 160.91, "retry": true}
+{"name": "pk3f-s32-510", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6'}", "secs": 277.53, "retry": true}
+{"name": "pk3f-s32-662", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 1'}", "secs": 163.06, "retry": true}
+{"name": "pk3f-s32-476", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 327.96, "retry": true}
+{"name": "pk3f-s32-495", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.492'}", "secs": 335.72, "retry": true}
+{"name": "pk3f-s32-620", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 8'}", "secs": 290.53, "retry": true}
+{"name": "pk3f-s32-434", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 344.85, "retry": true}
+{"name": "pk3f-s32-616", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 5.752'}", "secs": 270.12, "retry": true}
+{"name": "pk3f-s32-754", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 7.319'}", "secs": 8652.41, "retry": true}
+{"name": "pk3f-s32-809", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 8.611'}", "secs": 8633.64, "retry": true}
+{"name": "pk3f-s32-785", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.793'}", "secs": 8564.47, "retry": true}
+{"name": "pk3f-s32-759", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 7.063'}", "secs": 8590.53, "retry": true}
+{"name": "pk3f-s32-665", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 8.891'}", "secs": 8763.27, "retry": true}
+{"name": "pk3f-s32-706", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.482'}", "secs": 8639.2, "retry": true}
+{"name": "pk3f-s32-786", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 5.649'}", "secs": 8628.27, "retry": true}
+{"name": "pk3f-s32-558", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 5.756'}", "secs": 8664.68, "retry": true}
+{"name": "prand-s3-75", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 5.168'}", "secs": 142.8, "retry": true}
+{"name": "prand-s3-125", "mode": "fixed", "status": "holds", "t": -8.0, "reason": "", "secs": 167.97, "retry": true}
+{"name": "prand-s3-168", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 199.48, "retry": true}
+{"name": "prand-s3-45", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 250.3, "retry": true}
+{"name": "prand-s3-156", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 7.83'}", "secs": 260.45, "retry": true}
+{"name": "prand-s3-147", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 290.24, "retry": true}
+{"name": "prand-s3-89", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 309.8, "retry": true}
+{"name": "prand-s3-162", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 315.16, "retry": true}
+{"name": "prand-s3-182", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 189.66, "retry": true}
+{"name": "prand-s3-340", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 33.34, "retry": true}
+{"name": "prand-s3-247", "mode": "fixed", "status": "holds", "t": -14.0, "reason": "", "secs": 52.19, "retry": true}
+{"name": "prand-s3-262", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3.605'}", "secs": 206.01, "retry": true}
+{"name": "prand-s3-186", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.659'}", "secs": 263.4, "retry": true}
+{"name": "prand-s3-122", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.511'}", "secs": 341.85, "retry": true}
+{"name": "prand-s3-265", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3.474'}", "secs": 168.81, "retry": true}
+{"name": "prand-s3-226", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 319.14, "retry": true}
+{"name": "prand-s3-209", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.44'}", "secs": 269.81, "retry": true}
+{"name": "prand-s3-304", "mode": "fixed", "status": "holds", "t": -0.0, "reason": "", "secs": 153.77, "retry": true}
+{"name": "prand-s3-276", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 323.76, "retry": true}
+{"name": "prand-s3-187", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 311.93, "retry": true}
+{"name": "prand-s3-274", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3'}", "secs": 252.25, "retry": true}
+{"name": "prand-s3-376", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.869'}", "secs": 253.28, "retry": true}
+{"name": "prand-s3-551", "mode": "fixed", "status": "holds", "t": -5.0, "reason": "", "secs": 91.07, "retry": true}
+{"name": "prand-s3-367", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 7.227'}", "secs": 192.98, "retry": true}
+{"name": "prand-s3-398", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 12.81'}", "secs": 351.46, "retry": true}
+{"name": "prand-s3-372", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 6.581'}", "secs": 297.21, "retry": true}
+{"name": "prand-s3-488", "mode": "fixed", "status": "holds", "t": -3.0, "reason": "", "secs": 76.99, "retry": true}
+{"name": "prand-s3-361", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "wall_budget", "secs": 307.14, "retry": true}

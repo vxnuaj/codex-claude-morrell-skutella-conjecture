@@ -1,0 +1,7 @@
+[50] evaluated=31 flags=0 worst=0.0000
+[100] evaluated=60 flags=0 worst=0.0000
+[150] evaluated=91 flags=0 worst=0.0000
+[250] evaluated=148 flags=0 worst=0.0000
+[300] evaluated=172 flags=0 worst=0.0000
+A0-ADV DONE 300 instances (172 adversarial flows): flags=0, worst min-expected-damage=0.0000
+A0ADV_DONE

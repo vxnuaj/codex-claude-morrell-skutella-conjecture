@@ -1,0 +1,6 @@
+{"inst": "c4d-s1-33", "A1": 1.0, "n_dmg": 291, "n_c4": 422, "FLAG": true}
+{"inst": "c4d-s1-33", "A1": 1.0000000000000002, "n_dmg": 57, "n_c4": 390, "FLAG": true}
+{"inst": "c4d-s1-33", "A1": 1.0, "n_dmg": 266, "n_c4": 398, "FLAG": true}
+{"inst": "c4d-s1-33", "A1": 1.0, "n_dmg": 138, "n_c4": 416, "FLAG": true}
+{"inst": "c4d-s1-33", "A1": 1.0, "n_dmg": 127, "n_c4": 390, "FLAG": true}
+{"event": "done", "mode": "cert", "evaluated": 343, "worst_A1": 1.0000000000000002, "fully_spanned": 5}

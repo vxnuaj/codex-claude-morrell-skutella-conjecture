@@ -1,0 +1,42 @@
+{"error": "C4 empty", "inst": "a0adv-s5-0", "demands": ["5", "4", "3"]}
+{"error": "lp_infeasible", "n_c4good": 6, "min_damage_over_members": 0, "inst": "a0adv-s5-2", "demands": ["7", "4", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-7", "demands": ["4", "3", "2"]}
+{"error": "lp_infeasible", "n_c4good": 3, "min_damage_over_members": 0, "inst": "a0adv-s5-18", "demands": ["3", "3", "2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-19", "demands": ["5", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-33", "demands": ["7", "5", "2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-38", "demands": ["3", "3", "2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-43", "demands": ["9/2", "7/2", "5/2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-63", "demands": ["3", "3", "2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-65", "demands": ["11/3", "7/3", "5/3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-70", "demands": ["7", "6", "4"]}
+{"error": "C4 empty", "inst": "a0adv-s5-72", "demands": ["7", "6", "4"]}
+{"error": "lp_infeasible", "n_c4good": 3, "min_damage_over_members": 0, "inst": "a0adv-s5-74", "demands": ["3", "3", "2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-98", "demands": ["4", "3", "2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-100", "demands": ["5", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-111", "demands": ["7", "4", "3"]}
+{"error": "lp_infeasible", "n_c4good": 3, "min_damage_over_members": 0, "inst": "a0adv-s5-112", "demands": ["3", "3", "2"]}
+{"error": "C4 empty", "inst": "a0adv-s5-114", "demands": ["11", "7", "5"]}
+{"error": "C4 empty", "inst": "a0adv-s5-119", "demands": ["5", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-129", "demands": ["7", "6", "4"]}
+{"error": "lp_infeasible", "n_c4good": 4, "min_damage_over_members": 0, "inst": "a0adv-s5-131", "demands": ["5", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-139", "demands": ["7", "6", "4"]}
+{"error": "C4 empty", "inst": "a0adv-s5-144", "demands": ["5", "5", "3"]}
+{"error": "lp_infeasible", "n_c4good": 16, "min_damage_over_members": 0, "inst": "a0adv-s5-152", "demands": ["4", "3", "2"]}
+{"error": "lp_infeasible", "n_c4good": 3, "min_damage_over_members": 0, "inst": "a0adv-s5-168", "demands": ["5", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-172", "demands": ["5", "4", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-186", "demands": ["9", "7", "5"]}
+{"error": "lp_infeasible", "n_c4good": 9, "min_damage_over_members": 0, "inst": "a0adv-s5-191", "demands": ["11/3", "7/3", "5/3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-214", "demands": ["5", "4", "3"]}
+{"error": "lp_infeasible", "n_c4good": 6, "min_damage_over_members": 0, "inst": "a0adv-s5-222", "demands": ["9", "7", "5"]}
+{"error": "lp_infeasible", "n_c4good": 3, "min_damage_over_members": 0, "inst": "a0adv-s5-227", "demands": ["5", "4", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-249", "demands": ["9", "7", "5"]}
+{"error": "C4 empty", "inst": "a0adv-s5-257", "demands": ["7", "6", "4"]}
+{"error": "C4 empty", "inst": "a0adv-s5-264", "demands": ["5", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-271", "demands": ["7", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-272", "demands": ["9", "7", "5"]}
+{"error": "C4 empty", "inst": "a0adv-s5-276", "demands": ["5", "5", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-279", "demands": ["7", "6", "4"]}
+{"error": "C4 empty", "inst": "a0adv-s5-287", "demands": ["7", "4", "3"]}
+{"error": "C4 empty", "inst": "a0adv-s5-293", "demands": ["9", "7", "5"]}
+{"error": "C4 empty", "inst": "a0adv-s5-295", "demands": ["7", "5", "3"]}
+{"event": "done", "instances": 300, "evaluated": 172, "flags": 0, "worst": 0.0}

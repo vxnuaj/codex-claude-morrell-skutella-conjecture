@@ -1,0 +1,6 @@
+[20] flows=60 A=60 B=0 F=0
+[40] flows=120 A=120 B=0 F=0
+[60] flows=180 A=180 B=0 F=0
+[80] flows=240 A=240 B=0 F=0
+[100] flows=300 A=300 B=0 F=0
+T6PIPE DONE 100 inst / 300 flows: A=300 B=0 F=0 Z1-active-flows=0 pair-not-zclean=0

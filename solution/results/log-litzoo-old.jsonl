@@ -1,0 +1,57 @@
+{"name": "ms-fig3-2", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["1", "1"], "n_routings": 4, "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "ms-fig3-2", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["1", "1"], "n_routings": 4, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "ms-fig3-2", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["1", "1"], "n_routings": 4, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "ms-fig3-3", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["1", "1", "1"], "n_routings": 8, "status": "holds", "t": -0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-3", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["1", "1", "1"], "n_routings": 8, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-3", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["1", "1", "1"], "n_routings": 8, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-3", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["1", "1", "1"], "n_routings": 8, "mode": "vard-max@2", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-4", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 16, "status": "holds", "t": -0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-4", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 16, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-4", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 16, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-4", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 16, "mode": "vard-max@2", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-4", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 16, "mode": "vard-max@3", "status": "holds", "t": -8.881784197001252e-16, "iters": 2, "secs": 0.01}
+{"name": "ms-fig3-5", "n_nodes": 7, "n_arcs": 11, "k": 5, "demands": ["1", "1", "1", "1", "1"], "n_routings": 32, "status": "holds", "t": -0.0, "iters": 3, "secs": 0.02}
+{"name": "ms-fig3-5", "n_nodes": 7, "n_arcs": 11, "k": 5, "demands": ["1", "1", "1", "1", "1"], "n_routings": 32, "mode": "vard-max@0", "status": "holds", "t": 2.775502050411453e-18, "iters": 3, "secs": 0.02}
+{"name": "ms-fig3-5", "n_nodes": 7, "n_arcs": 11, "k": 5, "demands": ["1", "1", "1", "1", "1"], "n_routings": 32, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 3, "secs": 0.02}
+{"name": "ms-fig3-5", "n_nodes": 7, "n_arcs": 11, "k": 5, "demands": ["1", "1", "1", "1", "1"], "n_routings": 32, "mode": "vard-max@2", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.03}
+{"name": "ms-fig3-5", "n_nodes": 7, "n_arcs": 11, "k": 5, "demands": ["1", "1", "1", "1", "1"], "n_routings": 32, "mode": "vard-max@3", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.03}
+{"name": "ms-fig3-5", "n_nodes": 7, "n_arcs": 11, "k": 5, "demands": ["1", "1", "1", "1", "1"], "n_routings": 32, "mode": "vard-max@4", "status": "holds", "t": -0.0, "iters": 4, "secs": 0.01}
+{"name": "dgg-fig5-2", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["1/2", "1/2", "1"], "n_routings": 2, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "dgg-fig5-2", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["1/2", "1/2", "1"], "n_routings": 2, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "dgg-fig5-2", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["1/2", "1/2", "1"], "n_routings": 2, "mode": "vard-max@1", "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "dgg-fig5-2", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["1/2", "1/2", "1"], "n_routings": 2, "mode": "vard-max@2", "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "dgg-fig5-3", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2/3", "2/3", "2/3", "1"], "n_routings": 3, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "dgg-fig5-3", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2/3", "2/3", "2/3", "1"], "n_routings": 3, "mode": "vard-max@0", "status": "holds", "t": -0.3333333333333333, "iters": 2, "secs": 0.01}
+{"name": "dgg-fig5-3", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2/3", "2/3", "2/3", "1"], "n_routings": 3, "mode": "vard-max@1", "status": "holds", "t": -0.3333333333333333, "iters": 2, "secs": 0.01}
+{"name": "dgg-fig5-3", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2/3", "2/3", "2/3", "1"], "n_routings": 3, "mode": "vard-max@2", "status": "holds", "t": -0.33333333333333337, "iters": 2, "secs": 0.02}
+{"name": "dgg-fig5-3", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2/3", "2/3", "2/3", "1"], "n_routings": 3, "mode": "vard-max@3", "status": "holds", "t": -0.3333333333333333, "iters": 2, "secs": 0.01}
+{"name": "dgg-fig5-4", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["3/4", "3/4", "3/4", "3/4", "1"], "n_routings": 4, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "dgg-fig5-4", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["3/4", "3/4", "3/4", "3/4", "1"], "n_routings": 4, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "dgg-fig5-4", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["3/4", "3/4", "3/4", "3/4", "1"], "n_routings": 4, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 2, "secs": 0.02}
+{"name": "dgg-fig5-4", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["3/4", "3/4", "3/4", "3/4", "1"], "n_routings": 4, "mode": "vard-max@2", "status": "holds", "t": -0.0, "iters": 2, "secs": 0.02}
+{"name": "dgg-fig5-4", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["3/4", "3/4", "3/4", "3/4", "1"], "n_routings": 4, "mode": "vard-max@3", "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "dgg-fig5-4", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["3/4", "3/4", "3/4", "3/4", "1"], "n_routings": 4, "mode": "vard-max@4", "status": "holds", "t": -0.25, "iters": 3, "secs": 0.02}
+{"name": "dgg-fig5-5", "n_nodes": 7, "n_arcs": 10, "k": 6, "demands": ["4/5", "4/5", "4/5", "4/5", "4/5", "1"], "n_routings": 5, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "dgg-fig5-5", "n_nodes": 7, "n_arcs": 10, "k": 6, "demands": ["4/5", "4/5", "4/5", "4/5", "4/5", "1"], "n_routings": 5, "mode": "vard-max@0", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.02}
+{"name": "dgg-fig5-5", "n_nodes": 7, "n_arcs": 10, "k": 6, "demands": ["4/5", "4/5", "4/5", "4/5", "4/5", "1"], "n_routings": 5, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 3, "secs": 0.03}
+{"name": "dgg-fig5-5", "n_nodes": 7, "n_arcs": 10, "k": 6, "demands": ["4/5", "4/5", "4/5", "4/5", "4/5", "1"], "n_routings": 5, "mode": "vard-max@2", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.02}
+{"name": "dgg-fig5-5", "n_nodes": 7, "n_arcs": 10, "k": 6, "demands": ["4/5", "4/5", "4/5", "4/5", "4/5", "1"], "n_routings": 5, "mode": "vard-max@3", "status": "holds", "t": 0.0, "iters": 3, "secs": 0.02}
+{"name": "dgg-fig5-5", "n_nodes": 7, "n_arcs": 10, "k": 6, "demands": ["4/5", "4/5", "4/5", "4/5", "4/5", "1"], "n_routings": 5, "mode": "vard-max@4", "status": "holds", "t": 4.413136522884997e-16, "iters": 3, "secs": 0.01}
+{"name": "dgg-fig5-5", "n_nodes": 7, "n_arcs": 10, "k": 6, "demands": ["4/5", "4/5", "4/5", "4/5", "4/5", "1"], "n_routings": 5, "mode": "vard-max@5", "status": "holds", "t": -0.0, "iters": 3, "secs": 0.02}
+{"name": "ms-fig4-3-dunit", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["1", "1", "1"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 9, "secs": 0.96}
+{"name": "ms-fig4-3-dunit", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["1", "1", "1"], "n_routings": 64, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 10, "secs": 3.04}
+{"name": "ms-fig4-3-dunit", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["1", "1", "1"], "n_routings": 64, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 10, "secs": 3.27}
+{"name": "ms-fig4-3-dunit", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["1", "1", "1"], "n_routings": 64, "mode": "vard-max@2", "status": "holds", "t": 1.3557332342917074e-14, "iters": 12, "secs": 3.44}
+{"name": "ms-fig4-3-d(2, 3, 3)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "3"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 9, "secs": 1.45}
+{"name": "ms-fig4-3-d(2, 3, 3)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "3"], "n_routings": 64, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 10, "secs": 3.06}
+{"name": "ms-fig4-3-d(2, 3, 3)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "3"], "n_routings": 64, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 10, "secs": 3.28}
+{"name": "ms-fig4-3-d(2, 3, 3)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "3"], "n_routings": 64, "mode": "vard-max@2", "status": "holds", "t": 1.3557332342917074e-14, "iters": 12, "secs": 3.46}
+{"name": "ms-fig4-3-d(2, 3, 4)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "4"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 9, "secs": 1.19}
+{"name": "ms-fig4-3-d(2, 3, 4)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "4"], "n_routings": 64, "mode": "vard-max@0", "status": "holds", "t": -0.0, "iters": 10, "secs": 3.06}
+{"name": "ms-fig4-3-d(2, 3, 4)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "4"], "n_routings": 64, "mode": "vard-max@1", "status": "holds", "t": -0.0, "iters": 10, "secs": 3.32}
+{"name": "ms-fig4-3-d(2, 3, 4)", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "4"], "n_routings": 64, "mode": "vard-max@2", "status": "holds", "t": 1.3557332342917074e-14, "iters": 12, "secs": 3.51}
+{"name": "ms-fig4-4-dunit", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 625, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 209.48}
+{"name": "ms-fig4-4-dunit", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 625, "mode": "vard-max@0", "status": "inconclusive", "t": NaN, "iters": 29, "secs": 225.81}
+{"name": "ms-fig4-4-dunit", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 625, "mode": "vard-max@1", "status": "inconclusive", "t": NaN, "iters": 29, "secs": 262.39}
+{"name": "ms-fig4-4-dunit", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 625, "mode": "vard-max@2", "status": "inconclusive", "t": NaN, "iters": 28, "secs": 213.15}
+{"name": "ms-fig4-4-dunit", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["1", "1", "1", "1"], "n_routings": 625, "mode": "vard-max@3", "status": "inconclusive", "t": NaN, "iters": 29, "secs": 227.13}

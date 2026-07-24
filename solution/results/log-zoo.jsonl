@@ -1,0 +1,80 @@
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "3"], "n_routings": 64, "status": "holds", "t": 2.1078377138954765e-14, "iters": 7, "secs": 0.27}
+{"name": "complete5-t[2, 3, 4]-d(2, 2, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "2", "3"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 8, "secs": 0.37}
+{"name": "complete5-t[2, 3, 4]-d(1, 2, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["1", "2", "3"], "n_routings": 64, "status": "holds", "t": 2.042810365310288e-14, "iters": 7, "secs": 0.37}
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 4)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "4"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 7, "secs": 0.35}
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 5)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "5"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 7, "secs": 0.32}
+{"name": "complete5-t[2, 3, 4]-d(3, 4, 5)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["3", "4", "5"], "n_routings": 64, "status": "holds", "t": -0.4999999999999982, "iters": 8, "secs": 0.46}
+{"name": "complete5-t[2, 3, 4]-d(2, 5, 6)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "5", "6"], "n_routings": 64, "status": "holds", "t": -0.4999999999999933, "iters": 8, "secs": 0.59}
+{"name": "complete5-t[2, 3, 4]-d(3, 4, 4)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["3", "4", "4"], "n_routings": 64, "status": "holds", "t": 1.7403188842122358e-14, "iters": 9, "secs": 0.59}
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 6)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "6"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 6, "secs": 0.27}
+{"name": "complete5-t[2, 3, 4]-d(4, 6, 9)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["4", "6", "9"], "n_routings": 64, "status": "holds", "t": -1.0, "iters": 9, "secs": 0.61}
+{"name": "complete5-t[4, 4, 4]-d(2, 3, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "3"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 115.34}
+{"name": "complete5-t[4, 4, 4]-d(2, 2, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "2", "3"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 102.72}
+{"name": "complete5-t[4, 4, 4]-d(1, 2, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["1", "2", "3"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 12, "secs": 5.01}
+{"name": "complete5-t[4, 4, 4]-d(2, 3, 4)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "4"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 22, "secs": 131.45}
+{"name": "complete5-t[4, 4, 4]-d(2, 3, 5)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "5"], "n_routings": 512, "status": "holds", "t": 1.2303883665633245e-14, "iters": 11, "secs": 4.75}
+{"name": "complete5-t[4, 4, 4]-d(3, 4, 5)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["3", "4", "5"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 199.27}
+{"name": "complete5-t[4, 4, 4]-d(2, 5, 6)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "5", "6"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 122.55}
+{"name": "complete5-t[4, 4, 4]-d(3, 4, 4)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["3", "4", "4"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 24, "secs": 154.21}
+{"name": "complete5-t[4, 4, 4]-d(2, 3, 6)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "6"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 11, "secs": 4.15}
+{"name": "complete5-t[4, 4, 4]-d(4, 6, 9)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["4", "6", "9"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 132.87}
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "3"], "n_routings": 64, "status": "holds", "t": 2.1078377138954765e-14, "iters": 7, "secs": 0.33}
+{"name": "complete5-t[2, 3, 4]-d(2, 2, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "2", "3"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 8, "secs": 0.49}
+{"name": "complete5-t[2, 3, 4]-d(1, 2, 3)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["1", "2", "3"], "n_routings": 64, "status": "holds", "t": 2.042810365310288e-14, "iters": 7, "secs": 0.47}
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 4)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "4"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 7, "secs": 0.46}
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 5)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "5"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 7, "secs": 0.4}
+{"name": "complete5-t[2, 3, 4]-d(3, 4, 5)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["3", "4", "5"], "n_routings": 64, "status": "holds", "t": -0.4999999999999982, "iters": 8, "secs": 0.6}
+{"name": "complete5-t[2, 3, 4]-d(2, 5, 6)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "5", "6"], "n_routings": 64, "status": "holds", "t": -0.4999999999999933, "iters": 8, "secs": 0.72}
+{"name": "complete5-t[2, 3, 4]-d(3, 4, 4)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["3", "4", "4"], "n_routings": 64, "status": "holds", "t": 1.7403188842122358e-14, "iters": 9, "secs": 0.77}
+{"name": "complete5-t[2, 3, 4]-d(2, 3, 6)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["2", "3", "6"], "n_routings": 64, "status": "holds", "t": -0.0, "iters": 6, "secs": 0.36}
+{"name": "complete5-t[2, 3, 4]-d(4, 6, 9)", "n_nodes": 5, "n_arcs": 10, "k": 3, "demands": ["4", "6", "9"], "n_routings": 64, "status": "holds", "t": -1.0, "iters": 9, "secs": 0.74}
+{"name": "complete6-t[3, 4, 5]-d(2, 3, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "3"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 135.44}
+{"name": "complete6-t[3, 4, 5]-d(2, 2, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "2", "3"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 26, "secs": 64.86}
+{"name": "complete6-t[3, 4, 5]-d(1, 2, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["1", "2", "3"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 13, "secs": 4.66}
+{"name": "complete6-t[3, 4, 5]-d(2, 3, 4)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "4"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 30, "secs": 100.59}
+{"name": "complete6-t[3, 4, 5]-d(2, 3, 5)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "5"], "n_routings": 512, "status": "holds", "t": 0.0, "iters": 16, "secs": 10.62}
+{"name": "complete6-t[3, 4, 5]-d(3, 4, 5)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["3", "4", "5"], "n_routings": 512, "status": "holds", "t": -0.25, "iters": 24, "secs": 49.35}
+{"name": "complete6-t[3, 4, 5]-d(2, 5, 6)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "5", "6"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 25, "secs": 73.15}
+{"name": "complete6-t[3, 4, 5]-d(3, 4, 4)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["3", "4", "4"], "n_routings": 512, "status": "inconclusive", "t": NaN, "iters": 29, "secs": 198.57}
+{"name": "complete6-t[3, 4, 5]-d(2, 3, 6)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "6"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 13, "secs": 5.58}
+{"name": "complete6-t[3, 4, 5]-d(4, 6, 9)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["4", "6", "9"], "n_routings": 512, "status": "holds", "t": -0.5, "iters": 23, "secs": 32.87}
+{"name": "complete6-t[5, 5, 5]-d(2, 3, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "3"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 14, "secs": 50.92}
+{"name": "complete6-t[5, 5, 5]-d(2, 2, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "2", "3"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 231.73}
+{"name": "complete6-t[5, 5, 5]-d(1, 2, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["1", "2", "3"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 14, "secs": 55.83}
+{"name": "complete6-t[5, 5, 5]-d(2, 3, 4)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "4"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 13, "secs": 48.61}
+{"name": "complete6-t[5, 5, 5]-d(2, 3, 5)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "5"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 12, "secs": 48.78}
+{"name": "complete6-t[5, 5, 5]-d(3, 4, 5)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["3", "4", "5"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 122.42}
+{"name": "complete6-t[5, 5, 5]-d(2, 5, 6)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "5", "6"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 239.63}
+{"name": "complete6-t[5, 5, 5]-d(3, 4, 4)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["3", "4", "4"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 14, "secs": 52.51}
+{"name": "complete6-t[5, 5, 5]-d(2, 3, 6)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "6"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 234.77}
+{"name": "complete6-t[5, 5, 5]-d(4, 6, 9)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["4", "6", "9"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 15, "secs": 50.82}
+{"name": "complete6-t[2, 4, 5]-d(2, 3, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "3"], "n_routings": 256, "status": "holds", "t": -0.0, "iters": 21, "secs": 26.39}
+{"name": "complete6-t[2, 4, 5]-d(2, 2, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "2", "3"], "n_routings": 256, "status": "holds", "t": -0.0, "iters": 18, "secs": 13.66}
+{"name": "complete6-t[2, 4, 5]-d(1, 2, 3)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["1", "2", "3"], "n_routings": 256, "status": "holds", "t": -0.0, "iters": 14, "secs": 4.99}
+{"name": "complete6-t[2, 4, 5]-d(2, 3, 4)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "4"], "n_routings": 256, "status": "holds", "t": -0.49999999999999645, "iters": 17, "secs": 10.53}
+{"name": "complete6-t[2, 4, 5]-d(2, 3, 5)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "5"], "n_routings": 256, "status": "holds", "t": -0.0, "iters": 17, "secs": 10.06}
+{"name": "complete6-t[2, 4, 5]-d(3, 4, 5)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["3", "4", "5"], "n_routings": 256, "status": "holds", "t": -0.49999999999999767, "iters": 18, "secs": 14.29}
+{"name": "complete6-t[2, 4, 5]-d(2, 5, 6)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "5", "6"], "n_routings": 256, "status": "holds", "t": -0.4999999999999975, "iters": 19, "secs": 15.25}
+{"name": "complete6-t[2, 4, 5]-d(3, 4, 4)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["3", "4", "4"], "n_routings": 256, "status": "holds", "t": 2.28024605864171e-13, "iters": 17, "secs": 10.35}
+{"name": "complete6-t[2, 4, 5]-d(2, 3, 6)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["2", "3", "6"], "n_routings": 256, "status": "holds", "t": -0.0, "iters": 12, "secs": 4.84}
+{"name": "complete6-t[2, 4, 5]-d(4, 6, 9)", "n_nodes": 6, "n_arcs": 15, "k": 3, "demands": ["4", "6", "9"], "n_routings": 256, "status": "holds", "t": -0.5, "iters": 17, "secs": 12.76}
+{"name": "complete6-t[2, 3, 4, 5]-d(1, 2, 3, 4)", "n_nodes": 6, "n_arcs": 15, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 1024, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 137.0}
+{"name": "complete6-t[2, 3, 4, 5]-d(2, 3, 4, 5)", "n_nodes": 6, "n_arcs": 15, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 1024, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 160.66}
+{"name": "complete6-t[2, 3, 4, 5]-d(2, 2, 3, 3)", "n_nodes": 6, "n_arcs": 15, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 1024, "status": "inconclusive", "t": NaN, "iters": 29, "secs": 250.73}
+{"name": "complete6-t[2, 3, 4, 5]-d(2, 3, 5, 7)", "n_nodes": 6, "n_arcs": 15, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 1024, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 122.53}
+{"name": "complete6-t[2, 3, 4, 5]-d(3, 4, 5, 6)", "n_nodes": 6, "n_arcs": 15, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 1024, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 114.65}
+{"name": "complete6-t[2, 3, 4, 5]-d(1, 1, 2, 3)", "n_nodes": 6, "n_arcs": 15, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 1024, "status": "holds", "t": -0.0, "iters": 20, "secs": 22.24}
+{"name": "complete6-t[2, 3, 4, 5]-d(2, 3, 3, 4)", "n_nodes": 6, "n_arcs": 15, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 1024, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 169.76}
+{"name": "complete7-t[4, 5, 6]-d(2, 3, 3)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "3", "3"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 102.32}
+{"name": "complete7-t[4, 5, 6]-d(2, 2, 3)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "2", "3"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 123.91}
+{"name": "complete7-t[4, 5, 6]-d(1, 2, 3)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["1", "2", "3"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 166.08}
+{"name": "complete7-t[4, 5, 6]-d(2, 3, 4)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "3", "4"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 105.08}
+{"name": "complete7-t[4, 5, 6]-d(2, 3, 5)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "3", "5"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 187.43}
+{"name": "complete7-t[4, 5, 6]-d(3, 4, 5)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["3", "4", "5"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 104.45}
+{"name": "complete7-t[4, 5, 6]-d(2, 5, 6)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "5", "6"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 16, "secs": 104.7}
+{"name": "complete7-t[4, 5, 6]-d(3, 4, 4)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["3", "4", "4"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 130.73}
+{"name": "complete7-t[4, 5, 6]-d(2, 3, 6)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "3", "6"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 29, "secs": 211.65}
+{"name": "complete7-t[4, 5, 6]-d(4, 6, 9)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["4", "6", "9"], "n_routings": 4096, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 165.09}
+{"name": "complete7-t[6, 6, 6]-d(2, 3, 3)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "3", "3"], "n_routings": 32768, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 92.4}
+{"name": "complete7-t[6, 6, 6]-d(2, 2, 3)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["2", "2", "3"], "n_routings": 32768, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 88.02}
+{"name": "complete7-t[6, 6, 6]-d(1, 2, 3)", "n_nodes": 7, "n_arcs": 21, "k": 3, "demands": ["1", "2", "3"], "n_routings": 32768, "status": "inconclusive", "t": NaN, "iters": 28, "secs": 106.06}

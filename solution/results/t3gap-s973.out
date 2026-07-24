@@ -1,0 +1,6 @@
+GAP: gap-s973-17 mu_ip=3/2 mu_lp=None
+[25] flows=50 gap-witnesses=1
+GAP: gap-s973-35 mu_ip=2 mu_lp=None
+[50] flows=100 gap-witnesses=2
+T3GAP DONE: 120 flows, gap-witnesses=2
+threshold pairs (mu_ip, mu_lp) histogram: {('None', 'None'): 52, ('3/2', '3/2'): 32, ('2', '2'): 12, ('1', '1'): 18, ('3/4', '3/4'): 4, ('3/2', 'None'): 1, ('2', 'None'): 1}

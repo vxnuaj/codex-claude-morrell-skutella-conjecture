@@ -1,0 +1,3 @@
+[10] runs=80 fails=5 percut-neg=0 max-raises=31
+[20] runs=160 fails=25 percut-neg=0 max-raises=35
+STRESS-LONG DONE 25 inst / 200 P3-runs: fails=31, percut-neg=0, max raises=35

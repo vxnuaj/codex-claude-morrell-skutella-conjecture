@@ -1,0 +1,4 @@
+[20] flows=60 A=60 B=0 F=0
+[40] flows=120 A=120 B=0 F=0
+[60] flows=180 A=180 B=0 F=0
+POCKET DONE 60 inst / 180 flows: A=180 B=0 F=0

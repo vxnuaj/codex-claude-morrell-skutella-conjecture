@@ -1,0 +1,5 @@
+[25] flows=75 ok=75 infeasible=0
+[50] flows=150 ok=150 infeasible=0
+[75] flows=225 ok=225 infeasible=0
+[100] flows=300 ok=300 infeasible=0
+T3DIRECT corpus DONE: 300 flows, ok=300, infeasible=0

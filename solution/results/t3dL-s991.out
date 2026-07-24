@@ -1,0 +1,7 @@
+[10] flows=20 ok=20 infeasible=0
+[20] flows=40 ok=40 infeasible=0
+[30] flows=60 ok=60 infeasible=0
+[40] flows=80 ok=80 infeasible=0
+[50] flows=100 ok=100 infeasible=0
+[60] flows=120 ok=120 infeasible=0
+T3DLONG DONE: 120 flows, ok=120, infeasible=0

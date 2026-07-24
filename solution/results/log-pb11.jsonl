@@ -1,0 +1,81 @@
+{"name": "pb-s11-2", "n_nodes": 9, "n_arcs": 14, "k": 3, "demands": ["2", "3", "5"], "n_routings": 1500, "status": "holds", "t": -0.0, "iters": 24, "secs": 44.11}
+{"name": "pb-s11-3", "n_nodes": 13, "n_arcs": 23, "k": 3, "demands": ["2", "5", "6"], "n_routings": 86526, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 78.34}
+{"name": "pb-s11-4", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["3", "4", "5"], "n_routings": 245, "status": "holds", "t": -0.25, "iters": 14, "secs": 5.6}
+{"name": "pb-s11-7", "n_nodes": 10, "n_arcs": 15, "k": 3, "demands": ["3", "4", "5"], "n_routings": 1400, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 98.76}
+{"name": "pb-s11-10", "n_nodes": 13, "n_arcs": 24, "k": 3, "demands": ["2", "3", "3"], "n_routings": 73140, "status": "inconclusive", "t": NaN, "iters": 16, "secs": 58.55}
+{"name": "pb-s11-11", "n_nodes": 10, "n_arcs": 17, "k": 3, "demands": ["2", "2", "3"], "n_routings": 2736, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 115.62}
+{"name": "pb-s11-13", "n_nodes": 10, "n_arcs": 10, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 16, "status": "holds", "t": -1.5, "iters": 2, "secs": 0.03}
+{"name": "pb-s11-15", "n_nodes": 10, "n_arcs": 17, "k": 3, "demands": ["2", "3", "5"], "n_routings": 5796, "status": "inconclusive", "t": NaN, "iters": 12, "secs": 47.66}
+{"name": "pb-s11-17", "n_nodes": 9, "n_arcs": 11, "k": 3, "demands": ["2", "5", "6"], "n_routings": 216, "status": "holds", "t": -0.4999999999999941, "iters": 10, "secs": 2.01}
+{"name": "pb-s11-22", "n_nodes": 10, "n_arcs": 14, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 4116, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 78.07}
+{"name": "pb-s11-25", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 106496, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 139.78}
+{"name": "pb-s11-26", "n_nodes": 13, "n_arcs": 21, "k": 3, "demands": ["2", "3", "5"], "n_routings": 16422, "status": "inconclusive", "t": NaN, "iters": 13, "secs": 48.3}
+{"name": "pb-s11-27", "n_nodes": 12, "n_arcs": 18, "k": 3, "demands": ["3", "4", "4"], "n_routings": 2916, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 201.89}
+{"name": "pb-s11-28", "n_nodes": 10, "n_arcs": 13, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 324, "status": "holds", "t": 0.0, "iters": 6, "secs": 0.49}
+{"name": "pb-s11-29", "n_nodes": 9, "n_arcs": 11, "k": 3, "demands": ["2", "5", "6"], "n_routings": 36, "status": "holds", "t": -0.4999999999999102, "iters": 4, "secs": 0.16}
+{"name": "pb-s11-30", "n_nodes": 14, "n_arcs": 21, "k": 3, "demands": ["2", "5", "6"], "n_routings": 1170, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 128.92}
+{"name": "pb-s11-32", "n_nodes": 10, "n_arcs": 12, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 162, "status": "holds", "t": -0.33333333333333237, "iters": 4, "secs": 0.3}
+{"name": "pb-s11-33", "n_nodes": 11, "n_arcs": 15, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 3773, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 93.2}
+{"name": "pb-s11-34", "n_nodes": 11, "n_arcs": 15, "k": 3, "demands": ["3", "4", "5"], "n_routings": 576, "status": "holds", "t": -0.0, "iters": 20, "secs": 25.98}
+{"name": "pb-s11-39", "n_nodes": 10, "n_arcs": 13, "k": 3, "demands": ["2", "2", "3"], "n_routings": 512, "status": "holds", "t": -0.0, "iters": 20, "secs": 22.27}
+{"name": "pb-s11-40", "n_nodes": 9, "n_arcs": 11, "k": 3, "demands": ["2", "3", "6"], "n_routings": 96, "status": "holds", "t": -0.4999999999999352, "iters": 5, "secs": 0.5}
+{"name": "pb-s11-41", "n_nodes": 14, "n_arcs": 23, "k": 3, "demands": ["2", "3", "5"], "n_routings": 24024, "status": "inconclusive", "t": NaN, "iters": 18, "secs": 56.67}
+{"name": "pb-s11-43", "n_nodes": 9, "n_arcs": 11, "k": 3, "demands": ["2", "2", "3"], "n_routings": 125, "status": "holds", "t": 3.4606750469486234e-14, "iters": 8, "secs": 1.98}
+{"name": "pb-s11-44", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 65536, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 138.87}
+{"name": "pb-s11-45", "n_nodes": 11, "n_arcs": 16, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 3750, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 82.64}
+{"name": "pb-s11-50", "n_nodes": 13, "n_arcs": 20, "k": 3, "demands": ["2", "5", "6"], "n_routings": 4480, "status": "inconclusive", "t": NaN, "iters": 14, "secs": 65.03}
+{"name": "pb-s11-53", "n_nodes": 11, "n_arcs": 18, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 74529, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 96.96}
+{"name": "pb-s11-57", "n_nodes": 12, "n_arcs": 19, "k": 3, "demands": ["2", "3", "3"], "n_routings": 16940, "status": "inconclusive", "t": NaN, "iters": 17, "secs": 51.07}
+{"name": "pb-s11-58", "n_nodes": 11, "n_arcs": 18, "k": 3, "demands": ["4", "6", "9"], "n_routings": 4356, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 174.52}
+{"name": "pb-s11-60", "n_nodes": 10, "n_arcs": 18, "k": 3, "demands": ["2", "5", "6"], "n_routings": 4752, "status": "inconclusive", "t": NaN, "iters": 29, "secs": 193.3}
+{"name": "pb-s11-61", "n_nodes": 12, "n_arcs": 20, "k": 3, "demands": ["2", "2", "3"], "n_routings": 34983, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 59.53}
+{"name": "pb-s11-63", "n_nodes": 12, "n_arcs": 18, "k": 3, "demands": ["2", "3", "4"], "n_routings": 1568, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 100.86}
+{"name": "pb-s11-67", "n_nodes": 11, "n_arcs": 19, "k": 3, "demands": ["2", "3", "5"], "n_routings": 28431, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 61.91}
+{"name": "pb-s11-68", "n_nodes": 12, "n_arcs": 18, "k": 3, "demands": ["3", "4", "5"], "n_routings": 9396, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 137.23}
+{"name": "pb-s11-70", "n_nodes": 10, "n_arcs": 14, "k": 3, "demands": ["2", "3", "3"], "n_routings": 1024, "status": "holds", "t": -0.0, "iters": 27, "secs": 108.72}
+{"name": "pb-s11-72", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 74250, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 108.19}
+{"name": "pb-s11-74", "n_nodes": 13, "n_arcs": 22, "k": 3, "demands": ["2", "3", "3"], "n_routings": 23616, "status": "inconclusive", "t": NaN, "iters": 15, "secs": 63.29}
+{"name": "pb-s11-77", "n_nodes": 9, "n_arcs": 12, "k": 3, "demands": ["4", "6", "9"], "n_routings": 360, "status": "holds", "t": -0.49999999999999106, "iters": 11, "secs": 3.69}
+{"name": "pb-s11-78", "n_nodes": 13, "n_arcs": 22, "k": 3, "demands": ["3", "4", "4"], "n_routings": 25920, "status": "inconclusive", "t": NaN, "iters": 33, "secs": 220.78}
+{"name": "pb-s11-79", "n_nodes": 10, "n_arcs": 13, "k": 3, "demands": ["3", "4", "4"], "n_routings": 343, "status": "holds", "t": -0.0, "iters": 19, "secs": 36.65}
+{"name": "pb-s11-80", "n_nodes": 11, "n_arcs": 18, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 39204, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 99.34}
+{"name": "pb-s11-81", "n_nodes": 13, "n_arcs": 20, "k": 3, "demands": ["3", "4", "4"], "n_routings": 8680, "status": "inconclusive", "t": NaN, "iters": 30, "secs": 167.05}
+{"name": "pb-s11-82", "n_nodes": 11, "n_arcs": 20, "k": 3, "demands": ["2", "3", "5"], "n_routings": 15360, "status": "inconclusive", "t": NaN, "iters": 13, "secs": 48.04}
+{"name": "pb-s11-83", "n_nodes": 12, "n_arcs": 21, "k": 3, "demands": ["2", "2", "3"], "n_routings": 49005, "status": "inconclusive", "t": NaN, "iters": 31, "secs": 80.26}
+{"name": "pb-s11-84", "n_nodes": 9, "n_arcs": 11, "k": 3, "demands": ["1", "2", "3"], "n_routings": 216, "status": "holds", "t": 3.310285571334059e-14, "iters": 7, "secs": 1.5}
+{"name": "pb-s11-85", "n_nodes": 11, "n_arcs": 16, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 4800, "status": "holds", "t": -0.0, "iters": 17, "secs": 22.47}
+{"name": "pb-s11-86", "n_nodes": 10, "n_arcs": 16, "k": 3, "demands": ["2", "2", "3"], "n_routings": 5120, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 92.17}
+{"name": "pb-s11-88", "n_nodes": 10, "n_arcs": 13, "k": 3, "demands": ["2", "3", "3"], "n_routings": 324, "status": "holds", "t": 2.1316282072803006e-14, "iters": 12, "secs": 5.04}
+{"name": "pb-s11-89", "n_nodes": 10, "n_arcs": 17, "k": 3, "demands": ["2", "2", "3"], "n_routings": 3380, "status": "inconclusive", "t": NaN, "iters": 10, "secs": 46.12}
+{"name": "pb-s11-90", "n_nodes": 9, "n_arcs": 11, "k": 3, "demands": ["3", "4", "5"], "n_routings": 96, "status": "holds", "t": -1.4999999999999072, "iters": 7, "secs": 1.08}
+{"name": "pb-s11-95", "n_nodes": 11, "n_arcs": 18, "k": 3, "demands": ["2", "2", "3"], "n_routings": 6900, "status": "inconclusive", "t": NaN, "iters": 13, "secs": 47.17}
+{"name": "pb-s11-96", "n_nodes": 13, "n_arcs": 26, "k": 3, "demands": ["2", "5", "6"], "n_routings": 30996, "status": "inconclusive", "t": NaN, "iters": 16, "secs": 57.32}
+{"name": "pb-s11-97", "n_nodes": 13, "n_arcs": 22, "k": 3, "demands": ["1", "2", "3"], "n_routings": 5290, "status": "holds", "t": 0.0, "iters": 20, "secs": 32.29}
+{"name": "pb-s11-99", "n_nodes": 9, "n_arcs": 13, "k": 3, "demands": ["2", "3", "3"], "n_routings": 486, "status": "holds", "t": -0.0, "iters": 18, "secs": 11.49}
+{"name": "pb-s11-100", "n_nodes": 12, "n_arcs": 22, "k": 3, "demands": ["1", "2", "3"], "n_routings": 42336, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 62.85}
+{"name": "pb-s11-102", "n_nodes": 11, "n_arcs": 16, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 65536, "status": "inconclusive", "t": NaN, "iters": 13, "secs": 48.57}
+{"name": "pb-s11-103", "n_nodes": 11, "n_arcs": 19, "k": 3, "demands": ["2", "3", "5"], "n_routings": 21888, "status": "inconclusive", "t": NaN, "iters": 15, "secs": 50.86}
+{"name": "pb-s11-106", "n_nodes": 11, "n_arcs": 21, "k": 3, "demands": ["3", "4", "4"], "n_routings": 30044, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 73.73}
+{"name": "pb-s11-107", "n_nodes": 9, "n_arcs": 14, "k": 3, "demands": ["2", "3", "3"], "n_routings": 1352, "status": "inconclusive", "t": NaN, "iters": 33, "secs": 189.82}
+{"name": "pb-s11-109", "n_nodes": 12, "n_arcs": 19, "k": 3, "demands": ["3", "4", "4"], "n_routings": 5376, "status": "inconclusive", "t": NaN, "iters": 24, "secs": 113.32}
+{"name": "pb-s11-111", "n_nodes": 13, "n_arcs": 22, "k": 3, "demands": ["2", "2", "3"], "n_routings": 89964, "status": "inconclusive", "t": NaN, "iters": 38, "secs": 135.3}
+{"name": "pb-s11-112", "n_nodes": 11, "n_arcs": 17, "k": 3, "demands": ["4", "6", "9"], "n_routings": 12000, "status": "inconclusive", "t": NaN, "iters": 15, "secs": 48.76}
+{"name": "pb-s11-117", "n_nodes": 13, "n_arcs": 19, "k": 3, "demands": ["3", "4", "5"], "n_routings": 4864, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 122.09}
+{"name": "pb-s11-119", "n_nodes": 10, "n_arcs": 16, "k": 3, "demands": ["1", "2", "3"], "n_routings": 1000, "status": "holds", "t": -0.0, "iters": 12, "secs": 4.72}
+{"name": "pb-s11-120", "n_nodes": 11, "n_arcs": 20, "k": 3, "demands": ["2", "3", "6"], "n_routings": 32368, "status": "inconclusive", "t": NaN, "iters": 14, "secs": 49.01}
+{"name": "pb-s11-121", "n_nodes": 12, "n_arcs": 21, "k": 3, "demands": ["3", "4", "4"], "n_routings": 51840, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 67.8}
+{"name": "pb-s11-122", "n_nodes": 11, "n_arcs": 17, "k": 3, "demands": ["1", "2", "3"], "n_routings": 4096, "status": "holds", "t": -0.0, "iters": 22, "secs": 28.66}
+{"name": "pb-s11-125", "n_nodes": 11, "n_arcs": 17, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 19600, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 101.42}
+{"name": "pb-s11-126", "n_nodes": 12, "n_arcs": 19, "k": 3, "demands": ["1", "2", "3"], "n_routings": 6380, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 105.56}
+{"name": "pb-s11-127", "n_nodes": 9, "n_arcs": 12, "k": 3, "demands": ["2", "3", "6"], "n_routings": 108, "status": "holds", "t": 2.842170943040401e-14, "iters": 5, "secs": 0.27}
+{"name": "pb-s11-128", "n_nodes": 12, "n_arcs": 22, "k": 3, "demands": ["2", "5", "6"], "n_routings": 30600, "status": "inconclusive", "t": NaN, "iters": 14, "secs": 50.5}
+{"name": "pb-s11-131", "n_nodes": 12, "n_arcs": 19, "k": 3, "demands": ["2", "5", "6"], "n_routings": 5236, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 155.88}
+{"name": "pb-s11-133", "n_nodes": 10, "n_arcs": 17, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 39204, "status": "inconclusive", "t": NaN, "iters": 17, "secs": 66.85}
+{"name": "pb-s11-135", "n_nodes": 9, "n_arcs": 11, "k": 3, "demands": ["4", "6", "9"], "n_routings": 54, "status": "holds", "t": -0.0, "iters": 3, "secs": 0.13}
+{"name": "pb-s11-138", "n_nodes": 11, "n_arcs": 14, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 2592, "status": "holds", "t": -0.0, "iters": 9, "secs": 3.23}
+{"name": "pb-s11-140", "n_nodes": 12, "n_arcs": 19, "k": 3, "demands": ["2", "5", "6"], "n_routings": 4352, "status": "inconclusive", "t": NaN, "iters": 15, "secs": 67.19}
+{"name": "pb-s11-141", "n_nodes": 10, "n_arcs": 12, "k": 3, "demands": ["3", "4", "4"], "n_routings": 128, "status": "holds", "t": 2.4754743091182665e-15, "iters": 6, "secs": 0.65}
+{"name": "pb-s11-145", "n_nodes": 11, "n_arcs": 19, "k": 3, "demands": ["2", "3", "6"], "n_routings": 7935, "status": "inconclusive", "t": NaN, "iters": 28, "secs": 209.17}
+{"name": "pb-s11-146", "n_nodes": 10, "n_arcs": 14, "k": 3, "demands": ["3", "4", "4"], "n_routings": 539, "status": "holds", "t": 1.503425624734452e-17, "iters": 29, "secs": 115.03}
+{"name": "pb-s11-147", "n_nodes": 10, "n_arcs": 14, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 896, "status": "holds", "t": 1.1059883379886049e-14, "iters": 13, "secs": 8.15}
+{"name": "pb-s11-148", "n_nodes": 11, "n_arcs": 17, "k": 3, "demands": ["3", "4", "4"], "n_routings": 6750, "status": "inconclusive", "t": NaN, "iters": 12, "secs": 47.17}

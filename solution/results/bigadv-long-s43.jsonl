@@ -1,0 +1,12 @@
+{"inst": "big-s43-0", "n": 33, "arcs": 53, "k": 2, "demands": ["4", "4"], "status": "inconclusive", "iters": 73, "t": null, "why": "wall"}
+{"inst": "big-s43-1", "n": 59, "arcs": 107, "k": 4, "demands": ["2", "2", "8", "2"], "status": "inconclusive", "iters": 40, "t": null, "why": "wall"}
+{"inst": "big-s43-2", "n": 66, "arcs": 108, "k": 3, "demands": ["2", "9", "4"], "status": "inconclusive", "iters": 33, "t": null, "why": "lp"}
+{"inst": "big-s43-3", "n": 41, "arcs": 76, "k": 2, "demands": ["2", "2"], "status": "inconclusive", "iters": 67, "t": null, "why": "wall"}
+{"inst": "big-s43-4", "n": 35, "arcs": 60, "k": 2, "demands": ["9", "2"], "status": "inconclusive", "iters": 90, "t": null, "why": "wall"}
+{"inst": "big-s43-5", "n": 86, "arcs": 160, "k": 3, "demands": ["2", "3", "9"], "status": "inconclusive", "iters": 40, "t": null, "why": "lp"}
+{"inst": "big-s43-6", "n": 65, "arcs": 114, "k": 5, "demands": ["7", "4", "5", "9", "7"], "status": "inconclusive", "iters": 56, "t": null, "why": "wall"}
+{"inst": "big-s43-7", "n": 88, "arcs": 160, "k": 3, "demands": ["1", "5", "9"], "status": "inconclusive", "iters": 38, "t": null, "why": "wall"}
+{"inst": "big-s43-8", "n": 72, "arcs": 135, "k": 3, "demands": ["1", "7", "7"], "status": "inconclusive", "iters": 46, "t": null, "why": "lp"}
+{"inst": "big-s43-9", "n": 67, "arcs": 116, "k": 3, "demands": ["1", "9", "9"], "status": "inconclusive", "iters": 44, "t": null, "why": "wall"}
+{"inst": "big-s43-10", "n": 52, "arcs": 88, "k": 3, "demands": ["6", "2", "3"], "status": "inconclusive", "iters": 52, "t": null, "why": "wall"}
+{"inst": "big-s43-11", "n": 73, "arcs": 132, "k": 4, "demands": ["9", "9", "9", "7"], "status": "inconclusive", "iters": 48, "t": null, "why": "wall"}

@@ -1,0 +1,53 @@
+[200] H1 fails: 0, H2 fails: 0
+[200] H1 fails: 0, H2 fails: 0
+[200] H1 fails: 0, H2 fails: 0
+[200] H1 fails: 0, H2 fails: 0
+[400] H1 fails: 0, H2 fails: 0
+[400] H1 fails: 0, H2 fails: 0
+[400] H1 fails: 0, H2 fails: 0
+[400] H1 fails: 0, H2 fails: 0
+[600] H1 fails: 0, H2 fails: 0
+[600] H1 fails: 0, H2 fails: 0
+[600] H1 fails: 0, H2 fails: 0
+[600] H1 fails: 0, H2 fails: 0
+[800] H1 fails: 0, H2 fails: 0
+[800] H1 fails: 0, H2 fails: 0
+[800] H1 fails: 0, H2 fails: 0
+[800] H1 fails: 0, H2 fails: 0
+[1000] H1 fails: 0, H2 fails: 0
+[1000] H1 fails: 0, H2 fails: 0
+[1000] H1 fails: 0, H2 fails: 0
+[1000] H1 fails: 0, H2 fails: 0
+[1200] H1 fails: 0, H2 fails: 0
+[1200] H1 fails: 0, H2 fails: 0
+[1200] H1 fails: 0, H2 fails: 0
+[1200] H1 fails: 0, H2 fails: 0
+[1400] H1 fails: 0, H2 fails: 0
+[1400] H1 fails: 0, H2 fails: 0
+[1400] H1 fails: 0, H2 fails: 0
+[1400] H1 fails: 0, H2 fails: 0
+[1600] H1 fails: 0, H2 fails: 0
+[1600] H1 fails: 0, H2 fails: 0
+[1600] H1 fails: 0, H2 fails: 0
+[1600] H1 fails: 0, H2 fails: 0
+[1800] H1 fails: 0, H2 fails: 0
+[1800] H1 fails: 0, H2 fails: 0
+[1800] H1 fails: 0, H2 fails: 0
+[1800] H1 fails: 0, H2 fails: 0
+[2000] H1 fails: 0, H2 fails: 0
+[2000] H1 fails: 0, H2 fails: 0
+[2000] H1 fails: 0, H2 fails: 0
+[2000] H1 fails: 0, H2 fails: 0
+[2200] H1 fails: 0, H2 fails: 0
+[2200] H1 fails: 0, H2 fails: 0
+[2200] H1 fails: 0, H2 fails: 0
+[2200] H1 fails: 0, H2 fails: 0
+[2400] H1 fails: 0, H2 fails: 0
+[2400] H1 fails: 0, H2 fails: 0
+[2400] H1 fails: 0, H2 fails: 0
+[2400] H1 fails: 0, H2 fails: 0
+DONE 2500 instances / 10000 trials: H1 fails 0, H2 fails 0
+DONE 2500 instances / 10000 trials: H1 fails 0, H2 fails 0
+DONE 2500 instances / 10000 trials: H1 fails 0, H2 fails 0
+DONE 2500 instances / 10000 trials: H1 fails 0, H2 fails 0
+DESCEND_DONE

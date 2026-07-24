@@ -1,0 +1,4 @@
+[20] flows=60 percut-fails=0 global-fails=0 worst-slack=1
+[40] flows=120 percut-fails=0 global-fails=0 worst-slack=1
+[60] flows=180 percut-fails=0 global-fails=0 worst-slack=1
+STRESS-SMALL DONE 60 inst / 180 flows: percut fails=0, global fails=0, worst slack=1

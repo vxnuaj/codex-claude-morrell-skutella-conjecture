@@ -1,0 +1,5 @@
+[10] flows=20 sl2R''-ok=20 ref-cand=0 repairloop-fails=0 flows-with-O=7 max|O|=4 max-raises=14
+[20] flows=40 sl2R''-ok=40 ref-cand=0 repairloop-fails=0 flows-with-O=16 max|O|=4 max-raises=16
+[30] flows=60 sl2R''-ok=60 ref-cand=0 repairloop-fails=0 flows-with-O=18 max|O|=5 max-raises=16
+[40] flows=80 sl2R''-ok=80 ref-cand=0 repairloop-fails=0 flows-with-O=28 max|O|=6 max-raises=16
+LONG DONE: 40 inst / 80 flows; SL-2R'' ok=80, refutation-candidates=0, repair-loop fails=0; flows with O nonempty: 28; max |O|=6; max raises=16

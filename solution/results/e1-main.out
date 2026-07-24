@@ -1,0 +1,51 @@
+E1: 800 runs (400 instances x 2 chains), final_frac=1.0
+[50/800] {'survives': 50} exact-refs=0
+[100/800] {'survives': 99, 'inconclusive': 1} exact-refs=0
+[150/800] {'survives': 144, 'inconclusive': 6} exact-refs=0
+[200/800] {'survives': 190, 'inconclusive': 10} exact-refs=0
+[250/800] {'survives': 239, 'inconclusive': 11} exact-refs=0
+[300/800] {'survives': 286, 'inconclusive': 14} exact-refs=0
+[350/800] {'survives': 332, 'inconclusive': 18} exact-refs=0
+[400/800] {'survives': 378, 'inconclusive': 22} exact-refs=0
+[450/800] {'survives': 424, 'inconclusive': 26} exact-refs=0
+[500/800] {'survives': 470, 'inconclusive': 30} exact-refs=0
+[550/800] {'survives': 518, 'inconclusive': 32} exact-refs=0
+[600/800] {'survives': 566, 'inconclusive': 34} exact-refs=0
+[650/800] {'survives': 614, 'inconclusive': 36} exact-refs=0
+[700/800] {'survives': 663, 'inconclusive': 37} exact-refs=0
+[750/800] {'survives': 713, 'inconclusive': 37} exact-refs=0
+[800/800] {'survives': 752, 'inconclusive': 48} exact-refs=0
+E1 DONE {'survives': 752, 'inconclusive': 48} exact_refutations: 0
+E1: 800 runs (400 instances x 2 chains), final_frac=1.0
+[50/800] {'survives': 50} exact-refs=0
+[100/800] {'survives': 100} exact-refs=0
+[150/800] {'survives': 150} exact-refs=0
+[200/800] {'survives': 196, 'inconclusive': 4} exact-refs=0
+[250/800] {'survives': 244, 'inconclusive': 6} exact-refs=0
+[300/800] {'survives': 290, 'inconclusive': 10} exact-refs=0
+[350/800] {'survives': 338, 'inconclusive': 12} exact-refs=0
+[400/800] {'survives': 387, 'inconclusive': 13} exact-refs=0
+[450/800] {'survives': 436, 'inconclusive': 14} exact-refs=0
+[500/800] {'survives': 484, 'inconclusive': 16} exact-refs=0
+[550/800] {'survives': 530, 'inconclusive': 20} exact-refs=0
+[600/800] {'survives': 574, 'inconclusive': 26} exact-refs=0
+[650/800] {'survives': 623, 'inconclusive': 27} exact-refs=0
+[700/800] {'survives': 670, 'inconclusive': 30} exact-refs=0
+[750/800] {'survives': 714, 'inconclusive': 36} exact-refs=0
+[800/800] {'survives': 756, 'inconclusive': 44} exact-refs=0
+E1 DONE {'survives': 756, 'inconclusive': 44} exact_refutations: 0
+E1: 600 runs (300 instances x 2 chains), final_frac=1.0
+[50/600] {'survives': 50} exact-refs=0
+[100/600] {'survives': 100} exact-refs=0
+[150/600] {'survives': 150} exact-refs=0
+[200/600] {'survives': 198, 'inconclusive': 2} exact-refs=0
+[250/600] {'survives': 248, 'inconclusive': 2} exact-refs=0
+[300/600] {'survives': 297, 'inconclusive': 3} exact-refs=0
+[350/600] {'survives': 345, 'inconclusive': 5} exact-refs=0
+[400/600] {'survives': 394, 'inconclusive': 6} exact-refs=0
+[450/600] {'survives': 440, 'inconclusive': 10} exact-refs=0
+[500/600] {'survives': 489, 'inconclusive': 11} exact-refs=0
+[550/600] {'survives': 537, 'inconclusive': 13} exact-refs=0
+[600/600] {'survives': 574, 'inconclusive': 26} exact-refs=0
+E1 DONE {'survives': 574, 'inconclusive': 26} exact_refutations: 0
+E1_MAIN_DONE

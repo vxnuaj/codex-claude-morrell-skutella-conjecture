@@ -1,0 +1,50 @@
+/Users/vxuaj/.pyenv/versions/3.13.13/lib/python3.13/site-packages/networkx/utils/backends.py:551: UserWarning: The hashes produced for directed graphs changed in version v3.5 due to a bugfix to track in and out edges separately (see documentation).
+  return self.orig_func(*args, **kwargs)
+queue: 45 instances (0 deduped, 2 too large)
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+[20/45] {'holds': 72, 'inconclusive': 18} (660s)
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+[40/45] {'holds': 92, 'inconclusive': 90} (1781s)
+DONE {'holds': 93, 'inconclusive': 111} 2264s
+/Users/vxuaj/.pyenv/versions/3.13.13/lib/python3.13/site-packages/networkx/utils/backends.py:551: UserWarning: The hashes produced for directed graphs changed in version v3.5 due to a bugfix to track in and out edges separately (see documentation).
+  return self.orig_func(*args, **kwargs)
+queue: 137 instances (13 deduped, 0 too large)
+[20/137] {'holds': 16, 'inconclusive': 4} (46s)
+[40/137] {'holds': 26, 'inconclusive': 14} (132s)
+[60/137] {'holds': 32, 'inconclusive': 28} (244s)
+[80/137] {'holds': 33, 'inconclusive': 47} (390s)
+[100/137] {'holds': 46, 'inconclusive': 54} (440s)
+[120/137] {'holds': 60, 'inconclusive': 60} (493s)
+DONE {'holds': 69, 'inconclusive': 68} 631s
+/Users/vxuaj/.pyenv/versions/3.13.13/lib/python3.13/site-packages/networkx/utils/backends.py:551: UserWarning: The hashes produced for directed graphs changed in version v3.5 due to a bugfix to track in and out edges separately (see documentation).
+  return self.orig_func(*args, **kwargs)
+queue: 165 instances (0 deduped, 135 too large)
+[20/165] {'holds': 8, 'inconclusive': 12} (174s)
+[40/165] {'holds': 12, 'inconclusive': 28} (304s)
+[60/165] {'holds': 17, 'inconclusive': 43} (479s)
+[80/165] {'holds': 26, 'inconclusive': 54} (583s)
+[100/165] {'holds': 32, 'inconclusive': 68} (722s)
+/Users/vxuaj/.pyenv/versions/3.13.13/lib/python3.13/multiprocessing/resource_tracker.py:400: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-4l8qgz4k', '/mp-n516cpuy', '/mp-093x9tsn', '/mp-ptkb30nf', '/mp-a2y3tlo1'}
+  warnings.warn(

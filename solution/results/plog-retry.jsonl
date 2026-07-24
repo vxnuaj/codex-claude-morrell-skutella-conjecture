@@ -1,0 +1,19 @@
+{"name": "dgg-fig5-4", "mode": "vard-max@4", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_4', 'message': '(HiGHS Status 4: Solve error)'}", "secs": 0.01, "retry": true}
+{"name": "chain2x3-d(2, 3, 4)", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3.116'}", "secs": 123.42, "retry": true}
+{"name": "chain2x3-d(2, 3, 3)", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 166.06, "retry": true}
+{"name": "chain2x3-d(2, 3, 3)", "mode": "vard-max@0", "status": "holds", "t": 1e-07, "reason": "", "secs": 190.37, "retry": true}
+{"name": "chain2x3-d(2, 3, 3)", "mode": "vard-max@2", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 1'}", "secs": 190.4, "retry": true}
+{"name": "chain2x3-d(2, 3, 4)", "mode": "vard-max@0", "status": "holds", "t": 1e-07, "reason": "", "secs": 190.49, "retry": true}
+{"name": "chain2x3-d(2, 3, 4)", "mode": "vard-max@2", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 1'}", "secs": 190.67, "retry": true}
+{"name": "chain2x3-d(2, 3, 3)", "mode": "vard-max@1", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 1'}", "secs": 243.73, "retry": true}
+{"name": "chain2x3-d(2, 3, 4)", "mode": "vard-max@1", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 1'}", "secs": 244.6, "retry": true}
+{"name": "chain2x3-d(3, 4, 5)", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 2'}", "secs": 220.33, "retry": true}
+{"name": "chain2x3-d(3, 4, 5)", "mode": "vard-max@0", "status": "holds", "t": 1e-07, "reason": "", "secs": 190.57, "retry": true}
+{"name": "chain2x3-d(3, 4, 5)", "mode": "vard-max@2", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 1'}", "secs": 191.54, "retry": true}
+{"name": "ms-fig4-4-d(2, 3, 4, 5)", "mode": "fixed", "status": "holds", "t": 1e-07, "reason": "", "secs": 35.75, "retry": true}
+{"name": "ms-fig4-4x", "mode": "fixed", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 4.863'}", "secs": 231.54, "retry": true}
+{"name": "chain2x3-d(3, 4, 5)", "mode": "vard-max@1", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 1'}", "secs": 244.19, "retry": true}
+{"name": "ms-fig4-4x", "mode": "vard-max@0", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3'}", "secs": 605.05, "retry": true}
+{"name": "ms-fig4-4x", "mode": "vard-max@2", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3'}", "secs": 618.58, "retry": true}
+{"name": "ms-fig4-4-d(2, 3, 4, 5)", "mode": "vard-max@1", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 2'}", "secs": 518.34, "retry": true}
+{"name": "ms-fig4-4x", "mode": "vard-max@1", "status": "inconclusive", "t": NaN, "reason": "{'status': 'solver_timeout', 'message': 'time limit; dual bound 3'}", "secs": 780.08, "retry": true}

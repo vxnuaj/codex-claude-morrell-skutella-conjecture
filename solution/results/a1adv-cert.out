@@ -1,0 +1,5 @@
+1677 certificate flows on 25 instances (25 replayed)
+[100] worst A1 = 1.0000, spanned=3
+[200] worst A1 = 1.0000, spanned=5
+[300] worst A1 = 1.0000, spanned=5
+A1-ADV(cert) DONE: 343 flows, worst A1 = 1.0000, fully-spanned: 5

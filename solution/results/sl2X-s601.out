@@ -1,0 +1,5 @@
+[25] flows=75 ok=75 ref-cand=0
+[50] flows=150 ok=150 ref-cand=0
+[75] flows=225 ok=225 ref-cand=0
+[100] flows=300 ok=300 ref-cand=0
+SL2 corpus DONE: 300 flows, ok=300, refutation-candidates=0, other=0

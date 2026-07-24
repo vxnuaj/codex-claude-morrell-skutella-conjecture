@@ -1,0 +1,36 @@
+ms-fig3-3 tight t*=-0.0000 tight_arcs=0 locmins=2 H1-bad=0
+ms-fig3-4 tight t*=-0.0000 tight_arcs=0 locmins=2 H1-bad=0
+ms-fig3-5 tight t*=-0.0000 tight_arcs=0 locmins=2 H1-bad=0
+dgg-fig5-2 tight t*=0.0000 tight_arcs=0 locmins=2 H1-bad=0
+dgg-fig5-3 tight t*=0.0000 tight_arcs=0 locmins=3 H1-bad=0
+dgg-fig5-4 tight t*=0.0000 tight_arcs=0 locmins=4 H1-bad=0
+dgg-fig5-5 tight t*=0.0000 tight_arcs=0 locmins=5 H1-bad=0
+k33 slack t*=-0.5000 tight_arcs=0 locmins=1 H1-bad=0
+chain2x2-d(4, 3, 2) slack t*=-0.5000 tight_arcs=0 locmins=4 H1-bad=0
+hole-1 tight t*=-0.0000 tight_arcs=0 locmins=3 H1-bad=0
+hole-2 tight t*=-0.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-3 slack t*=-5.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-4 slack t*=-4.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-8 tight t*=-0.0000 tight_arcs=0 locmins=2 H1-bad=0
+hole-9 tight t*=0.0000 tight_arcs=0 locmins=2 H1-bad=0
+hole-11 slack t*=-4.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-12 slack t*=-4.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-14 tight t*=0.0000 tight_arcs=0 locmins=3 H1-bad=0
+hole-15 slack t*=-1.0000 tight_arcs=0 locmins=2 H1-bad=0
+hole-16 slack t*=-1.0000 tight_arcs=0 locmins=3 H1-bad=0
+hole-21 slack t*=-1.0000 tight_arcs=0 locmins=3 H1-bad=0
+hole-22 slack t*=-0.5000 tight_arcs=0 locmins=2 H1-bad=0
+hole-23 slack t*=-0.5000 tight_arcs=0 locmins=2 H1-bad=0
+hole-25 slack t*=-6.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-27 slack t*=-0.5000 tight_arcs=0 locmins=3 H1-bad=0
+hole-28 slack t*=-0.6667 tight_arcs=0 locmins=1 H1-bad=0
+hole-29 slack t*=-2.0000 tight_arcs=0 locmins=2 H1-bad=0
+hole-33 slack t*=-0.5000 tight_arcs=0 locmins=5 H1-bad=0
+hole-34 slack t*=-1.0000 tight_arcs=0 locmins=3 H1-bad=0
+hole-35 slack t*=-5.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-36 slack t*=-4.0000 tight_arcs=0 locmins=2 H1-bad=0
+hole-39 tight t*=-0.0000 tight_arcs=0 locmins=2 H1-bad=0
+hole-41 slack t*=-3.0000 tight_arcs=0 locmins=1 H1-bad=0
+hole-43 slack t*=-1.0000 tight_arcs=0 locmins=2 H1-bad=0
+hole-44 slack t*=-1.0000 tight_arcs=0 locmins=2 H1-bad=0
+HOLES DONE

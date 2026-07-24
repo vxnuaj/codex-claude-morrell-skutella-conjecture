@@ -1,0 +1,2 @@
+{"error": "lp_infeasible", "n_c4good": 3, "min_damage_over_members": 0, "inst": "a0adv-s1-11", "demands": ["5", "4", "3"]}
+{"event": "done", "instances": 40, "evaluated": 17, "flags": 0, "worst": 0.0}

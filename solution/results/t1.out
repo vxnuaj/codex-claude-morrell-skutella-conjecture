@@ -1,0 +1,13 @@
+[50] T0 fails=0 tree fails=0
+[50] T0 fails=0 tree fails=0
+[50] T0 fails=0 tree fails=0
+[100] T0 fails=0 tree fails=0
+[100] T0 fails=0 tree fails=0
+[100] T0 fails=0 tree fails=0
+[150] T0 fails=0 tree fails=0
+T1 DONE 150 instances: T0 failures=0, tree failures=0
+[150] T0 fails=0 tree fails=0
+T1 DONE 150 instances: T0 failures=0, tree failures=0
+[150] T0 fails=0 tree fails=0
+T1 DONE 150 instances: T0 failures=0, tree failures=0
+T1_DONE

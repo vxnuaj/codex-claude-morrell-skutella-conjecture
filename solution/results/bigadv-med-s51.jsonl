@@ -1,0 +1,67 @@
+{"inst": "big-s51-0", "n": 7, "arcs": 11, "k": 3, "demands": ["9", "9", "3"], "status": "holds", "iters": 1, "t": 1e-07, "why": null}
+{"inst": "big-s51-1", "n": 10, "arcs": 17, "k": 5, "demands": ["2", "9", "5", "9", "8"], "status": "holds", "iters": 3, "t": -9.0, "why": null}
+{"inst": "big-s51-2", "n": 4, "arcs": 4, "k": 3, "demands": ["7", "4", "9"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-3", "n": 7, "arcs": 10, "k": 3, "demands": ["7", "5", "8"], "status": "holds", "iters": 3, "t": 1e-07, "why": null}
+{"inst": "big-s51-4", "n": 9, "arcs": 21, "k": 5, "demands": ["7", "1", "6", "9", "8"], "status": "holds", "iters": 4, "t": 1e-07, "why": null}
+{"inst": "big-s51-5", "n": 10, "arcs": 17, "k": 5, "demands": ["5", "7", "4", "5", "2"], "status": "holds", "iters": 1, "t": 1e-07, "why": null}
+{"inst": "big-s51-0", "n": 7, "arcs": 11, "k": 3, "demands": ["9", "9", "3"], "status": "holds", "iters": 1, "t": 1e-07, "why": null}
+{"inst": "big-s51-1", "n": 10, "arcs": 17, "k": 5, "demands": ["2", "9", "5", "9", "8"], "status": "holds", "iters": 3, "t": -9.0, "why": null}
+{"inst": "big-s51-2", "n": 4, "arcs": 4, "k": 3, "demands": ["7", "4", "9"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-3", "n": 7, "arcs": 10, "k": 3, "demands": ["7", "5", "8"], "status": "holds", "iters": 3, "t": 1e-07, "why": null}
+{"inst": "big-s51-4", "n": 9, "arcs": 21, "k": 5, "demands": ["7", "1", "6", "9", "8"], "status": "holds", "iters": 4, "t": 1e-07, "why": null}
+{"inst": "big-s51-5", "n": 10, "arcs": 17, "k": 5, "demands": ["5", "7", "4", "5", "2"], "status": "holds", "iters": 1, "t": 1e-07, "why": null}
+{"inst": "big-s51-6", "n": 14, "arcs": 45, "k": 5, "demands": ["5", "4", "5", "9", "9"], "status": "inconclusive", "iters": 15, "t": null, "why": "lp"}
+{"inst": "big-s51-7", "n": 10, "arcs": 25, "k": 4, "demands": ["5", "2", "8", "1"], "status": "holds", "iters": 1, "t": -8.0, "why": null}
+{"inst": "big-s51-8", "n": 9, "arcs": 16, "k": 4, "demands": ["4", "4", "9", "4"], "status": "holds", "iters": 4, "t": 1e-07, "why": null}
+{"inst": "big-s51-9", "n": 6, "arcs": 9, "k": 5, "demands": ["1", "2", "8", "5", "6"], "status": "holds", "iters": 1, "t": -3.0, "why": null}
+{"inst": "big-s51-10", "n": 6, "arcs": 6, "k": 3, "demands": ["6", "5", "5"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-11", "n": 12, "arcs": 36, "k": 4, "demands": ["5", "8", "8", "9"], "status": "inconclusive", "iters": 31, "t": null, "why": "lp"}
+{"inst": "big-s51-12", "n": 9, "arcs": 16, "k": 5, "demands": ["7", "9", "8", "6", "9"], "status": "holds", "iters": 29, "t": 1e-07, "why": null}
+{"inst": "big-s51-13", "n": 7, "arcs": 11, "k": 4, "demands": ["3", "7", "7", "8"], "status": "holds", "iters": 4, "t": -8.0, "why": null}
+{"inst": "big-s51-14", "n": 7, "arcs": 11, "k": 3, "demands": ["3", "2", "4"], "status": "holds", "iters": 1, "t": -2.0, "why": null}
+{"inst": "big-s51-15", "n": 8, "arcs": 13, "k": 3, "demands": ["7", "8", "6"], "status": "holds", "iters": 1, "t": -2.0, "why": null}
+{"inst": "big-s51-16", "n": 10, "arcs": 16, "k": 4, "demands": ["2", "5", "5", "5"], "status": "holds", "iters": 1, "t": 0.0, "why": null}
+{"inst": "big-s51-17", "n": 8, "arcs": 13, "k": 4, "demands": ["2", "7", "6", "5"], "status": "holds", "iters": 1, "t": 0.0, "why": null}
+{"inst": "big-s51-18", "n": 6, "arcs": 11, "k": 5, "demands": ["8", "6", "1", "6", "9"], "status": "holds", "iters": 3, "t": 1e-07, "why": null}
+{"inst": "big-s51-19", "n": 7, "arcs": 10, "k": 4, "demands": ["8", "6", "8", "8"], "status": "holds", "iters": 2, "t": 1e-07, "why": null}
+{"inst": "big-s51-20", "n": 8, "arcs": 11, "k": 4, "demands": ["3", "7", "4", "8"], "status": "holds", "iters": 3, "t": 1e-07, "why": null}
+{"inst": "big-s51-21", "n": 8, "arcs": 12, "k": 3, "demands": ["5", "8", "1"], "status": "holds", "iters": 1, "t": 0.0, "why": null}
+{"inst": "big-s51-22", "n": 7, "arcs": 11, "k": 3, "demands": ["4", "5", "7"], "status": "holds", "iters": 1, "t": -2.0, "why": null}
+{"inst": "big-s51-23", "n": 7, "arcs": 8, "k": 5, "demands": ["3", "5", "5", "2", "8"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-24", "n": 9, "arcs": 15, "k": 5, "demands": ["7", "4", "1", "4", "9"], "status": "holds", "iters": 4, "t": -9.0, "why": null}
+{"inst": "big-s51-25", "n": 7, "arcs": 10, "k": 5, "demands": ["4", "5", "7", "8", "6"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-26", "n": 12, "arcs": 34, "k": 4, "demands": ["3", "8", "5", "5"], "status": "holds", "iters": 23, "t": 1e-07, "why": null}
+{"inst": "big-s51-27", "n": 6, "arcs": 5, "k": 5, "demands": ["3", "4", "5", "3", "1"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-28", "n": 10, "arcs": 24, "k": 3, "demands": ["9", "8", "9"], "status": "holds", "iters": 7, "t": 1e-07, "why": null}
+{"inst": "big-s51-29", "n": 10, "arcs": 21, "k": 5, "demands": ["6", "2", "3", "5", "4"], "status": "holds", "iters": 1, "t": 1e-07, "why": null}
+{"inst": "big-s51-30", "n": 6, "arcs": 7, "k": 3, "demands": ["5", "9", "4"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-31", "n": 11, "arcs": 23, "k": 4, "demands": ["2", "3", "9", "3"], "status": "holds", "iters": 0, "t": -7.0, "why": null}
+{"inst": "big-s51-32", "n": 9, "arcs": 20, "k": 5, "demands": ["3", "4", "5", "8", "4"], "status": "holds", "iters": 24, "t": 1e-07, "why": null}
+{"inst": "big-s51-33", "n": 6, "arcs": 7, "k": 3, "demands": ["9", "3", "3"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-34", "n": 8, "arcs": 12, "k": 3, "demands": ["4", "7", "9"], "status": "holds", "iters": 2, "t": -5.0, "why": null}
+{"inst": "big-s51-35", "n": 6, "arcs": 8, "k": 4, "demands": ["9", "9", "6", "2"], "status": "holds", "iters": 1, "t": 0.0, "why": null}
+{"inst": "big-s51-36", "n": 11, "arcs": 31, "k": 4, "demands": ["1", "9", "3", "6"], "status": "holds", "iters": 20, "t": 1e-07, "why": null}
+{"inst": "big-s51-37", "n": 8, "arcs": 10, "k": 4, "demands": ["6", "9", "6", "2"], "status": "holds", "iters": 2, "t": -9.0, "why": null}
+{"inst": "big-s51-38", "n": 12, "arcs": 37, "k": 5, "demands": ["9", "6", "4", "3", "2"], "status": "holds", "iters": 12, "t": 1e-07, "why": null}
+{"inst": "big-s51-39", "n": 10, "arcs": 15, "k": 5, "demands": ["1", "9", "6", "8", "6"], "status": "holds", "iters": 2, "t": -9.0, "why": null}
+{"inst": "big-s51-40", "n": 8, "arcs": 13, "k": 4, "demands": ["7", "1", "6", "2"], "status": "holds", "iters": 1, "t": 1e-07, "why": null}
+{"inst": "big-s51-41", "n": 12, "arcs": 18, "k": 4, "demands": ["8", "6", "9", "3"], "status": "holds", "iters": 6, "t": 1e-07, "why": null}
+{"inst": "big-s51-42", "n": 9, "arcs": 21, "k": 5, "demands": ["5", "9", "7", "7", "6"], "status": "holds", "iters": 18, "t": 1e-07, "why": null}
+{"inst": "big-s51-43", "n": 8, "arcs": 11, "k": 5, "demands": ["8", "4", "6", "8", "8"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-44", "n": 13, "arcs": 39, "k": 3, "demands": ["7", "8", "8"], "status": "holds", "iters": 19, "t": 1e-07, "why": null}
+{"inst": "big-s51-45", "n": 7, "arcs": 9, "k": 4, "demands": ["5", "1", "5", "9"], "status": "holds", "iters": 1, "t": -4.0, "why": null}
+{"inst": "big-s51-46", "n": 10, "arcs": 20, "k": 3, "demands": ["8", "6", "2"], "status": "holds", "iters": 5, "t": 1e-07, "why": null}
+{"inst": "big-s51-47", "n": 13, "arcs": 46, "k": 4, "demands": ["9", "8", "2", "4"], "status": "holds", "iters": 11, "t": -9.0, "why": null}
+{"inst": "big-s51-48", "n": 7, "arcs": 9, "k": 5, "demands": ["2", "4", "4", "4", "4"], "status": "holds", "iters": 1, "t": 0.0, "why": null}
+{"inst": "big-s51-49", "n": 6, "arcs": 5, "k": 3, "demands": ["8", "1", "5"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-50", "n": 4, "arcs": 4, "k": 3, "demands": ["1", "6", "1"], "status": "holds", "iters": 1, "t": 0.0, "why": null}
+{"inst": "big-s51-51", "n": 6, "arcs": 11, "k": 3, "demands": ["5", "5", "4"], "status": "holds", "iters": 1, "t": -5.0, "why": null}
+{"inst": "big-s51-52", "n": 7, "arcs": 11, "k": 4, "demands": ["6", "7", "5", "3"], "status": "holds", "iters": 0, "t": 0.0, "why": null}
+{"inst": "big-s51-53", "n": 7, "arcs": 9, "k": 3, "demands": ["8", "2", "5"], "status": "holds", "iters": 2, "t": -3.0, "why": null}
+{"inst": "big-s51-54", "n": 5, "arcs": 6, "k": 3, "demands": ["4", "6", "9"], "status": "holds", "iters": 1, "t": 0.0, "why": null}
+{"inst": "big-s51-55", "n": 7, "arcs": 12, "k": 5, "demands": ["1", "6", "2", "2", "1"], "status": "holds", "iters": 1, "t": -5.0, "why": null}
+{"inst": "big-s51-56", "n": 11, "arcs": 24, "k": 5, "demands": ["7", "5", "7", "7", "9"], "status": "inconclusive", "iters": 33, "t": null, "why": "wall"}
+{"inst": "big-s51-57", "n": 8, "arcs": 14, "k": 3, "demands": ["8", "4", "3"], "status": "holds", "iters": 3, "t": -8.0, "why": null}
+{"inst": "big-s51-58", "n": 6, "arcs": 13, "k": 5, "demands": ["1", "9", "6", "2", "6"], "status": "holds", "iters": 5, "t": -11.0, "why": null}
+{"inst": "big-s51-59", "n": 10, "arcs": 22, "k": 3, "demands": ["6", "9", "6"], "status": "holds", "iters": 0, "t": -9.0, "why": null}
+{"event": "done", "counts": {"holds": 57, "inconclusive": 3}}

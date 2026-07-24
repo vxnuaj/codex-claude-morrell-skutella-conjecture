@@ -1,0 +1,20 @@
+[10] {'holds': 9, 'inconclusive': 1}
+[20] {'holds': 18, 'inconclusive': 2}
+[10] {'holds': 8, 'inconclusive': 2}
+[20] {'holds': 18, 'inconclusive': 2}
+[30] {'holds': 28, 'inconclusive': 2}
+[40] {'holds': 38, 'inconclusive': 2}
+[30] {'holds': 28, 'inconclusive': 2}
+[50] {'holds': 48, 'inconclusive': 2}
+[40] {'holds': 38, 'inconclusive': 2}
+[50] {'holds': 48, 'inconclusive': 2}
+[60] {'holds': 56, 'inconclusive': 4}
+DONE {'holds': 56, 'inconclusive': 4}
+[60] {'holds': 57, 'inconclusive': 3}
+DONE {'holds': 57, 'inconclusive': 3}
+[10] {'inconclusive': 10}
+[10] {'inconclusive': 10}
+[10] {'inconclusive': 10}
+[10] {'inconclusive': 10}
+[10] {'inconclusive': 10}
+[10] {'inconclusive': 10}

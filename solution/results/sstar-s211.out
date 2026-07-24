@@ -1,0 +1,5 @@
+[25] flows=75 sstar-infeasible=17 lp/hoffman-mismatch=0
+[50] flows=150 sstar-infeasible=23 lp/hoffman-mismatch=0
+[75] flows=225 sstar-infeasible=39 lp/hoffman-mismatch=0
+[100] flows=300 sstar-infeasible=49 lp/hoffman-mismatch=0
+DONE 120 inst / 360 flows: S* infeasible on 59 (16.4%), LP/Hoffman mismatches 0

@@ -1,0 +1,401 @@
+{"name": "rand-s2-1", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "5", "6"], "n_routings": 1, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-1", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "5", "6"], "n_routings": 1, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-2", "n_nodes": 8, "n_arcs": 13, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 54, "status": "holds", "t": -0.0, "iters": 6, "secs": 0.24}
+{"name": "rand-s2-3", "n_nodes": 7, "n_arcs": 8, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 3, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-4", "n_nodes": 6, "n_arcs": 10, "k": 2, "demands": ["3", "5"], "n_routings": 6, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-5", "n_nodes": 9, "n_arcs": 22, "k": 3, "demands": ["2", "3", "5"], "n_routings": 1152, "status": "holds", "t": 1.0052418853691527e-14, "iters": 12, "secs": 3.59}
+{"name": "rand-s2-6", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "5", "6"], "n_routings": 1, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-7", "n_nodes": 10, "n_arcs": 22, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 792, "status": "holds", "t": -0.33333333333333304, "iters": 6, "secs": 0.34}
+{"name": "rand-s2-8", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "5", "6"], "n_routings": 2, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-10", "n_nodes": 9, "n_arcs": 23, "k": 2, "demands": ["2", "3"], "n_routings": 40, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-11", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["2", "3", "6"], "n_routings": 4, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-12", "n_nodes": 6, "n_arcs": 5, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 1, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-13", "n_nodes": 7, "n_arcs": 9, "k": 3, "demands": ["2", "2", "3"], "n_routings": 6, "status": "inconclusive", "t": NaN, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-14", "n_nodes": 8, "n_arcs": 13, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 14, "status": "holds", "t": -0.9999999999999987, "iters": 2, "secs": 0.01}
+{"name": "rand-s2-15", "n_nodes": 9, "n_arcs": 27, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 25920, "status": "inconclusive", "t": NaN, "iters": 31, "secs": 247.86}
+{"name": "rand-s2-18", "n_nodes": 10, "n_arcs": 23, "k": 3, "demands": ["2", "2", "3"], "n_routings": 198, "status": "holds", "t": -0.0, "iters": 6, "secs": 1.35}
+{"name": "rand-s2-20", "n_nodes": 8, "n_arcs": 12, "k": 2, "demands": ["3", "5"], "n_routings": 6, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-21", "n_nodes": 7, "n_arcs": 16, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 440, "status": "holds", "t": 1.9984014443252813e-13, "iters": 16, "secs": 35.8}
+{"name": "rand-s2-22", "n_nodes": 7, "n_arcs": 13, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 40, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-23", "n_nodes": 6, "n_arcs": 12, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 80, "status": "holds", "t": -0.5, "iters": 10, "secs": 1.45}
+{"name": "rand-s2-24", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 6, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-25", "n_nodes": 10, "n_arcs": 17, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 72, "status": "holds", "t": -0.49999999999992684, "iters": 11, "secs": 1.07}
+{"name": "rand-s2-27", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["3", "4"], "n_routings": 136, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.02}
+{"name": "rand-s2-28", "n_nodes": 10, "n_arcs": 28, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 66248, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 115.05}
+{"name": "rand-s2-30", "n_nodes": 5, "n_arcs": 7, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 8, "status": "holds", "t": -7.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-31", "n_nodes": 9, "n_arcs": 29, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 1536, "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "rand-s2-32", "n_nodes": 3, "n_arcs": 3, "k": 2, "demands": ["3", "4"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-33", "n_nodes": 8, "n_arcs": 14, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 16, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-34", "n_nodes": 8, "n_arcs": 17, "k": 3, "demands": ["2", "3", "5"], "n_routings": 864, "status": "holds", "t": -0.0, "iters": 13, "secs": 3.55}
+{"name": "rand-s2-35", "n_nodes": 9, "n_arcs": 15, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 80, "status": "inconclusive", "t": NaN, "iters": 1, "secs": 0.04}
+{"name": "rand-s2-36", "n_nodes": 11, "n_arcs": 39, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 71744, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 99.79}
+{"name": "rand-s2-37", "n_nodes": 7, "n_arcs": 13, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 84, "status": "holds", "t": -0.6666666666666627, "iters": 6, "secs": 0.41}
+{"name": "rand-s2-38", "n_nodes": 10, "n_arcs": 22, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 340, "status": "holds", "t": -0.4999999999999808, "iters": 4, "secs": 0.12}
+{"name": "rand-s2-39", "n_nodes": 7, "n_arcs": 11, "k": 3, "demands": ["2", "5", "6"], "n_routings": 24, "status": "holds", "t": -0.499999, "iters": 5, "secs": 0.33}
+{"name": "rand-s2-40", "n_nodes": 9, "n_arcs": 20, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 240, "status": "holds", "t": -0.0, "iters": 8, "secs": 1.12}
+{"name": "rand-s2-42", "n_nodes": 6, "n_arcs": 10, "k": 3, "demands": ["3", "4", "4"], "n_routings": 12, "status": "holds", "t": 0.0, "iters": 3, "secs": 0.03}
+{"name": "rand-s2-43", "n_nodes": 7, "n_arcs": 13, "k": 3, "demands": ["2", "3", "5"], "n_routings": 16, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-44", "n_nodes": 8, "n_arcs": 17, "k": 3, "demands": ["3", "4", "4"], "n_routings": 20, "status": "holds", "t": -0.49999999999999983, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-45", "n_nodes": 7, "n_arcs": 16, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 195, "status": "holds", "t": 3.333322506348771e-10, "iters": 19, "secs": 29.38}
+{"name": "rand-s2-46", "n_nodes": 9, "n_arcs": 21, "k": 3, "demands": ["2", "3", "5"], "n_routings": 782, "status": "inconclusive", "t": NaN, "iters": 15, "secs": 34.1}
+{"name": "rand-s2-47", "n_nodes": 7, "n_arcs": 10, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 24, "status": "holds", "t": -0.4999999999999937, "iters": 5, "secs": 0.15}
+{"name": "rand-s2-48", "n_nodes": 9, "n_arcs": 24, "k": 3, "demands": ["2", "3", "3"], "n_routings": 80, "status": "holds", "t": -0.4999999999999994, "iters": 2, "secs": 0.06}
+{"name": "rand-s2-49", "n_nodes": 6, "n_arcs": 8, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 40, "status": "holds", "t": -0.0, "iters": 4, "secs": 0.19}
+{"name": "rand-s2-50", "n_nodes": 5, "n_arcs": 6, "k": 2, "demands": ["3", "5"], "n_routings": 4, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-54", "n_nodes": 6, "n_arcs": 7, "k": 3, "demands": ["2", "3", "3"], "n_routings": 3, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-55", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 8, "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-56", "n_nodes": 7, "n_arcs": 10, "k": 3, "demands": ["2", "5", "6"], "n_routings": 5, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-57", "n_nodes": 8, "n_arcs": 13, "k": 3, "demands": ["2", "3", "5"], "n_routings": 40, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-58", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["2", "3", "4"], "n_routings": 3, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-59", "n_nodes": 10, "n_arcs": 18, "k": 3, "demands": ["2", "3", "3"], "n_routings": 28, "status": "holds", "t": -0.49999999999999306, "iters": 3, "secs": 0.03}
+{"name": "rand-s2-60", "n_nodes": 8, "n_arcs": 17, "k": 3, "demands": ["2", "3", "4"], "n_routings": 66, "status": "holds", "t": -0.5, "iters": 5, "secs": 0.11}
+{"name": "rand-s2-61", "n_nodes": 6, "n_arcs": 10, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 60, "status": "holds", "t": 5.906505931095815e-14, "iters": 5, "secs": 0.23}
+{"name": "rand-s2-62", "n_nodes": 5, "n_arcs": 4, "k": 3, "demands": ["1", "2", "3"], "n_routings": 1, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-63", "n_nodes": 9, "n_arcs": 24, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 4600, "status": "inconclusive", "t": NaN, "iters": 27, "secs": 147.55}
+{"name": "rand-s2-64", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 6, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-65", "n_nodes": 9, "n_arcs": 22, "k": 3, "demands": ["3", "4", "5"], "n_routings": 168, "status": "holds", "t": -0.5, "iters": 11, "secs": 1.28}
+{"name": "rand-s2-66", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "2", "3"], "n_routings": 4, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-67", "n_nodes": 9, "n_arcs": 23, "k": 3, "demands": ["3", "4", "4"], "n_routings": 264, "status": "holds", "t": -0.0, "iters": 21, "secs": 82.1}
+{"name": "rand-s2-68", "n_nodes": 6, "n_arcs": 7, "k": 3, "demands": ["3", "4", "4"], "n_routings": 8, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-69", "n_nodes": 6, "n_arcs": 11, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 216, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-70", "n_nodes": 9, "n_arcs": 22, "k": 3, "demands": ["3", "4", "5"], "n_routings": 1936, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 48.21}
+{"name": "rand-s2-71", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 3, "status": "holds", "t": -2.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-72", "n_nodes": 9, "n_arcs": 23, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 2184, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 57.57}
+{"name": "rand-s2-73", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 36, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-74", "n_nodes": 7, "n_arcs": 11, "k": 3, "demands": ["1", "2", "3"], "n_routings": 18, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-76", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 8, "status": "holds", "t": 0.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-79", "n_nodes": 8, "n_arcs": 14, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 32, "status": "holds", "t": -0.0, "iters": 3, "secs": 0.06}
+{"name": "rand-s2-81", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "3", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-82", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-83", "n_nodes": 8, "n_arcs": 18, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 720, "status": "holds", "t": -0.0, "iters": 3, "secs": 0.07}
+{"name": "rand-s2-84", "n_nodes": 7, "n_arcs": 14, "k": 3, "demands": ["2", "3", "3"], "n_routings": 66, "status": "holds", "t": -0.49999999999998423, "iters": 9, "secs": 1.04}
+{"name": "rand-s2-85", "n_nodes": 7, "n_arcs": 16, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 156, "status": "holds", "t": 2.0178075864821716e-13, "iters": 4, "secs": 0.13}
+{"name": "rand-s2-86", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 2, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-87", "n_nodes": 9, "n_arcs": 26, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 86, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-88", "n_nodes": 6, "n_arcs": 8, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 4, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-89", "n_nodes": 3, "n_arcs": 3, "k": 2, "demands": ["2", "3"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-90", "n_nodes": 7, "n_arcs": 10, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 216, "status": "holds", "t": -0.0, "iters": 8, "secs": 0.46}
+{"name": "rand-s2-91", "n_nodes": 8, "n_arcs": 20, "k": 3, "demands": ["2", "5", "6"], "n_routings": 105, "status": "holds", "t": -0.3999999999999999, "iters": 7, "secs": 1.08}
+{"name": "rand-s2-93", "n_nodes": 5, "n_arcs": 4, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 1, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-94", "n_nodes": 8, "n_arcs": 14, "k": 3, "demands": ["2", "3", "5"], "n_routings": 36, "status": "holds", "t": -0.0, "iters": 4, "secs": 0.12}
+{"name": "rand-s2-95", "n_nodes": 8, "n_arcs": 18, "k": 3, "demands": ["1", "2", "3"], "n_routings": 17, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-96", "n_nodes": 8, "n_arcs": 17, "k": 3, "demands": ["4", "6", "9"], "n_routings": 126, "status": "holds", "t": -0.3333333333333333, "iters": 9, "secs": 0.74}
+{"name": "rand-s2-98", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["3", "4", "5"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-100", "n_nodes": 8, "n_arcs": 12, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 120, "status": "holds", "t": -0.0, "iters": 7, "secs": 0.44}
+{"name": "rand-s2-101", "n_nodes": 7, "n_arcs": 14, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 80, "status": "holds", "t": -0.9999999999999885, "iters": 13, "secs": 1.85}
+{"name": "rand-s2-103", "n_nodes": 9, "n_arcs": 22, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 11250, "status": "holds", "t": 0.0, "iters": 21, "secs": 39.9}
+{"name": "rand-s2-104", "n_nodes": 8, "n_arcs": 17, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 80, "status": "holds", "t": -3.757693103285951e-14, "iters": 5, "secs": 0.34}
+{"name": "rand-s2-105", "n_nodes": 8, "n_arcs": 15, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 300, "status": "holds", "t": -0.0, "iters": 21, "secs": 43.36}
+{"name": "rand-s2-106", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "3", "4"], "n_routings": 1, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-107", "n_nodes": 7, "n_arcs": 13, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 64, "status": "holds", "t": 1.4735687417752116e-15, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-108", "n_nodes": 10, "n_arcs": 26, "k": 2, "demands": ["3", "5"], "n_routings": 378, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 164.27}
+{"name": "rand-s2-109", "n_nodes": 4, "n_arcs": 6, "k": 3, "demands": ["1", "2", "3"], "n_routings": 8, "status": "holds", "t": -0.49999999999999956, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-110", "n_nodes": 9, "n_arcs": 24, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 11160, "status": "holds", "t": -0.0, "iters": 17, "secs": 31.86}
+{"name": "rand-s2-111", "n_nodes": 5, "n_arcs": 8, "k": 3, "demands": ["1", "2", "3"], "n_routings": 15, "status": "inconclusive", "t": NaN, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-112", "n_nodes": 4, "n_arcs": 3, "k": 2, "demands": ["3", "5"], "n_routings": 1, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-113", "n_nodes": 9, "n_arcs": 17, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 110, "status": "holds", "t": -0.0, "iters": 11, "secs": 1.64}
+{"name": "rand-s2-114", "n_nodes": 9, "n_arcs": 21, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 120, "status": "holds", "t": -1.000000000000014, "iters": 5, "secs": 0.37}
+{"name": "rand-s2-115", "n_nodes": 8, "n_arcs": 18, "k": 3, "demands": ["2", "2", "3"], "n_routings": 456, "status": "holds", "t": 8.67209667404964e-15, "iters": 18, "secs": 28.17}
+{"name": "rand-s2-117", "n_nodes": 8, "n_arcs": 14, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 64, "status": "holds", "t": -0.6666666666666665, "iters": 6, "secs": 0.12}
+{"name": "rand-s2-118", "n_nodes": 11, "n_arcs": 24, "k": 3, "demands": ["2", "3", "6"], "n_routings": 114, "status": "holds", "t": -0.0, "iters": 5, "secs": 0.23}
+{"name": "rand-s2-119", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["1", "2", "3"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-120", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["3", "4", "4"], "n_routings": 12, "status": "holds", "t": -0.4999999999999655, "iters": 2, "secs": 0.03}
+{"name": "rand-s2-122", "n_nodes": 12, "n_arcs": 35, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 1800, "status": "holds", "t": -0.33333333333333304, "iters": 5, "secs": 0.37}
+{"name": "rand-s2-123", "n_nodes": 8, "n_arcs": 12, "k": 2, "demands": ["4", "5"], "n_routings": 8, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-124", "n_nodes": 8, "n_arcs": 16, "k": 3, "demands": ["2", "3", "3"], "n_routings": 22, "status": "holds", "t": 0.0, "iters": 2, "secs": 0.01}
+{"name": "rand-s2-126", "n_nodes": 4, "n_arcs": 5, "k": 3, "demands": ["2", "3", "3"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-127", "n_nodes": 6, "n_arcs": 5, "k": 3, "demands": ["2", "3", "5"], "n_routings": 1, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-131", "n_nodes": 6, "n_arcs": 11, "k": 3, "demands": ["2", "3", "3"], "n_routings": 24, "status": "holds", "t": -0.0, "iters": 5, "secs": 0.16}
+{"name": "rand-s2-133", "n_nodes": 6, "n_arcs": 11, "k": 3, "demands": ["2", "2", "3"], "n_routings": 28, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-134", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "3", "5"], "n_routings": 1, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-135", "n_nodes": 5, "n_arcs": 7, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 4, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-136", "n_nodes": 6, "n_arcs": 7, "k": 3, "demands": ["2", "5", "6"], "n_routings": 6, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-137", "n_nodes": 9, "n_arcs": 27, "k": 3, "demands": ["2", "3", "3"], "n_routings": 2516, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 93.88}
+{"name": "rand-s2-138", "n_nodes": 10, "n_arcs": 35, "k": 3, "demands": ["3", "4", "5"], "n_routings": 1479, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 110.49}
+{"name": "rand-s2-139", "n_nodes": 10, "n_arcs": 24, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 209, "status": "holds", "t": -0.0, "iters": 11, "secs": 4.75}
+{"name": "rand-s2-140", "n_nodes": 8, "n_arcs": 12, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 36, "status": "holds", "t": -0.49999999999999656, "iters": 4, "secs": 0.1}
+{"name": "rand-s2-141", "n_nodes": 10, "n_arcs": 24, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 1456, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 126.36}
+{"name": "rand-s2-142", "n_nodes": 7, "n_arcs": 9, "k": 3, "demands": ["2", "3", "5"], "n_routings": 4, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-144", "n_nodes": 10, "n_arcs": 30, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 2400, "status": "inconclusive", "t": NaN, "iters": 33, "secs": 197.56}
+{"name": "rand-s2-145", "n_nodes": 6, "n_arcs": 12, "k": 3, "demands": ["2", "2", "3"], "n_routings": 60, "status": "holds", "t": -0.4999999999999983, "iters": 4, "secs": 0.1}
+{"name": "rand-s2-148", "n_nodes": 8, "n_arcs": 13, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 14, "status": "holds", "t": -0.9999999999999939, "iters": 1, "secs": 0.02}
+{"name": "rand-s2-151", "n_nodes": 7, "n_arcs": 13, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 495, "status": "holds", "t": 3.552713678800501e-15, "iters": 23, "secs": 69.56}
+{"name": "rand-s2-152", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["3", "4", "4"], "n_routings": 2, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-153", "n_nodes": 9, "n_arcs": 19, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 440, "status": "holds", "t": -0.0, "iters": 10, "secs": 4.54}
+{"name": "rand-s2-155", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["1", "2", "3"], "n_routings": 8, "status": "holds", "t": -0.49999999999999956, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-156", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-157", "n_nodes": 6, "n_arcs": 9, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 10, "status": "holds", "t": -0.4999999999999991, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-158", "n_nodes": 6, "n_arcs": 8, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 8, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-159", "n_nodes": 6, "n_arcs": 6, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 4, "status": "holds", "t": -3.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-160", "n_nodes": 8, "n_arcs": 15, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 252, "status": "holds", "t": -2.999999999999994, "iters": 1, "secs": 0.02}
+{"name": "rand-s2-161", "n_nodes": 8, "n_arcs": 12, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 12, "status": "holds", "t": -1.4999999999999996, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-162", "n_nodes": 8, "n_arcs": 11, "k": 3, "demands": ["2", "2", "3"], "n_routings": 20, "status": "holds", "t": -0.49999999999999944, "iters": 3, "secs": 0.04}
+{"name": "rand-s2-164", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["2", "3", "5"], "n_routings": 4, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-165", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["2", "3", "6"], "n_routings": 4, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-166", "n_nodes": 6, "n_arcs": 10, "k": 3, "demands": ["2", "3", "3"], "n_routings": 21, "status": "holds", "t": -0.49999999999999944, "iters": 1, "secs": 0.02}
+{"name": "rand-s2-167", "n_nodes": 7, "n_arcs": 14, "k": 3, "demands": ["2", "3", "3"], "n_routings": 35, "status": "holds", "t": -0.499999999999493, "iters": 5, "secs": 0.26}
+{"name": "rand-s2-168", "n_nodes": 6, "n_arcs": 12, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 240, "status": "holds", "t": -0.0, "iters": 14, "secs": 6.8}
+{"name": "rand-s2-169", "n_nodes": 10, "n_arcs": 23, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 1782, "status": "holds", "t": -0.9999999999999989, "iters": 7, "secs": 0.26}
+{"name": "rand-s2-170", "n_nodes": 7, "n_arcs": 11, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 60, "status": "holds", "t": -1.0, "iters": 8, "secs": 0.88}
+{"name": "rand-s2-171", "n_nodes": 6, "n_arcs": 5, "k": 3, "demands": ["2", "3", "3"], "n_routings": 1, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-172", "n_nodes": 5, "n_arcs": 7, "k": 2, "demands": ["3", "4"], "n_routings": 9, "status": "holds", "t": -0.4999999999999999, "iters": 2, "secs": 0.01}
+{"name": "rand-s2-173", "n_nodes": 6, "n_arcs": 7, "k": 2, "demands": ["2", "3"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-174", "n_nodes": 7, "n_arcs": 10, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 20, "status": "holds", "t": -0.0, "iters": 3, "secs": 0.14}
+{"name": "rand-s2-176", "n_nodes": 9, "n_arcs": 20, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 15, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-177", "n_nodes": 10, "n_arcs": 24, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 31104, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 81.74}
+{"name": "rand-s2-178", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "3", "5"], "n_routings": 1, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-179", "n_nodes": 8, "n_arcs": 21, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 5670, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 77.77}
+{"name": "rand-s2-180", "n_nodes": 7, "n_arcs": 9, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 4, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-181", "n_nodes": 10, "n_arcs": 27, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 3132, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 74.15}
+{"name": "rand-s2-183", "n_nodes": 8, "n_arcs": 12, "k": 3, "demands": ["2", "3", "4"], "n_routings": 6, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-184", "n_nodes": 6, "n_arcs": 11, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 42, "status": "holds", "t": -1.7763568394002505e-15, "iters": 5, "secs": 0.4}
+{"name": "rand-s2-185", "n_nodes": 8, "n_arcs": 19, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 324, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-186", "n_nodes": 8, "n_arcs": 19, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 240, "status": "holds", "t": 8.464576296278371e-15, "iters": 6, "secs": 0.31}
+{"name": "rand-s2-187", "n_nodes": 9, "n_arcs": 22, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 1980, "status": "holds", "t": -0.49999999999999906, "iters": 18, "secs": 12.35}
+{"name": "rand-s2-190", "n_nodes": 5, "n_arcs": 8, "k": 3, "demands": ["2", "5", "6"], "n_routings": 12, "status": "holds", "t": -1.999999999999996, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-192", "n_nodes": 8, "n_arcs": 18, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 1188, "status": "inconclusive", "t": NaN, "iters": 18, "secs": 69.98}
+{"name": "rand-s2-193", "n_nodes": 7, "n_arcs": 10, "k": 3, "demands": ["2", "3", "3"], "n_routings": 9, "status": "holds", "t": 0.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-194", "n_nodes": 9, "n_arcs": 22, "k": 3, "demands": ["2", "3", "4"], "n_routings": 2992, "status": "inconclusive", "t": NaN, "iters": 18, "secs": 72.02}
+{"name": "rand-s2-195", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "3", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-197", "n_nodes": 9, "n_arcs": 21, "k": 3, "demands": ["1", "2", "3"], "n_routings": 50, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-198", "n_nodes": 8, "n_arcs": 15, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 2376, "status": "inconclusive", "t": NaN, "iters": 20, "secs": 110.8}
+{"name": "rand-s2-200", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["4", "5"], "n_routings": 8, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-201", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["4", "6", "9"], "n_routings": 12, "status": "holds", "t": -4.0, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-202", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "3", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-204", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["2", "3", "6"], "n_routings": 3, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-205", "n_nodes": 7, "n_arcs": 10, "k": 3, "demands": ["2", "3", "6"], "n_routings": 10, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-206", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "3", "5"], "n_routings": 2, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-207", "n_nodes": 9, "n_arcs": 14, "k": 3, "demands": ["2", "3", "5"], "n_routings": 16, "status": "holds", "t": -1.4999999999999933, "iters": 3, "secs": 0.06}
+{"name": "rand-s2-208", "n_nodes": 7, "n_arcs": 6, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 1, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-210", "n_nodes": 6, "n_arcs": 5, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 1, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-211", "n_nodes": 5, "n_arcs": 4, "k": 3, "demands": ["1", "2", "3"], "n_routings": 1, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-212", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "3", "4"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-213", "n_nodes": 8, "n_arcs": 21, "k": 3, "demands": ["2", "3", "6"], "n_routings": 360, "status": "holds", "t": -0.3333333333333333, "iters": 15, "secs": 8.85}
+{"name": "rand-s2-214", "n_nodes": 7, "n_arcs": 10, "k": 2, "demands": ["3", "4"], "n_routings": 8, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-215", "n_nodes": 6, "n_arcs": 7, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 3, "status": "holds", "t": -2.0, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-216", "n_nodes": 11, "n_arcs": 32, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 9900, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 92.33}
+{"name": "rand-s2-217", "n_nodes": 7, "n_arcs": 13, "k": 3, "demands": ["2", "3", "5"], "n_routings": 40, "status": "holds", "t": -0.333333333333313, "iters": 4, "secs": 0.18}
+{"name": "rand-s2-218", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "3", "4"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-219", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "5"], "n_routings": 9, "status": "holds", "t": -0.6666666666666695, "iters": 3, "secs": 0.08}
+{"name": "rand-s2-220", "n_nodes": 7, "n_arcs": 8, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-221", "n_nodes": 6, "n_arcs": 12, "k": 3, "demands": ["3", "4", "4"], "n_routings": 120, "status": "holds", "t": 2.7584031477394807e-15, "iters": 15, "secs": 5.52}
+{"name": "rand-s2-222", "n_nodes": 7, "n_arcs": 11, "k": 3, "demands": ["2", "5", "6"], "n_routings": 6, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-225", "n_nodes": 7, "n_arcs": 9, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 6, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-226", "n_nodes": 7, "n_arcs": 13, "k": 3, "demands": ["2", "2", "3"], "n_routings": 60, "status": "holds", "t": -0.4999999999999923, "iters": 4, "secs": 0.06}
+{"name": "rand-s2-229", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "2", "3"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-230", "n_nodes": 5, "n_arcs": 4, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 1, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-231", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 8, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-232", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "3", "3"], "n_routings": 4, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-233", "n_nodes": 9, "n_arcs": 21, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 702, "status": "holds", "t": -0.0, "iters": 3, "secs": 0.09}
+{"name": "rand-s2-234", "n_nodes": 11, "n_arcs": 34, "k": 2, "demands": ["3", "5"], "n_routings": 1566, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 77.51}
+{"name": "rand-s2-235", "n_nodes": 9, "n_arcs": 19, "k": 2, "demands": ["4", "5"], "n_routings": 48, "status": "holds", "t": -0.49999999999999684, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-236", "n_nodes": 5, "n_arcs": 7, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 6, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-237", "n_nodes": 6, "n_arcs": 6, "k": 3, "demands": ["3", "4", "4"], "n_routings": 2, "status": "holds", "t": 0.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-239", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-240", "n_nodes": 9, "n_arcs": 18, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 540, "status": "holds", "t": 3.7473224114419816e-14, "iters": 9, "secs": 1.16}
+{"name": "rand-s2-241", "n_nodes": 7, "n_arcs": 14, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 540, "status": "holds", "t": -0.4999999999999494, "iters": 7, "secs": 0.45}
+{"name": "rand-s2-242", "n_nodes": 7, "n_arcs": 9, "k": 3, "demands": ["4", "6", "9"], "n_routings": 4, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-243", "n_nodes": 9, "n_arcs": 20, "k": 3, "demands": ["2", "3", "5"], "n_routings": 374, "status": "holds", "t": -0.0, "iters": 17, "secs": 55.02}
+{"name": "rand-s2-244", "n_nodes": 8, "n_arcs": 15, "k": 2, "demands": ["2", "3"], "n_routings": 44, "status": "holds", "t": -0.4999999999999927, "iters": 6, "secs": 0.3}
+{"name": "rand-s2-245", "n_nodes": 11, "n_arcs": 19, "k": 3, "demands": ["3", "4", "5"], "n_routings": 22, "status": "holds", "t": -1.0, "iters": 2, "secs": 0.03}
+{"name": "rand-s2-246", "n_nodes": 8, "n_arcs": 9, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 3, "status": "holds", "t": -1.0, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-247", "n_nodes": 8, "n_arcs": 11, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 5, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-248", "n_nodes": 6, "n_arcs": 6, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-249", "n_nodes": 9, "n_arcs": 25, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 525, "status": "holds", "t": -0.0, "iters": 2, "secs": 0.03}
+{"name": "rand-s2-250", "n_nodes": 9, "n_arcs": 21, "k": 2, "demands": ["3", "4"], "n_routings": 21, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-251", "n_nodes": 8, "n_arcs": 10, "k": 3, "demands": ["1", "2", "3"], "n_routings": 6, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-253", "n_nodes": 8, "n_arcs": 15, "k": 3, "demands": ["2", "2", "3"], "n_routings": 63, "status": "holds", "t": -0.49999999999999867, "iters": 6, "secs": 0.18}
+{"name": "rand-s2-255", "n_nodes": 8, "n_arcs": 12, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 18, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.04}
+{"name": "rand-s2-256", "n_nodes": 8, "n_arcs": 11, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 8, "status": "holds", "t": -1.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-258", "n_nodes": 7, "n_arcs": 13, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 450, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 89.14}
+{"name": "rand-s2-259", "n_nodes": 9, "n_arcs": 24, "k": 3, "demands": ["3", "4", "5"], "n_routings": 93, "status": "holds", "t": -0.49999999999998807, "iters": 5, "secs": 0.15}
+{"name": "rand-s2-260", "n_nodes": 4, "n_arcs": 3, "k": 2, "demands": ["2", "3"], "n_routings": 1, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-261", "n_nodes": 9, "n_arcs": 24, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 1419, "status": "inconclusive", "t": NaN, "iters": 1, "secs": 0.08}
+{"name": "rand-s2-262", "n_nodes": 8, "n_arcs": 17, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 380, "status": "holds", "t": -0.33333333333332843, "iters": 11, "secs": 3.67}
+{"name": "rand-s2-263", "n_nodes": 6, "n_arcs": 9, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 15, "status": "holds", "t": 0.0, "iters": 2, "secs": 0.03}
+{"name": "rand-s2-264", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "4"], "n_routings": 3, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-265", "n_nodes": 8, "n_arcs": 8, "k": 3, "demands": ["3", "4", "4"], "n_routings": 2, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-266", "n_nodes": 7, "n_arcs": 17, "k": 3, "demands": ["1", "2", "3"], "n_routings": 594, "status": "holds", "t": -0.0, "iters": 23, "secs": 45.11}
+{"name": "rand-s2-267", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["2", "3", "3"], "n_routings": 14, "status": "holds", "t": -0.49999999999999967, "iters": 2, "secs": 0.03}
+{"name": "rand-s2-268", "n_nodes": 7, "n_arcs": 13, "k": 3, "demands": ["2", "3", "4"], "n_routings": 72, "status": "holds", "t": -0.33333333333332815, "iters": 7, "secs": 0.41}
+{"name": "rand-s2-269", "n_nodes": 9, "n_arcs": 23, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 1008, "status": "holds", "t": -0.0, "iters": 11, "secs": 5.98}
+{"name": "rand-s2-270", "n_nodes": 8, "n_arcs": 18, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 150, "status": "holds", "t": -1.4999999999999987, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-271", "n_nodes": 9, "n_arcs": 28, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 6600, "status": "holds", "t": 8.881784197001252e-16, "iters": 3, "secs": 0.1}
+{"name": "rand-s2-272", "n_nodes": 5, "n_arcs": 8, "k": 3, "demands": ["2", "5", "6"], "n_routings": 10, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-274", "n_nodes": 12, "n_arcs": 35, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 6000, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 105.26}
+{"name": "rand-s2-275", "n_nodes": 9, "n_arcs": 15, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 25, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-276", "n_nodes": 7, "n_arcs": 10, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 5, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-277", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 2, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-278", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["3", "4", "5"], "n_routings": 9, "status": "holds", "t": -0.499999999999999, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-279", "n_nodes": 7, "n_arcs": 8, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 3, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-281", "n_nodes": 5, "n_arcs": 7, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 8, "status": "holds", "t": -1.4999999999999998, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-282", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["2", "3", "5"], "n_routings": 5, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-283", "n_nodes": 5, "n_arcs": 9, "k": 3, "demands": ["2", "3", "6"], "n_routings": 24, "status": "holds", "t": -0.0, "iters": 3, "secs": 0.06}
+{"name": "rand-s2-284", "n_nodes": 5, "n_arcs": 5, "k": 2, "demands": ["2", "3"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-286", "n_nodes": 10, "n_arcs": 27, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 1890, "status": "holds", "t": 2.894194524127584e-13, "iters": 11, "secs": 5.66}
+{"name": "rand-s2-287", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 2, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-288", "n_nodes": 4, "n_arcs": 5, "k": 3, "demands": ["3", "4", "5"], "n_routings": 6, "status": "holds", "t": -0.49999999999999906, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-290", "n_nodes": 10, "n_arcs": 26, "k": 2, "demands": ["2", "3"], "n_routings": 28, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-291", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["2", "3", "5"], "n_routings": 6, "status": "holds", "t": -0.9999999999999885, "iters": 2, "secs": 0.04}
+{"name": "rand-s2-292", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["4", "5"], "n_routings": 4, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-295", "n_nodes": 4, "n_arcs": 4, "k": 2, "demands": ["3", "4"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-297", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["2", "3", "6"], "n_routings": 5, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-298", "n_nodes": 8, "n_arcs": 20, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 2430, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 141.29}
+{"name": "rand-s2-299", "n_nodes": 9, "n_arcs": 16, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 231, "status": "holds", "t": 1.2833045654847528e-14, "iters": 15, "secs": 24.39}
+{"name": "rand-s2-300", "n_nodes": 7, "n_arcs": 11, "k": 3, "demands": ["1", "2", "3"], "n_routings": 24, "status": "holds", "t": -0.9999999999999992, "iters": 2, "secs": 0.05}
+{"name": "rand-s2-301", "n_nodes": 6, "n_arcs": 11, "k": 3, "demands": ["2", "3", "4"], "n_routings": 40, "status": "holds", "t": -0.3333333333333335, "iters": 4, "secs": 0.08}
+{"name": "rand-s2-302", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "2", "3"], "n_routings": 1, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-304", "n_nodes": 9, "n_arcs": 22, "k": 3, "demands": ["2", "2", "3"], "n_routings": 660, "status": "inconclusive", "t": NaN, "iters": 25, "secs": 216.01}
+{"name": "rand-s2-305", "n_nodes": 11, "n_arcs": 31, "k": 3, "demands": ["3", "4", "5"], "n_routings": 138, "status": "holds", "t": -1.4999999999999893, "iters": 3, "secs": 0.05}
+{"name": "rand-s2-306", "n_nodes": 11, "n_arcs": 15, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 48, "status": "inconclusive", "t": NaN, "iters": 1, "secs": 0.03}
+{"name": "rand-s2-307", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "4"], "n_routings": 18, "status": "holds", "t": 3.988975666472219e-15, "iters": 4, "secs": 0.18}
+{"name": "rand-s2-308", "n_nodes": 10, "n_arcs": 23, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 960, "status": "holds", "t": -0.5, "iters": 7, "secs": 0.83}
+{"name": "rand-s2-309", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["3", "4", "5"], "n_routings": 4, "status": "holds", "t": -1.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-310", "n_nodes": 10, "n_arcs": 16, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 168, "status": "holds", "t": -0.0, "iters": 18, "secs": 23.45}
+{"name": "rand-s2-311", "n_nodes": 6, "n_arcs": 6, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-312", "n_nodes": 4, "n_arcs": 4, "k": 3, "demands": ["2", "3", "6"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-313", "n_nodes": 8, "n_arcs": 16, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 150, "status": "holds", "t": -0.3333333333333341, "iters": 9, "secs": 1.47}
+{"name": "rand-s2-314", "n_nodes": 6, "n_arcs": 12, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 16, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-315", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["1", "2", "3"], "n_routings": 24, "status": "holds", "t": -0.49999999999999534, "iters": 3, "secs": 0.14}
+{"name": "rand-s2-316", "n_nodes": 7, "n_arcs": 10, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 10, "status": "holds", "t": -0.49999999999999994, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-317", "n_nodes": 6, "n_arcs": 10, "k": 2, "demands": ["3", "5"], "n_routings": 10, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-318", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["2", "3", "6"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-320", "n_nodes": 6, "n_arcs": 8, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 6, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.02}
+{"name": "rand-s2-321", "n_nodes": 10, "n_arcs": 28, "k": 3, "demands": ["1", "2", "3"], "n_routings": 1980, "status": "inconclusive", "t": NaN, "iters": 16, "secs": 53.44}
+{"name": "rand-s2-322", "n_nodes": 10, "n_arcs": 30, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 43896, "status": "holds", "t": -0.49999999999998984, "iters": 14, "secs": 22.61}
+{"name": "rand-s2-323", "n_nodes": 7, "n_arcs": 12, "k": 3, "demands": ["3", "4", "4"], "n_routings": 32, "status": "holds", "t": -0.4999999999999999, "iters": 3, "secs": 0.02}
+{"name": "rand-s2-324", "n_nodes": 7, "n_arcs": 10, "k": 2, "demands": ["4", "5"], "n_routings": 8, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-325", "n_nodes": 7, "n_arcs": 14, "k": 3, "demands": ["2", "3", "5"], "n_routings": 196, "status": "holds", "t": -0.0, "iters": 12, "secs": 3.81}
+{"name": "rand-s2-326", "n_nodes": 8, "n_arcs": 14, "k": 3, "demands": ["2", "3", "5"], "n_routings": 9, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-327", "n_nodes": 7, "n_arcs": 12, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 28, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-328", "n_nodes": 8, "n_arcs": 22, "k": 3, "demands": ["2", "3", "3"], "n_routings": 58, "status": "holds", "t": 0.0, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-329", "n_nodes": 7, "n_arcs": 17, "k": 3, "demands": ["2", "2", "3"], "n_routings": 256, "status": "holds", "t": -0.4999999999999988, "iters": 14, "secs": 2.36}
+{"name": "rand-s2-330", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["3", "4", "4"], "n_routings": 5, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-331", "n_nodes": 11, "n_arcs": 25, "k": 3, "demands": ["3", "4", "4"], "n_routings": 240, "status": "holds", "t": 1.554312234475219e-14, "iters": 15, "secs": 9.29}
+{"name": "rand-s2-332", "n_nodes": 7, "n_arcs": 13, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 70, "status": "holds", "t": -0.9999999999999827, "iters": 7, "secs": 0.86}
+{"name": "rand-s2-333", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "2", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-336", "n_nodes": 7, "n_arcs": 13, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 96, "status": "holds", "t": -0.0, "iters": 5, "secs": 0.18}
+{"name": "rand-s2-337", "n_nodes": 7, "n_arcs": 14, "k": 3, "demands": ["2", "5", "6"], "n_routings": 24, "status": "holds", "t": -2.0, "iters": 3, "secs": 0.01}
+{"name": "rand-s2-340", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["3", "4", "4"], "n_routings": 16, "status": "holds", "t": -0.4999999999999919, "iters": 3, "secs": 0.08}
+{"name": "rand-s2-341", "n_nodes": 9, "n_arcs": 18, "k": 3, "demands": ["2", "3", "3"], "n_routings": 17, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-342", "n_nodes": 10, "n_arcs": 29, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 9604, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 160.57}
+{"name": "rand-s2-343", "n_nodes": 10, "n_arcs": 19, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 144, "status": "holds", "t": -1.999999999999997, "iters": 3, "secs": 0.12}
+{"name": "rand-s2-345", "n_nodes": 12, "n_arcs": 22, "k": 3, "demands": ["3", "4", "4"], "n_routings": 45, "status": "holds", "t": 1.2985179671829984e-15, "iters": 2, "secs": 0.1}
+{"name": "rand-s2-346", "n_nodes": 8, "n_arcs": 15, "k": 2, "demands": ["3", "5"], "n_routings": 33, "status": "holds", "t": -0.9999999999999994, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-347", "n_nodes": 6, "n_arcs": 9, "k": 3, "demands": ["2", "3", "3"], "n_routings": 5, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-349", "n_nodes": 8, "n_arcs": 15, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 378, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 128.73}
+{"name": "rand-s2-350", "n_nodes": 8, "n_arcs": 13, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 480, "status": "holds", "t": -0.0, "iters": 9, "secs": 1.71}
+{"name": "rand-s2-351", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["2", "3", "5"], "n_routings": 4, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-352", "n_nodes": 6, "n_arcs": 6, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 4, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.02}
+{"name": "rand-s2-353", "n_nodes": 9, "n_arcs": 23, "k": 3, "demands": ["2", "3", "5"], "n_routings": 840, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-354", "n_nodes": 9, "n_arcs": 27, "k": 3, "demands": ["3", "4", "4"], "n_routings": 360, "status": "holds", "t": -0.33333333333333337, "iters": 11, "secs": 3.2}
+{"name": "rand-s2-355", "n_nodes": 10, "n_arcs": 17, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 40, "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-356", "n_nodes": 4, "n_arcs": 6, "k": 2, "demands": ["3", "5"], "n_routings": 8, "status": "holds", "t": -1.0, "iters": 2, "secs": 0.01}
+{"name": "rand-s2-357", "n_nodes": 9, "n_arcs": 21, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 3024, "status": "inconclusive", "t": NaN, "iters": 21, "secs": 103.67}
+{"name": "rand-s2-358", "n_nodes": 6, "n_arcs": 6, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-359", "n_nodes": 5, "n_arcs": 4, "k": 3, "demands": ["1", "2", "3"], "n_routings": 1, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-360", "n_nodes": 6, "n_arcs": 10, "k": 2, "demands": ["4", "5"], "n_routings": 6, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-361", "n_nodes": 6, "n_arcs": 10, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 6, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-362", "n_nodes": 8, "n_arcs": 14, "k": 3, "demands": ["3", "4", "4"], "n_routings": 80, "status": "holds", "t": -0.49999999999998856, "iters": 8, "secs": 0.36}
+{"name": "rand-s2-363", "n_nodes": 8, "n_arcs": 15, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 176, "status": "holds", "t": -0.6666666666666662, "iters": 5, "secs": 0.36}
+{"name": "rand-s2-364", "n_nodes": 9, "n_arcs": 20, "k": 3, "demands": ["2", "3", "5"], "n_routings": 945, "status": "holds", "t": 1.842970220877763e-14, "iters": 21, "secs": 52.16}
+{"name": "rand-s2-366", "n_nodes": 6, "n_arcs": 9, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 10, "status": "holds", "t": -8.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-367", "n_nodes": 6, "n_arcs": 12, "k": 2, "demands": ["3", "4"], "n_routings": 8, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-368", "n_nodes": 6, "n_arcs": 6, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 2, "status": "holds", "t": -8.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-369", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["2", "2", "3"], "n_routings": 2, "status": "holds", "t": -1.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-370", "n_nodes": 6, "n_arcs": 10, "k": 3, "demands": ["1", "2", "3"], "n_routings": 16, "status": "holds", "t": -0.9999999999999996, "iters": 2, "secs": 0.05}
+{"name": "rand-s2-371", "n_nodes": 5, "n_arcs": 7, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 20, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-372", "n_nodes": 6, "n_arcs": 7, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 6, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-374", "n_nodes": 10, "n_arcs": 31, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 5088, "status": "holds", "t": -0.0, "iters": 9, "secs": 1.02}
+{"name": "rand-s2-375", "n_nodes": 5, "n_arcs": 5, "k": 3, "demands": ["1", "2", "3"], "n_routings": 4, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-376", "n_nodes": 9, "n_arcs": 20, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 11232, "status": "inconclusive", "t": NaN, "iters": 30, "secs": 157.08}
+{"name": "rand-s2-379", "n_nodes": 8, "n_arcs": 12, "k": 3, "demands": ["3", "4", "4"], "n_routings": 16, "status": "holds", "t": -0.5, "iters": 4, "secs": 0.02}
+{"name": "rand-s2-380", "n_nodes": 12, "n_arcs": 30, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 6840, "status": "inconclusive", "t": NaN, "iters": 17, "secs": 124.98}
+{"name": "rand-s2-381", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["2", "3", "6"], "n_routings": 6, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-382", "n_nodes": 6, "n_arcs": 6, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-383", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["4", "5"], "n_routings": 25, "status": "holds", "t": -0.4999999999999627, "iters": 5, "secs": 0.08}
+{"name": "rand-s2-384", "n_nodes": 8, "n_arcs": 19, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 1012, "status": "holds", "t": -0.2, "iters": 13, "secs": 15.98}
+{"name": "rand-s2-385", "n_nodes": 5, "n_arcs": 4, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 1, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-386", "n_nodes": 5, "n_arcs": 7, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 4, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-387", "n_nodes": 6, "n_arcs": 10, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 12, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-388", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-389", "n_nodes": 8, "n_arcs": 18, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 280, "status": "holds", "t": -0.24999999999998168, "iters": 16, "secs": 9.68}
+{"name": "rand-s2-390", "n_nodes": 9, "n_arcs": 19, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 1200, "status": "inconclusive", "t": NaN, "iters": 19, "secs": 84.84}
+{"name": "rand-s2-391", "n_nodes": 8, "n_arcs": 15, "k": 2, "demands": ["4", "5"], "n_routings": 90, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-392", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["2", "2", "3"], "n_routings": 9, "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-394", "n_nodes": 4, "n_arcs": 5, "k": 3, "demands": ["2", "3", "4"], "n_routings": 3, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-396", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 6, "status": "holds", "t": -0.49999999999999994, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-397", "n_nodes": 5, "n_arcs": 4, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 1, "status": "holds", "t": -7.0, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-398", "n_nodes": 9, "n_arcs": 15, "k": 3, "demands": ["2", "2", "3"], "n_routings": 16, "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-399", "n_nodes": 7, "n_arcs": 13, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 264, "status": "holds", "t": -0.0, "iters": 11, "secs": 3.81}
+{"name": "rand-s2-400", "n_nodes": 10, "n_arcs": 24, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 11544, "status": "inconclusive", "t": NaN, "iters": 32, "secs": 153.72}
+{"name": "rand-s2-401", "n_nodes": 5, "n_arcs": 6, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 3, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-402", "n_nodes": 7, "n_arcs": 10, "k": 3, "demands": ["3", "4", "5"], "n_routings": 12, "status": "holds", "t": -0.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-403", "n_nodes": 6, "n_arcs": 10, "k": 3, "demands": ["2", "2", "3"], "n_routings": 14, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.01}
+{"name": "rand-s2-404", "n_nodes": 10, "n_arcs": 31, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 62016, "status": "inconclusive", "t": NaN, "iters": 32, "secs": 231.46}
+{"name": "rand-s2-405", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["1", "2", "3"], "n_routings": 1, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-406", "n_nodes": 8, "n_arcs": 20, "k": 2, "demands": ["3", "4"], "n_routings": 22, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-407", "n_nodes": 8, "n_arcs": 15, "k": 3, "demands": ["4", "6", "9"], "n_routings": 40, "status": "holds", "t": -3.9999999999999787, "iters": 3, "secs": 0.05}
+{"name": "rand-s2-408", "n_nodes": 7, "n_arcs": 17, "k": 3, "demands": ["3", "4", "4"], "n_routings": 204, "status": "holds", "t": 2.1316282072803006e-14, "iters": 16, "secs": 6.3}
+{"name": "rand-s2-409", "n_nodes": 7, "n_arcs": 14, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 208, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-411", "n_nodes": 9, "n_arcs": 17, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 546, "status": "holds", "t": -0.0, "iters": 7, "secs": 0.57}
+{"name": "rand-s2-413", "n_nodes": 8, "n_arcs": 21, "k": 3, "demands": ["4", "6", "9"], "n_routings": 468, "status": "holds", "t": -0.33333333333333215, "iters": 22, "secs": 135.76}
+{"name": "rand-s2-414", "n_nodes": 6, "n_arcs": 10, "k": 3, "demands": ["3", "4", "5"], "n_routings": 45, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.01}
+{"name": "rand-s2-415", "n_nodes": 7, "n_arcs": 12, "k": 5, "demands": ["2", "3", "5", "7", "8"], "n_routings": 84, "status": "holds", "t": -0.5000000000000001, "iters": 4, "secs": 0.09}
+{"name": "rand-s2-416", "n_nodes": 6, "n_arcs": 10, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 72, "status": "holds", "t": -0.0, "iters": 10, "secs": 0.96}
+{"name": "rand-s2-417", "n_nodes": 6, "n_arcs": 7, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 3, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-418", "n_nodes": 6, "n_arcs": 8, "k": 3, "demands": ["4", "6", "9"], "n_routings": 9, "status": "holds", "t": -1.0000000000000009, "iters": 1, "secs": 0.0}
+{"name": "rand-s2-419", "n_nodes": 6, "n_arcs": 7, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-420", "n_nodes": 7, "n_arcs": 10, "k": 3, "demands": ["3", "4", "5"], "n_routings": 10, "status": "holds", "t": -0.4999999999999991, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-421", "n_nodes": 9, "n_arcs": 18, "k": 3, "demands": ["2", "3", "4"], "n_routings": 17, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-422", "n_nodes": 10, "n_arcs": 25, "k": 4, "demands": ["1", "2", "3", "4"], "n_routings": 1716, "status": "holds", "t": -0.0, "iters": 12, "secs": 3.83}
+{"name": "rand-s2-423", "n_nodes": 7, "n_arcs": 7, "k": 3, "demands": ["3", "4", "4"], "n_routings": 2, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-424", "n_nodes": 6, "n_arcs": 8, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 12, "status": "holds", "t": -2.0, "iters": 1, "secs": 0.0}
+{"name": "rand-s2-426", "n_nodes": 8, "n_arcs": 19, "k": 3, "demands": ["4", "6", "9"], "n_routings": 418, "status": "holds", "t": -0.0, "iters": 16, "secs": 25.66}
+{"name": "rand-s2-427", "n_nodes": 9, "n_arcs": 20, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 320, "status": "holds", "t": -0.0, "iters": 15, "secs": 17.54}
+{"name": "rand-s2-428", "n_nodes": 10, "n_arcs": 26, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 2940, "status": "holds", "t": -0.0, "iters": 13, "secs": 3.61}
+{"name": "rand-s2-430", "n_nodes": 6, "n_arcs": 8, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 8, "status": "holds", "t": -0.5, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-431", "n_nodes": 8, "n_arcs": 22, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 792, "status": "inconclusive", "t": NaN, "iters": 23, "secs": 162.87}
+{"name": "rand-s2-432", "n_nodes": 6, "n_arcs": 7, "k": 3, "demands": ["2", "3", "4"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-433", "n_nodes": 7, "n_arcs": 11, "k": 3, "demands": ["2", "3", "3"], "n_routings": 18, "status": "holds", "t": -0.4999999999999992, "iters": 4, "secs": 0.09}
+{"name": "rand-s2-437", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["1", "2", "3"], "n_routings": 1, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-438", "n_nodes": 5, "n_arcs": 8, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 24, "status": "holds", "t": -0.0, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-439", "n_nodes": 6, "n_arcs": 11, "k": 2, "demands": ["3", "4"], "n_routings": 9, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-440", "n_nodes": 8, "n_arcs": 15, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 140, "status": "holds", "t": -0.0, "iters": 8, "secs": 1.38}
+{"name": "rand-s2-441", "n_nodes": 9, "n_arcs": 18, "k": 3, "demands": ["2", "3", "4"], "n_routings": 18, "status": "holds", "t": -4.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-442", "n_nodes": 6, "n_arcs": 7, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 8, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-444", "n_nodes": 5, "n_arcs": 8, "k": 4, "demands": ["2", "3", "5", "7"], "n_routings": 15, "status": "holds", "t": -0.499999999999999, "iters": 2, "secs": 0.03}
+{"name": "rand-s2-445", "n_nodes": 10, "n_arcs": 16, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 140, "status": "holds", "t": 1.4378327138245115e-14, "iters": 6, "secs": 0.69}
+{"name": "rand-s2-447", "n_nodes": 7, "n_arcs": 14, "k": 3, "demands": ["3", "4", "5"], "n_routings": 88, "status": "holds", "t": -0.499999, "iters": 9, "secs": 0.9}
+{"name": "rand-s2-448", "n_nodes": 8, "n_arcs": 17, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 432, "status": "holds", "t": -0.0, "iters": 11, "secs": 7.88}
+{"name": "rand-s2-449", "n_nodes": 7, "n_arcs": 12, "k": 5, "demands": ["2", "3", "4", "5", "6"], "n_routings": 20, "status": "holds", "t": -1.4999999999999962, "iters": 3, "secs": 0.05}
+{"name": "rand-s2-450", "n_nodes": 8, "n_arcs": 20, "k": 3, "demands": ["3", "4", "5"], "n_routings": 44, "status": "holds", "t": -0.9999999999999998, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-451", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["3", "5"], "n_routings": 4, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-452", "n_nodes": 7, "n_arcs": 14, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 20, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.05}
+{"name": "rand-s2-453", "n_nodes": 8, "n_arcs": 19, "k": 3, "demands": ["2", "3", "5"], "n_routings": 336, "status": "holds", "t": 4.037394340357036e-14, "iters": 8, "secs": 0.77}
+{"name": "rand-s2-454", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["2", "5", "6"], "n_routings": 6, "status": "holds", "t": -2.4999999999999956, "iters": 1, "secs": 0.04}
+{"name": "rand-s2-455", "n_nodes": 10, "n_arcs": 29, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 3200, "status": "inconclusive", "t": NaN, "iters": 22, "secs": 141.63}
+{"name": "rand-s2-456", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-457", "n_nodes": 7, "n_arcs": 9, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 80, "status": "holds", "t": -0.49999999999999734, "iters": 2, "secs": 0.05}
+{"name": "rand-s2-458", "n_nodes": 7, "n_arcs": 16, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 238, "status": "inconclusive", "t": NaN, "iters": 3, "secs": 0.14}
+{"name": "rand-s2-459", "n_nodes": 9, "n_arcs": 19, "k": 3, "demands": ["2", "3", "4"], "n_routings": 126, "status": "holds", "t": -0.0, "iters": 12, "secs": 10.75}
+{"name": "rand-s2-460", "n_nodes": 5, "n_arcs": 6, "k": 3, "demands": ["3", "4", "5"], "n_routings": 6, "status": "holds", "t": -0.9999999999999997, "iters": 2, "secs": 0.05}
+{"name": "rand-s2-461", "n_nodes": 8, "n_arcs": 17, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 300, "status": "holds", "t": -0.0, "iters": 8, "secs": 1.24}
+{"name": "rand-s2-463", "n_nodes": 7, "n_arcs": 9, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 6, "status": "holds", "t": -1.0, "iters": 1, "secs": 0.01}
+{"name": "rand-s2-464", "n_nodes": 8, "n_arcs": 19, "k": 5, "demands": ["1", "2", "3", "4", "5"], "n_routings": 1890, "status": "holds", "t": -0.24999999999999956, "iters": 12, "secs": 3.77}
+{"name": "rand-s2-465", "n_nodes": 4, "n_arcs": 3, "k": 3, "demands": ["2", "3", "5"], "n_routings": 1, "status": "holds", "t": -5.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-466", "n_nodes": 4, "n_arcs": 4, "k": 2, "demands": ["3", "5"], "n_routings": 2, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-467", "n_nodes": 5, "n_arcs": 7, "k": 3, "demands": ["2", "2", "3"], "n_routings": 8, "status": "holds", "t": -0.5, "iters": 2, "secs": 0.02}
+{"name": "rand-s2-468", "n_nodes": 6, "n_arcs": 8, "k": 2, "demands": ["2", "3"], "n_routings": 4, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-471", "n_nodes": 4, "n_arcs": 5, "k": 2, "demands": ["2", "3"], "n_routings": 3, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-473", "n_nodes": 6, "n_arcs": 8, "k": 5, "demands": ["2", "2", "3", "3", "4"], "n_routings": 24, "status": "holds", "t": -0.5, "iters": 3, "secs": 0.03}
+{"name": "rand-s2-474", "n_nodes": 5, "n_arcs": 5, "k": 4, "demands": ["2", "2", "3", "3"], "n_routings": 2, "status": "holds", "t": -3.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-475", "n_nodes": 7, "n_arcs": 11, "k": 4, "demands": ["2", "3", "4", "5"], "n_routings": 28, "status": "holds", "t": -0.0, "iters": 2, "secs": 0.03}
+{"name": "rand-s2-476", "n_nodes": 10, "n_arcs": 26, "k": 4, "demands": ["2", "3", "3", "4"], "n_routings": 1638, "status": "inconclusive", "t": NaN, "iters": 26, "secs": 148.29}
+{"name": "rand-s2-477", "n_nodes": 10, "n_arcs": 28, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 306, "status": "holds", "t": -0.5, "iters": 8, "secs": 0.58}
+{"name": "rand-s2-478", "n_nodes": 7, "n_arcs": 14, "k": 3, "demands": ["2", "3", "6"], "n_routings": 48, "status": "holds", "t": -0.4999999999999999, "iters": 4, "secs": 0.07}
+{"name": "rand-s2-480", "n_nodes": 7, "n_arcs": 16, "k": 2, "demands": ["3", "4"], "n_routings": 85, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.02}
+{"name": "rand-s2-481", "n_nodes": 8, "n_arcs": 13, "k": 4, "demands": ["1", "1", "2", "3"], "n_routings": 12, "status": "holds", "t": -1.0, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-482", "n_nodes": 8, "n_arcs": 18, "k": 3, "demands": ["2", "2", "3"], "n_routings": 1020, "status": "inconclusive", "t": NaN, "iters": 0, "secs": 0.02}
+{"name": "rand-s2-483", "n_nodes": 4, "n_arcs": 3, "k": 2, "demands": ["3", "5"], "n_routings": 1, "status": "holds", "t": NaN, "iters": 0, "secs": 0.0}
+{"name": "rand-s2-484", "n_nodes": 6, "n_arcs": 10, "k": 4, "demands": ["3", "4", "5", "6"], "n_routings": 6, "status": "holds", "t": -6.0, "iters": 0, "secs": 0.0}
