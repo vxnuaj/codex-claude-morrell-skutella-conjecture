@@ -1,0 +1,611 @@
+source_path	import_kind	module	scope	candidates
+solution/audit/code/coverage_blocks.py	from	__future__	external-or-stdlib	
+solution/audit/code/coverage_blocks.py	import	itertools	external-or-stdlib	
+solution/audit/code/coverage_blocks.py	import	sys	external-or-stdlib	
+solution/audit/code/coverage_blocks.py	from	fractions	external-or-stdlib	
+solution/audit/code/coverage_blocks.py	from	dichotomy_gate	local	solution/audit/code/dichotomy_gate.py
+solution/audit/code/coverage_blocks.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/coverage_blocks.py	from	dual_verify	local	solution/audit/code/dual_verify.py
+solution/audit/code/coverage_blocks.py	from	dual_verify2	local	solution/audit/code/dual_verify2.py
+solution/audit/code/coverage_dp.py	from	__future__	external-or-stdlib	
+solution/audit/code/coverage_dp.py	import	itertools	external-or-stdlib	
+solution/audit/code/coverage_dp.py	import	sys	external-or-stdlib	
+solution/audit/code/coverage_dp.py	from	fractions	external-or-stdlib	
+solution/audit/code/coverage_hunt.py	import	itertools	external-or-stdlib	
+solution/audit/code/coverage_hunt.py	import	sys	external-or-stdlib	
+solution/audit/code/coverage_hunt.py	from	fractions	external-or-stdlib	
+solution/audit/code/coverage_hunt2.py	import	itertools	external-or-stdlib	
+solution/audit/code/coverage_hunt2.py	from	fractions	external-or-stdlib	
+solution/audit/code/dichotomy_gate.py	import	itertools	external-or-stdlib	
+solution/audit/code/dichotomy_gate.py	import	sys	external-or-stdlib	
+solution/audit/code/dichotomy_gate.py	from	fractions	external-or-stdlib	
+solution/audit/code/dichotomy_gate.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/dichotomy_gate.py	from	dual_verify	local	solution/audit/code/dual_verify.py
+solution/audit/code/dichotomy_gate.py	from	dual_verify2	local	solution/audit/code/dual_verify2.py
+solution/audit/code/dual_extract.py	import	numpy	external-or-stdlib	
+solution/audit/code/dual_extract.py	from	scipy.optimize	external-or-stdlib	
+solution/audit/code/dual_extract.py	from	fractions	external-or-stdlib	
+solution/audit/code/dual_rule.py	import	re	external-or-stdlib	
+solution/audit/code/dual_rule.py	import	sys	external-or-stdlib	
+solution/audit/code/dual_rule.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/dual_scan.py	import	itertools	external-or-stdlib	
+solution/audit/code/dual_scan.py	import	json	external-or-stdlib	
+solution/audit/code/dual_scan.py	import	sys	external-or-stdlib	
+solution/audit/code/dual_scan.py	from	fractions	external-or-stdlib	
+solution/audit/code/dual_scan.py	import	numpy	external-or-stdlib	
+solution/audit/code/dual_scan.py	from	scipy.optimize	external-or-stdlib	
+solution/audit/code/dual_scan2.py	import	itertools	external-or-stdlib	
+solution/audit/code/dual_scan2.py	import	json	external-or-stdlib	
+solution/audit/code/dual_scan2.py	import	sys	external-or-stdlib	
+solution/audit/code/dual_scan2.py	import	numpy	external-or-stdlib	
+solution/audit/code/dual_scan2.py	from	fractions	external-or-stdlib	
+solution/audit/code/dual_scan2.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/dual_scan2.py	import	re	external-or-stdlib	
+solution/audit/code/dual_verify.py	import	itertools	external-or-stdlib	
+solution/audit/code/dual_verify.py	import	sys	external-or-stdlib	
+solution/audit/code/dual_verify.py	from	fractions	external-or-stdlib	
+solution/audit/code/dual_verify.py	from	dual_scan2	local	solution/audit/code/dual_scan2.py
+solution/audit/code/dual_verify.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/dual_verify2.py	from	fractions	external-or-stdlib	
+solution/audit/code/dual_verify2.py	from	dual_scan2	local	solution/audit/code/dual_scan2.py
+solution/audit/code/dual_verify2.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/dual_verify2.py	from	dual_verify	local	solution/audit/code/dual_verify.py
+solution/audit/code/fc_check.py	import	itertools	external-or-stdlib	
+solution/audit/code/fc_check.py	import	json	external-or-stdlib	
+solution/audit/code/fc_check.py	import	random	external-or-stdlib	
+solution/audit/code/fc_check.py	import	sys	external-or-stdlib	
+solution/audit/code/fc_check.py	from	fractions	external-or-stdlib	
+solution/audit/code/fc_check.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/fc_check.py	from	e1	local	solution/code/e1.py
+solution/audit/code/fc_check.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/fc_check.py	import	gen	local	solution/code/gen.py
+solution/audit/code/fc_check.py	from	a1adv	local	solution/code/a1adv.py
+solution/audit/code/fq1.py	import	sys	external-or-stdlib	
+solution/audit/code/fq1.py	from	fractions	external-or-stdlib	
+solution/audit/code/fq1.py	import	numpy	external-or-stdlib	
+solution/audit/code/fq1.py	from	scipy	external-or-stdlib	
+solution/audit/code/fq1.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/fq1.py	from	e1	local	solution/code/e1.py
+solution/audit/code/fq1.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/fq1.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/fq1.py	from	t1cap	local	solution/audit/code/t1cap.py
+solution/audit/code/nu2.py	import	itertools	external-or-stdlib	
+solution/audit/code/nu2.py	import	sys	external-or-stdlib	
+solution/audit/code/nu2.py	import	numpy	external-or-stdlib	
+solution/audit/code/nu2.py	from	scipy.optimize	external-or-stdlib	
+solution/audit/code/nu2_cert.py	from	fractions	external-or-stdlib	
+solution/audit/code/nu2_cert.py	import	numpy	external-or-stdlib	
+solution/audit/code/nu2_cert.py	from	scipy.optimize	external-or-stdlib	
+solution/audit/code/nu2_cert.py	import	importlib.util	external-or-stdlib	
+solution/audit/code/nu2_cert.py	import	pathlib	external-or-stdlib	
+solution/audit/code/nu2_cert.py	import	importlib.util	external-or-stdlib	
+solution/audit/code/nu2_cert.py	import	pathlib	external-or-stdlib	
+solution/audit/code/nu2_cert.py	import	json	external-or-stdlib	
+solution/audit/code/nu2_cert.py	import	pathlib	external-or-stdlib	
+solution/audit/code/nu3.py	import	itertools	external-or-stdlib	
+solution/audit/code/nu3.py	import	json	external-or-stdlib	
+solution/audit/code/nu3.py	import	sys	external-or-stdlib	
+solution/audit/code/nu3.py	from	fractions	external-or-stdlib	
+solution/audit/code/nu3.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/nu3.py	from	e1	local	solution/code/e1.py
+solution/audit/code/nu3.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/nu3.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/nu3b.py	import	importlib.util	external-or-stdlib	
+solution/audit/code/nu3b.py	import	itertools	external-or-stdlib	
+solution/audit/code/nu3b.py	import	pathlib	external-or-stdlib	
+solution/audit/code/nu3b.py	import	sys	external-or-stdlib	
+solution/audit/code/nu3b.py	from	fractions	external-or-stdlib	
+solution/audit/code/nu3b.py	from	e1	local	solution/code/e1.py
+solution/audit/code/nu3b.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/nu3b.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/nu3b.py	from	nu3	local	solution/audit/code/nu3.py
+solution/audit/code/om2.py	import	itertools	external-or-stdlib	
+solution/audit/code/om2.py	import	sys	external-or-stdlib	
+solution/audit/code/om2.py	import	numpy	external-or-stdlib	
+solution/audit/code/om2.py	from	scipy.optimize	external-or-stdlib	
+solution/audit/code/ordered_twoledger.py	from	__future__	external-or-stdlib	
+solution/audit/code/ordered_twoledger.py	import	itertools	external-or-stdlib	
+solution/audit/code/ordered_twoledger.py	import	sys	external-or-stdlib	
+solution/audit/code/ordered_twoledger.py	from	fractions	external-or-stdlib	
+solution/audit/code/ordered_twoledger.py	from	coverage_blocks	local	solution/audit/code/coverage_blocks.py
+solution/audit/code/ordered_twoledger.py	from	dichotomy_gate	local	solution/audit/code/dichotomy_gate.py
+solution/audit/code/ordered_twoledger.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/pc1d_coverage.py	from	__future__	external-or-stdlib	
+solution/audit/code/pc1d_coverage.py	import	itertools	external-or-stdlib	
+solution/audit/code/pc1d_coverage.py	import	sys	external-or-stdlib	
+solution/audit/code/pc1d_coverage.py	from	fractions	external-or-stdlib	
+solution/audit/code/pc1d_coverage.py	from	coverage_blocks	local	solution/audit/code/coverage_blocks.py
+solution/audit/code/pc1d_coverage.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/pc1d_coverage.py	from	pc1d_ordered	local	solution/audit/code/pc1d_ordered.py
+solution/audit/code/pc1d_ordered.py	from	__future__	external-or-stdlib	
+solution/audit/code/pc1d_ordered.py	import	itertools	external-or-stdlib	
+solution/audit/code/pc1d_ordered.py	import	sys	external-or-stdlib	
+solution/audit/code/pc1d_ordered.py	from	fractions	external-or-stdlib	
+solution/audit/code/pc1d_ordered.py	import	numpy	external-or-stdlib	
+solution/audit/code/pc1d_ordered.py	from	scipy.optimize	external-or-stdlib	
+solution/audit/code/pc1d_ordered.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/pc1d_ordered.py	from	ordered_twoledger	local	solution/audit/code/ordered_twoledger.py
+solution/audit/code/pc1d_states.py	from	__future__	external-or-stdlib	
+solution/audit/code/pc1d_states.py	import	itertools	external-or-stdlib	
+solution/audit/code/pc1d_states.py	import	sys	external-or-stdlib	
+solution/audit/code/pc1d_states.py	from	fractions	external-or-stdlib	
+solution/audit/code/pc1d_states.py	from	coverage_blocks	local	solution/audit/code/coverage_blocks.py
+solution/audit/code/pc1d_states.py	from	pc1d_ordered	local	solution/audit/code/pc1d_ordered.py
+solution/audit/code/review_s17.py	from	__future__	external-or-stdlib	
+solution/audit/code/review_s17.py	import	itertools	external-or-stdlib	
+solution/audit/code/review_s17.py	import	sys	external-or-stdlib	
+solution/audit/code/review_s17.py	from	fractions	external-or-stdlib	
+solution/audit/code/review_s17.py	from	dichotomy_gate	local	solution/audit/code/dichotomy_gate.py
+solution/audit/code/review_s17.py	from	dual_scan	local	solution/audit/code/dual_scan.py
+solution/audit/code/review_s17.py	from	dual_verify	local	solution/audit/code/dual_verify.py
+solution/audit/code/review_s17.py	from	dual_verify2	local	solution/audit/code/dual_verify2.py
+solution/audit/code/save_negv1.py	import	json	external-or-stdlib	
+solution/audit/code/save_negv1.py	import	sys	external-or-stdlib	
+solution/audit/code/save_negv1.py	from	fractions	external-or-stdlib	
+solution/audit/code/save_negv1.py	import	numpy	external-or-stdlib	
+solution/audit/code/save_negv1.py	from	scipy	external-or-stdlib	
+solution/audit/code/save_negv1.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/save_negv1.py	from	e1	local	solution/code/e1.py
+solution/audit/code/save_negv1.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/save_negv1.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/save_negv1.py	from	t1cap	local	solution/audit/code/t1cap.py
+solution/audit/code/save_negv1.py	import	t1zig	local	solution/audit/code/t1zig.py
+solution/audit/code/t1cap.py	import	json	external-or-stdlib	
+solution/audit/code/t1cap.py	import	random	external-or-stdlib	
+solution/audit/code/t1cap.py	import	sys	external-or-stdlib	
+solution/audit/code/t1cap.py	from	fractions	external-or-stdlib	
+solution/audit/code/t1cap.py	import	numpy	external-or-stdlib	
+solution/audit/code/t1cap.py	from	scipy	external-or-stdlib	
+solution/audit/code/t1cap.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/t1cap.py	from	e1	local	solution/code/e1.py
+solution/audit/code/t1cap.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/t1cap.py	import	gen	local	solution/code/gen.py
+solution/audit/code/t1cap.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/t1cap.py	from	a1adv	local	solution/code/a1adv.py
+solution/audit/code/t1dzig.py	import	sys	external-or-stdlib	
+solution/audit/code/t1dzig.py	from	fractions	external-or-stdlib	
+solution/audit/code/t1dzig.py	import	numpy	external-or-stdlib	
+solution/audit/code/t1dzig.py	from	scipy	external-or-stdlib	
+solution/audit/code/t1dzig.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/t1dzig.py	from	e1	local	solution/code/e1.py
+solution/audit/code/t1dzig.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/t1dzig.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/t1dzig.py	from	t1cap	local	solution/audit/code/t1cap.py
+solution/audit/code/t1fat.py	import	sys	external-or-stdlib	
+solution/audit/code/t1fat.py	from	fractions	external-or-stdlib	
+solution/audit/code/t1fat.py	import	numpy	external-or-stdlib	
+solution/audit/code/t1fat.py	from	scipy	external-or-stdlib	
+solution/audit/code/t1fat.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/t1fat.py	from	e1	local	solution/code/e1.py
+solution/audit/code/t1fat.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/t1fat.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/t1fat.py	from	t1cap	local	solution/audit/code/t1cap.py
+solution/audit/code/t1zig.py	import	sys	external-or-stdlib	
+solution/audit/code/t1zig.py	from	fractions	external-or-stdlib	
+solution/audit/code/t1zig.py	import	numpy	external-or-stdlib	
+solution/audit/code/t1zig.py	from	scipy	external-or-stdlib	
+solution/audit/code/t1zig.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/t1zig.py	from	e1	local	solution/code/e1.py
+solution/audit/code/t1zig.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/t1zig.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/t1zig.py	from	t1cap	local	solution/audit/code/t1cap.py
+solution/audit/code/t1zig2.py	import	json	external-or-stdlib	
+solution/audit/code/t1zig2.py	import	sys	external-or-stdlib	
+solution/audit/code/t1zig2.py	from	fractions	external-or-stdlib	
+solution/audit/code/t1zig2.py	import	numpy	external-or-stdlib	
+solution/audit/code/t1zig2.py	from	scipy	external-or-stdlib	
+solution/audit/code/t1zig2.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/t1zig2.py	from	e1	local	solution/code/e1.py
+solution/audit/code/t1zig2.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/t1zig2.py	from	fc_check	local	solution/audit/code/fc_check.py
+solution/audit/code/t1zig2.py	from	t1cap	local	solution/audit/code/t1cap.py
+solution/audit/code/t1zig2.py	import	t1zig	local	solution/audit/code/t1zig.py
+solution/audit/code/t1zig2.py	from	scipy	external-or-stdlib	
+solution/audit/code/t1zig2.py	import	random	external-or-stdlib	
+solution/audit/code/t1zig2.py	from	sstar	local	solution/code/sstar.py
+solution/audit/code/t1zig2.py	from	usflow	local	solution/code/usflow.py
+solution/audit/code/t1zig2.py	from	scipy	external-or-stdlib	
+solution/audit/code/t1zig2.py	from	usflow	local	solution/code/usflow.py
+solution/code/a0.py	import	itertools	external-or-stdlib	
+solution/code/a0.py	import	json	external-or-stdlib	
+solution/code/a0.py	import	random	external-or-stdlib	
+solution/code/a0.py	import	sys	external-or-stdlib	
+solution/code/a0.py	from	fractions	external-or-stdlib	
+solution/code/a0.py	import	numpy	external-or-stdlib	
+solution/code/a0.py	from	scipy	external-or-stdlib	
+solution/code/a0.py	from	usflow	local	solution/code/usflow.py
+solution/code/a0.py	from	e1	local	solution/code/e1.py
+solution/code/a0.py	import	gen	local	solution/code/gen.py
+solution/code/a0adv.py	import	itertools	external-or-stdlib	
+solution/code/a0adv.py	import	json	external-or-stdlib	
+solution/code/a0adv.py	import	random	external-or-stdlib	
+solution/code/a0adv.py	import	sys	external-or-stdlib	
+solution/code/a0adv.py	from	fractions	external-or-stdlib	
+solution/code/a0adv.py	import	numpy	external-or-stdlib	
+solution/code/a0adv.py	from	scipy	external-or-stdlib	
+solution/code/a0adv.py	from	usflow	local	solution/code/usflow.py
+solution/code/a0adv.py	from	e1	local	solution/code/e1.py
+solution/code/a0adv.py	import	gen	local	solution/code/gen.py
+solution/code/a0adv.py	import	time	external-or-stdlib	
+solution/code/a1adv.py	import	itertools	external-or-stdlib	
+solution/code/a1adv.py	import	json	external-or-stdlib	
+solution/code/a1adv.py	import	random	external-or-stdlib	
+solution/code/a1adv.py	import	sys	external-or-stdlib	
+solution/code/a1adv.py	from	fractions	external-or-stdlib	
+solution/code/a1adv.py	import	numpy	external-or-stdlib	
+solution/code/a1adv.py	from	scipy	external-or-stdlib	
+solution/code/a1adv.py	from	usflow	local	solution/code/usflow.py
+solution/code/a1adv.py	from	e1	local	solution/code/e1.py
+solution/code/a1adv.py	from	a0adv	local	solution/code/a0adv.py
+solution/code/a1adv.py	import	gen	local	solution/code/gen.py
+solution/code/a1adv.py	from	c4direct	local	solution/code/c4direct.py
+solution/code/alpha.py	import	itertools	external-or-stdlib	
+solution/code/alpha.py	import	json	external-or-stdlib	
+solution/code/alpha.py	import	sys	external-or-stdlib	
+solution/code/alpha.py	from	fractions	external-or-stdlib	
+solution/code/alpha.py	from	usflow	local	solution/code/usflow.py
+solution/code/alpha.py	from	sstar	local	solution/code/sstar.py
+solution/code/alphastress.py	import	json	external-or-stdlib	
+solution/code/alphastress.py	import	random	external-or-stdlib	
+solution/code/alphastress.py	import	sys	external-or-stdlib	
+solution/code/alphastress.py	from	fractions	external-or-stdlib	
+solution/code/alphastress.py	from	e1	local	solution/code/e1.py
+solution/code/alphastress.py	from	sstar	local	solution/code/sstar.py
+solution/code/alphastress.py	from	alpha	local	solution/code/alpha.py
+solution/code/alphastress.py	from	sl2long	local	solution/code/sl2long.py
+solution/code/alphastress.py	from	descend_long	local	solution/code/descend_long.py
+solution/code/alphastress.py	import	gen	local	solution/code/gen.py
+solution/code/bigadv.py	import	json	external-or-stdlib	
+solution/code/bigadv.py	import	random	external-or-stdlib	
+solution/code/bigadv.py	import	sys	external-or-stdlib	
+solution/code/bigadv.py	import	numpy	external-or-stdlib	
+solution/code/bigadv.py	from	scipy	external-or-stdlib	
+solution/code/bigadv.py	from	usflow	local	solution/code/usflow.py
+solution/code/bigadv.py	from	descend_long	local	solution/code/descend_long.py
+solution/code/bigadv.py	import	gen	local	solution/code/gen.py
+solution/code/bigadv.py	import	time	external-or-stdlib	
+solution/code/c4direct.py	import	itertools	external-or-stdlib	
+solution/code/c4direct.py	import	json	external-or-stdlib	
+solution/code/c4direct.py	import	random	external-or-stdlib	
+solution/code/c4direct.py	import	sys	external-or-stdlib	
+solution/code/c4direct.py	from	fractions	external-or-stdlib	
+solution/code/c4direct.py	import	numpy	external-or-stdlib	
+solution/code/c4direct.py	from	scipy	external-or-stdlib	
+solution/code/c4direct.py	from	usflow	local	solution/code/usflow.py
+solution/code/c4direct.py	from	e1	local	solution/code/e1.py
+solution/code/c4direct.py	import	gen	local	solution/code/gen.py
+solution/code/campaign.py	import	argparse	external-or-stdlib	
+solution/code/campaign.py	import	json	external-or-stdlib	
+solution/code/campaign.py	import	os	external-or-stdlib	
+solution/code/campaign.py	import	random	external-or-stdlib	
+solution/code/campaign.py	import	sys	external-or-stdlib	
+solution/code/campaign.py	import	time	external-or-stdlib	
+solution/code/campaign.py	from	usflow	local	solution/code/usflow.py
+solution/code/campaign.py	import	gen	local	solution/code/gen.py
+solution/code/check_strictness.py	import	json	external-or-stdlib	
+solution/code/check_strictness.py	import	glob	external-or-stdlib	
+solution/code/check_strictness.py	import	random	external-or-stdlib	
+solution/code/check_strictness.py	import	sys	external-or-stdlib	
+solution/code/check_strictness.py	from	usflow	local	solution/code/usflow.py
+solution/code/check_strictness.py	from	descend	local	solution/code/descend.py
+solution/code/check_strictness.py	from	descend_long	local	solution/code/descend_long.py
+solution/code/descend.py	import	json	external-or-stdlib	
+solution/code/descend.py	import	random	external-or-stdlib	
+solution/code/descend.py	import	sys	external-or-stdlib	
+solution/code/descend.py	from	fractions	external-or-stdlib	
+solution/code/descend.py	from	usflow	local	solution/code/usflow.py
+solution/code/descend.py	import	gen	local	solution/code/gen.py
+solution/code/descend_long.py	import	json	external-or-stdlib	
+solution/code/descend_long.py	import	random	external-or-stdlib	
+solution/code/descend_long.py	import	sys	external-or-stdlib	
+solution/code/descend_long.py	from	usflow	local	solution/code/usflow.py
+solution/code/descend_long.py	from	descend	local	solution/code/descend.py
+solution/code/descend_long.py	import	gen	local	solution/code/gen.py
+solution/code/descend_mm.py	import	json	external-or-stdlib	
+solution/code/descend_mm.py	import	random	external-or-stdlib	
+solution/code/descend_mm.py	import	sys	external-or-stdlib	
+solution/code/descend_mm.py	from	descend_long	local	solution/code/descend_long.py
+solution/code/descend_mm.py	import	gen	local	solution/code/gen.py
+solution/code/e1.py	import	itertools	external-or-stdlib	
+solution/code/e1.py	import	json	external-or-stdlib	
+solution/code/e1.py	import	os	external-or-stdlib	
+solution/code/e1.py	import	random	external-or-stdlib	
+solution/code/e1.py	import	sys	external-or-stdlib	
+solution/code/e1.py	import	time	external-or-stdlib	
+solution/code/e1.py	from	concurrent.futures	external-or-stdlib	
+solution/code/e1.py	from	fractions	external-or-stdlib	
+solution/code/e1.py	import	numpy	external-or-stdlib	
+solution/code/e1.py	from	scipy	external-or-stdlib	
+solution/code/e1.py	from	usflow	local	solution/code/usflow.py
+solution/code/e1.py	import	gen	local	solution/code/gen.py
+solution/code/escalate1.py	import	json	external-or-stdlib	
+solution/code/escalate1.py	import	sys	external-or-stdlib	
+solution/code/escalate1.py	from	fractions	external-or-stdlib	
+solution/code/escalate1.py	import	numpy	external-or-stdlib	
+solution/code/escalate1.py	from	usflow	local	solution/code/usflow.py
+solution/code/escalate1.py	from	sstar	local	solution/code/sstar.py
+solution/code/escalate1.py	from	sl2	local	solution/code/sl2.py
+solution/code/escalate1.py	from	e1	local	solution/code/e1.py
+solution/code/evolve.py	import	json	external-or-stdlib	
+solution/code/evolve.py	import	os	external-or-stdlib	
+solution/code/evolve.py	import	random	external-or-stdlib	
+solution/code/evolve.py	import	sys	external-or-stdlib	
+solution/code/evolve.py	import	time	external-or-stdlib	
+solution/code/evolve.py	from	usflow	local	solution/code/usflow.py
+solution/code/evolve.py	import	gen	local	solution/code/gen.py
+solution/code/exact_upgrade.py	import	itertools	external-or-stdlib	
+solution/code/exact_upgrade.py	import	sys	external-or-stdlib	
+solution/code/exact_upgrade.py	from	fractions	external-or-stdlib	
+solution/code/exact_upgrade.py	from	usflow	local	solution/code/usflow.py
+solution/code/exact_upgrade.py	import	gen	local	solution/code/gen.py
+solution/code/fatcut.py	import	json	external-or-stdlib	
+solution/code/fatcut.py	import	sys	external-or-stdlib	
+solution/code/fatcut.py	from	fractions	external-or-stdlib	
+solution/code/fatcut.py	from	usflow	local	solution/code/usflow.py
+solution/code/fatcut.py	from	sstar	local	solution/code/sstar.py
+solution/code/gen.py	import	itertools	external-or-stdlib	
+solution/code/gen.py	import	random	external-or-stdlib	
+solution/code/gen.py	from	fractions	external-or-stdlib	
+solution/code/gen.py	from	usflow	local	solution/code/usflow.py
+solution/code/gen.py	from	itertools	external-or-stdlib	
+solution/code/h1lp.py	import	itertools	external-or-stdlib	
+solution/code/h1lp.py	import	json	external-or-stdlib	
+solution/code/h1lp.py	import	random	external-or-stdlib	
+solution/code/h1lp.py	import	sys	external-or-stdlib	
+solution/code/h1lp.py	from	fractions	external-or-stdlib	
+solution/code/h1lp.py	import	numpy	external-or-stdlib	
+solution/code/h1lp.py	from	scipy	external-or-stdlib	
+solution/code/h1lp.py	from	usflow	local	solution/code/usflow.py
+solution/code/h1lp.py	import	gen	local	solution/code/gen.py
+solution/code/h1lp2.py	import	json	external-or-stdlib	
+solution/code/h1lp2.py	import	random	external-or-stdlib	
+solution/code/h1lp2.py	import	sys	external-or-stdlib	
+solution/code/h1lp2.py	import	numpy	external-or-stdlib	
+solution/code/h1lp2.py	from	scipy	external-or-stdlib	
+solution/code/h1lp2.py	from	usflow	local	solution/code/usflow.py
+solution/code/h1lp2.py	from	descend	local	solution/code/descend.py
+solution/code/h1lp2.py	from	descend_long	local	solution/code/descend_long.py
+solution/code/h1lp2.py	import	gen	local	solution/code/gen.py
+solution/code/h1lp3.py	import	json	external-or-stdlib	
+solution/code/h1lp3.py	import	random	external-or-stdlib	
+solution/code/h1lp3.py	import	sys	external-or-stdlib	
+solution/code/h1lp3.py	import	numpy	external-or-stdlib	
+solution/code/h1lp3.py	from	scipy	external-or-stdlib	
+solution/code/h1lp3.py	from	usflow	local	solution/code/usflow.py
+solution/code/h1lp3.py	from	descend_long	local	solution/code/descend_long.py
+solution/code/h1lp3.py	import	gen	local	solution/code/gen.py
+solution/code/holes.py	import	itertools	external-or-stdlib	
+solution/code/holes.py	import	json	external-or-stdlib	
+solution/code/holes.py	import	random	external-or-stdlib	
+solution/code/holes.py	import	sys	external-or-stdlib	
+solution/code/holes.py	from	usflow	local	solution/code/usflow.py
+solution/code/holes.py	from	descend	local	solution/code/descend.py
+solution/code/holes.py	import	gen	local	solution/code/gen.py
+solution/code/pcampaign.py	import	argparse	external-or-stdlib	
+solution/code/pcampaign.py	import	json	external-or-stdlib	
+solution/code/pcampaign.py	import	os	external-or-stdlib	
+solution/code/pcampaign.py	import	random	external-or-stdlib	
+solution/code/pcampaign.py	import	sys	external-or-stdlib	
+solution/code/pcampaign.py	import	time	external-or-stdlib	
+solution/code/pcampaign.py	from	concurrent.futures	external-or-stdlib	
+solution/code/pcampaign.py	import	networkx	external-or-stdlib	
+solution/code/pcampaign.py	from	usflow	local	solution/code/usflow.py
+solution/code/pcampaign.py	import	gen	local	solution/code/gen.py
+solution/code/pcampaign.py	import	gen	local	solution/code/gen.py
+solution/code/pocket.py	import	json	external-or-stdlib	
+solution/code/pocket.py	import	random	external-or-stdlib	
+solution/code/pocket.py	import	sys	external-or-stdlib	
+solution/code/pocket.py	from	fractions	external-or-stdlib	
+solution/code/pocket.py	from	usflow	local	solution/code/usflow.py
+solution/code/pocket.py	from	e1	local	solution/code/e1.py
+solution/code/pocket.py	from	t6pipe	local	solution/code/t6pipe.py
+solution/code/pocket.py	import	gen	local	solution/code/gen.py
+solution/code/pocket.py	from	sstar	local	solution/code/sstar.py
+solution/code/pocket2.py	import	json	external-or-stdlib	
+solution/code/pocket2.py	import	random	external-or-stdlib	
+solution/code/pocket2.py	import	sys	external-or-stdlib	
+solution/code/pocket2.py	from	fractions	external-or-stdlib	
+solution/code/pocket2.py	from	usflow	local	solution/code/usflow.py
+solution/code/pocket2.py	from	e1	local	solution/code/e1.py
+solution/code/pocket2.py	from	t6pipe	local	solution/code/t6pipe.py
+solution/code/pocket2.py	from	pocket	local	solution/code/pocket.py
+solution/code/pocket2.py	import	gen	local	solution/code/gen.py
+solution/code/pocket2.py	from	sstar	local	solution/code/sstar.py
+solution/code/pocket3.py	import	itertools	external-or-stdlib	
+solution/code/pocket3.py	import	json	external-or-stdlib	
+solution/code/pocket3.py	import	sys	external-or-stdlib	
+solution/code/pocket3.py	from	fractions	external-or-stdlib	
+solution/code/pocket3.py	from	usflow	local	solution/code/usflow.py
+solution/code/pocket3.py	from	e1	local	solution/code/e1.py
+solution/code/pocket3.py	from	t6pipe	local	solution/code/t6pipe.py
+solution/code/pretry.py	import	json	external-or-stdlib	
+solution/code/pretry.py	import	os	external-or-stdlib	
+solution/code/pretry.py	import	random	external-or-stdlib	
+solution/code/pretry.py	import	sys	external-or-stdlib	
+solution/code/pretry.py	import	time	external-or-stdlib	
+solution/code/pretry.py	from	concurrent.futures	external-or-stdlib	
+solution/code/pretry.py	import	gen	local	solution/code/gen.py
+solution/code/pretry.py	from	usflow	local	solution/code/usflow.py
+solution/code/pretry.py	import	os	external-or-stdlib	
+solution/code/retry_inconclusive.py	import	json	external-or-stdlib	
+solution/code/retry_inconclusive.py	import	random	external-or-stdlib	
+solution/code/retry_inconclusive.py	import	sys	external-or-stdlib	
+solution/code/retry_inconclusive.py	from	usflow	local	solution/code/usflow.py
+solution/code/retry_inconclusive.py	from	campaign	local	solution/code/campaign.py
+solution/code/retry_inconclusive.py	import	gen	local	solution/code/gen.py
+solution/code/retry_inconclusive.py	import	os	external-or-stdlib	
+solution/code/sl2.py	import	json	external-or-stdlib	
+solution/code/sl2.py	import	math	external-or-stdlib	
+solution/code/sl2.py	import	random	external-or-stdlib	
+solution/code/sl2.py	import	sys	external-or-stdlib	
+solution/code/sl2.py	from	fractions	external-or-stdlib	
+solution/code/sl2.py	import	numpy	external-or-stdlib	
+solution/code/sl2.py	from	scipy	external-or-stdlib	
+solution/code/sl2.py	from	usflow	local	solution/code/usflow.py
+solution/code/sl2.py	from	e1	local	solution/code/e1.py
+solution/code/sl2.py	from	sstar	local	solution/code/sstar.py
+solution/code/sl2.py	import	gen	local	solution/code/gen.py
+solution/code/sl2.py	import	statistics	external-or-stdlib	
+solution/code/sl2.py	from	alphastress	local	solution/code/alphastress.py
+solution/code/sl2long.py	import	json	external-or-stdlib	
+solution/code/sl2long.py	import	random	external-or-stdlib	
+solution/code/sl2long.py	import	sys	external-or-stdlib	
+solution/code/sl2long.py	from	fractions	external-or-stdlib	
+solution/code/sl2long.py	import	numpy	external-or-stdlib	
+solution/code/sl2long.py	from	scipy.sparse	external-or-stdlib	
+solution/code/sl2long.py	from	scipy.sparse.csgraph	external-or-stdlib	
+solution/code/sl2long.py	from	usflow	local	solution/code/usflow.py
+solution/code/sl2long.py	from	e1	local	solution/code/e1.py
+solution/code/sl2long.py	from	sstar	local	solution/code/sstar.py
+solution/code/sl2long.py	from	sl2	local	solution/code/sl2.py
+solution/code/sl2long.py	from	descend_long	local	solution/code/descend_long.py
+solution/code/sl2long.py	import	gen	local	solution/code/gen.py
+solution/code/sl2long.py	from	alphastress	local	solution/code/alphastress.py
+solution/code/sstar.py	import	itertools	external-or-stdlib	
+solution/code/sstar.py	import	json	external-or-stdlib	
+solution/code/sstar.py	import	math	external-or-stdlib	
+solution/code/sstar.py	import	random	external-or-stdlib	
+solution/code/sstar.py	import	sys	external-or-stdlib	
+solution/code/sstar.py	from	fractions	external-or-stdlib	
+solution/code/sstar.py	import	numpy	external-or-stdlib	
+solution/code/sstar.py	from	scipy	external-or-stdlib	
+solution/code/sstar.py	from	usflow	local	solution/code/usflow.py
+solution/code/sstar.py	from	e1	local	solution/code/e1.py
+solution/code/sstar.py	from	t1tree	local	solution/code/t1tree.py
+solution/code/sstar.py	from	t5rule	local	solution/code/t5rule.py
+solution/code/sstar.py	import	gen	local	solution/code/gen.py
+solution/code/sstar.py	from	a1adv	local	solution/code/a1adv.py
+solution/code/sstar.py	from	c4direct	local	solution/code/c4direct.py
+solution/code/sstar.py	import	statistics	external-or-stdlib	
+solution/code/t1tree.py	import	itertools	external-or-stdlib	
+solution/code/t1tree.py	import	json	external-or-stdlib	
+solution/code/t1tree.py	import	random	external-or-stdlib	
+solution/code/t1tree.py	import	sys	external-or-stdlib	
+solution/code/t1tree.py	from	fractions	external-or-stdlib	
+solution/code/t1tree.py	import	numpy	external-or-stdlib	
+solution/code/t1tree.py	from	scipy	external-or-stdlib	
+solution/code/t1tree.py	from	usflow	local	solution/code/usflow.py
+solution/code/t1tree.py	from	e1	local	solution/code/e1.py
+solution/code/t1tree.py	import	gen	local	solution/code/gen.py
+solution/code/t1tree.py	from	a1adv	local	solution/code/a1adv.py
+solution/code/t1tree.py	from	c4direct	local	solution/code/c4direct.py
+solution/code/t3direct.py	import	json	external-or-stdlib	
+solution/code/t3direct.py	import	random	external-or-stdlib	
+solution/code/t3direct.py	import	sys	external-or-stdlib	
+solution/code/t3direct.py	from	fractions	external-or-stdlib	
+solution/code/t3direct.py	import	numpy	external-or-stdlib	
+solution/code/t3direct.py	from	scipy	external-or-stdlib	
+solution/code/t3direct.py	from	usflow	local	solution/code/usflow.py
+solution/code/t3direct.py	from	e1	local	solution/code/e1.py
+solution/code/t3direct.py	from	sstar	local	solution/code/sstar.py
+solution/code/t3direct.py	import	gen	local	solution/code/gen.py
+solution/code/t3direct.py	from	alphastress	local	solution/code/alphastress.py
+solution/code/t3dlong.py	import	json	external-or-stdlib	
+solution/code/t3dlong.py	import	random	external-or-stdlib	
+solution/code/t3dlong.py	import	sys	external-or-stdlib	
+solution/code/t3dlong.py	from	fractions	external-or-stdlib	
+solution/code/t3dlong.py	from	e1	local	solution/code/e1.py
+solution/code/t3dlong.py	from	sl2long	local	solution/code/sl2long.py
+solution/code/t3dlong.py	from	t3direct	local	solution/code/t3direct.py
+solution/code/t3gap.py	import	json	external-or-stdlib	
+solution/code/t3gap.py	import	random	external-or-stdlib	
+solution/code/t3gap.py	import	sys	external-or-stdlib	
+solution/code/t3gap.py	from	fractions	external-or-stdlib	
+solution/code/t3gap.py	import	numpy	external-or-stdlib	
+solution/code/t3gap.py	from	scipy	external-or-stdlib	
+solution/code/t3gap.py	from	usflow	local	solution/code/usflow.py
+solution/code/t3gap.py	from	e1	local	solution/code/e1.py
+solution/code/t3gap.py	from	sstar	local	solution/code/sstar.py
+solution/code/t3gap.py	import	gen	local	solution/code/gen.py
+solution/code/t3gap.py	from	collections	external-or-stdlib	
+solution/code/t3gap.py	from	alphastress	local	solution/code/alphastress.py
+solution/code/t3vert.py	import	json	external-or-stdlib	
+solution/code/t3vert.py	import	random	external-or-stdlib	
+solution/code/t3vert.py	import	sys	external-or-stdlib	
+solution/code/t3vert.py	from	fractions	external-or-stdlib	
+solution/code/t3vert.py	import	numpy	external-or-stdlib	
+solution/code/t3vert.py	from	scipy	external-or-stdlib	
+solution/code/t3vert.py	from	usflow	local	solution/code/usflow.py
+solution/code/t3vert.py	from	e1	local	solution/code/e1.py
+solution/code/t3vert.py	from	sstar	local	solution/code/sstar.py
+solution/code/t3vert.py	import	gen	local	solution/code/gen.py
+solution/code/t3vert.py	from	alphastress	local	solution/code/alphastress.py
+solution/code/t3vert.py	import	collections	external-or-stdlib	
+solution/code/t5rule.py	import	itertools	external-or-stdlib	
+solution/code/t5rule.py	import	json	external-or-stdlib	
+solution/code/t5rule.py	import	random	external-or-stdlib	
+solution/code/t5rule.py	import	sys	external-or-stdlib	
+solution/code/t5rule.py	from	fractions	external-or-stdlib	
+solution/code/t5rule.py	import	numpy	external-or-stdlib	
+solution/code/t5rule.py	from	usflow	local	solution/code/usflow.py
+solution/code/t5rule.py	from	e1	local	solution/code/e1.py
+solution/code/t5rule.py	from	t1tree	local	solution/code/t1tree.py
+solution/code/t5rule.py	import	gen	local	solution/code/gen.py
+solution/code/t5rule.py	import	usflow	local	solution/code/usflow.py
+solution/code/t5rule.py	from	scipy	external-or-stdlib	
+solution/code/t5rule.py	from	a1adv	local	solution/code/a1adv.py
+solution/code/t5rule.py	from	c4direct	local	solution/code/c4direct.py
+solution/code/t6pipe.py	import	itertools	external-or-stdlib	
+solution/code/t6pipe.py	import	json	external-or-stdlib	
+solution/code/t6pipe.py	import	random	external-or-stdlib	
+solution/code/t6pipe.py	import	sys	external-or-stdlib	
+solution/code/t6pipe.py	from	fractions	external-or-stdlib	
+solution/code/t6pipe.py	import	numpy	external-or-stdlib	
+solution/code/t6pipe.py	from	scipy	external-or-stdlib	
+solution/code/t6pipe.py	from	usflow	local	solution/code/usflow.py
+solution/code/t6pipe.py	from	e1	local	solution/code/e1.py
+solution/code/t6pipe.py	from	sstar	local	solution/code/sstar.py
+solution/code/t6pipe.py	from	t5rule	local	solution/code/t5rule.py
+solution/code/t6pipe.py	import	gen	local	solution/code/gen.py
+solution/code/t6pipe.py	from	alphastress	local	solution/code/alphastress.py
+solution/code/t7edf.py	import	random	external-or-stdlib	
+solution/code/t7edf.py	import	sys	external-or-stdlib	
+solution/code/t7edf.py	from	fractions	external-or-stdlib	
+solution/code/t7edf.py	from	usflow	local	solution/code/usflow.py
+solution/code/t7edf.py	from	e1	local	solution/code/e1.py
+solution/code/t7edf.py	from	sstar	local	solution/code/sstar.py
+solution/code/t7edf.py	import	gen	local	solution/code/gen.py
+solution/code/t7edf.py	from	collections	external-or-stdlib	
+solution/code/t7edf.py	import	math	external-or-stdlib	
+solution/code/tally.py	import	glob	external-or-stdlib	
+solution/code/tally.py	import	json	external-or-stdlib	
+solution/code/tally.py	import	os	external-or-stdlib	
+solution/code/tally.py	import	collections	external-or-stdlib	
+solution/code/test_controls.py	import	sys	external-or-stdlib	
+solution/code/test_controls.py	import	gen	local	solution/code/gen.py
+solution/code/test_controls.py	from	usflow	local	solution/code/usflow.py
+solution/code/test_k2_theorem.py	import	itertools	external-or-stdlib	
+solution/code/test_k2_theorem.py	import	random	external-or-stdlib	
+solution/code/test_k2_theorem.py	import	sys	external-or-stdlib	
+solution/code/test_k2_theorem.py	from	fractions	external-or-stdlib	
+solution/code/test_k2_theorem.py	from	usflow	local	solution/code/usflow.py
+solution/code/test_k2_theorem.py	import	gen	local	solution/code/gen.py
+solution/code/test_k3_bound.py	import	itertools	external-or-stdlib	
+solution/code/test_k3_bound.py	import	random	external-or-stdlib	
+solution/code/test_k3_bound.py	import	sys	external-or-stdlib	
+solution/code/test_k3_bound.py	from	fractions	external-or-stdlib	
+solution/code/test_k3_bound.py	from	usflow	local	solution/code/usflow.py
+solution/code/test_k3_bound.py	from	test_k2_theorem	local	solution/code/test_k2_theorem.py
+solution/code/test_k3_bound.py	import	gen	local	solution/code/gen.py
+solution/code/tightcut.py	import	json	external-or-stdlib	
+solution/code/tightcut.py	import	sys	external-or-stdlib	
+solution/code/tightcut.py	from	fractions	external-or-stdlib	
+solution/code/tightcut.py	from	usflow	local	solution/code/usflow.py
+solution/code/tightcut.py	from	sstar	local	solution/code/sstar.py
+solution/code/usflow.py	from	__future__	external-or-stdlib	
+solution/code/usflow.py	import	itertools	external-or-stdlib	
+solution/code/usflow.py	import	json	external-or-stdlib	
+solution/code/usflow.py	from	dataclasses	external-or-stdlib	
+solution/code/usflow.py	from	fractions	external-or-stdlib	
+solution/code/usflow.py	from	typing	external-or-stdlib	
+solution/code/usflow.py	import	numpy	external-or-stdlib	
+solution/code/usflow.py	from	scipy	external-or-stdlib	
+solution/code/usflow.py	from	scipy.optimize	external-or-stdlib	
+solution/code/usflow.py	import	highspy	external-or-stdlib	
+solution/code/usflow.py	import	time	external-or-stdlib	
+solution/code/verify_appendix.py	import	itertools	external-or-stdlib	
+solution/code/verify_appendix.py	import	sys	external-or-stdlib	
+solution/code/verify_appendix.py	from	fractions	external-or-stdlib	
+solution/code/verify_appendix.py	from	usflow	local	solution/code/usflow.py
+solution/code/verify_counterexample.py	import	sys	external-or-stdlib	
+solution/code/verify_counterexample.py	from	usflow	local	solution/code/usflow.py

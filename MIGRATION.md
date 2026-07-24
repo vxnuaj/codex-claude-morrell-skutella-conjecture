@@ -1,6 +1,7 @@
 # Repository migration plan
 
-Status: **planned; no repository content has yet been moved**
+Status: **Phase 1 inventory complete; no repository content has yet
+been moved**
 
 Migration branch: `repo-reorganization`  
 Migration worktree: `/Users/vxuaj/Documents/code/math-llm-migration`  
@@ -305,14 +306,27 @@ SHA-256, and size.
 
 ### Phase 1 — Inventory and dependency discovery
 
-- [ ] Generate the 327-row manifest.
-- [ ] Extract every Markdown path/link reference.
-- [ ] Compute Python local-import relationships.
-- [ ] Record Lean module imports.
-- [ ] Classify every artifact as canonical proof, active research,
+- [x] Generate the 327-row manifest.
+- [x] Extract every Markdown path/link reference.
+- [x] Compute Python local-import relationships.
+- [x] Record Lean module imports.
+- [x] Classify every artifact as canonical proof, active research,
       audit, history, experiment, certificate, raw result, reference,
       or project metadata.
-- [ ] Stop if any path lacks a destination.
+- [x] Stop if any path lacks a destination (none did).
+
+Committed Phase-1 evidence:
+
+- `migration-manifest.tsv`: 327 baseline rows, unique sources and
+  destinations, with Git blobs, SHA-256 digests, sizes, classifications,
+  preservation actions, and gates;
+- `migration-markdown-links.tsv`: every baseline Markdown link;
+- `migration-python-imports.tsv`: every parsed Python import, including
+  resolved local candidates;
+- `migration-lean-imports.tsv`: every baseline Lean import;
+- `tools/build_migration_inventory.py` and
+  `tools/validate_migration_manifest.py`: deterministic regeneration and
+  validation.
 
 ### Phase 2 — Root navigation and project tooling
 
