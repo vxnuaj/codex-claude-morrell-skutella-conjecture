@@ -1,13 +1,12 @@
-# NEXT — program state and queue (through session 6; 2026-07-23)
+# ROADMAP — program state and live queue (through session 6; 2026-07-23)
 
-*Entry points: this file (plan + state),
-`audit/REVIEW-Q1-SESSION6.md` (the Q1 adversarial audit),
-`audit/Q1-S2X.md`, `audit/Q1-PC1D.md`,
-`audit/MANUSCRIPT.md` §§17.5–18 (proof-status-clean incorporation),
-`HANDOFF-SESSION5.md` (history through the prior open state),
-`audit/OPEN-THEOREM.md` (Conjecture JS + the m=1,q=1 decomposition),
-and `solution/k2/K2-PROOF.md` (the formal k=2 document + Lean).
-Governed by the Mathematical Research Policy in the root CLAUDE.md.*
+*This is the sole live research queue. Entry points:
+`STATUS.md`; the Q1 package under `../proofs/Msverify/K3/Q1/`;
+the K3 core proof under `../proofs/Msverify/K3/Core/`; the active Q2
+package under `../research/K3/Q2/`; and the K2 package under
+`../proofs/Msverify/K2/`. Historical handoffs and prior queues are
+under `../archive/`. Governed by the Mathematical Research Policy in
+the root `CLAUDE.md`.*
 
 ## Program state (honest labels)
 

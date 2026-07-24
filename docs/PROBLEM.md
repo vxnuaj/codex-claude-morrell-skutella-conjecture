@@ -193,9 +193,9 @@ Resolve Conjecture 1. Prove it or disprove it. Do not assume that the cost count
 
 ## Primary references
 
-1. Sarah Morell and Martin Skutella, *Single source unsplittable flows with arc-wise lower and upper bounds*, Mathematical Programming 192, 477–496 (2022); preliminary version at IPCO 2020. [local PDF](references/morell-skutella-2022-arcwise-bounds.pdf)
-2. Yefim Dinitz, Naveen Garg, and Michel X. Goemans, *On the Single-Source Unsplittable Flow Problem*, Combinatorica 19, 17–41 (1999); preliminary version at FOCS 1998. [local PDF](references/dgg-1999-unsplittable.pdf)
-3. Vera Traub, Laura Vargas Koch, and Rico Zenklusen, *Single-Source Unsplittable Flows in Planar Graphs*, SODA 2024, 639–668; arXiv:2308.02651. [local PDF](references/traub-vargaskoch-zenklusen-planar.pdf)
-4. Mohammed Majthoub Almoghrabi, Martin Skutella, and Philipp Warode, *Integer and unsplittable multiflows in series-parallel digraphs*, Mathematical Programming (2026), DOI 10.1007/s10107-026-02392-8; preliminary version at IPCO 2025, 427–441; arXiv:2412.05182. [local PDF](references/almoghrabi-skutella-warode-series-parallel.pdf)
-5. Chaitanya Swamy, Vera Traub, Laura Vargas Koch, and Rico Zenklusen, *Unsplittable Cost Flows from Unweighted Error-Bounded Variants*, SOSA 2026, 512–523; arXiv:2510.21287. [local PDF](references/swamy-traub-vargaskoch-zenklusen-cost-flows.pdf)
+1. Sarah Morell and Martin Skutella, *Single source unsplittable flows with arc-wise lower and upper bounds*, Mathematical Programming 192, 477–496 (2022); preliminary version at IPCO 2020. [local PDF](../references/morell-skutella-2022-arcwise-bounds.pdf)
+2. Yefim Dinitz, Naveen Garg, and Michel X. Goemans, *On the Single-Source Unsplittable Flow Problem*, Combinatorica 19, 17–41 (1999); preliminary version at FOCS 1998. [local PDF](../references/dgg-1999-unsplittable.pdf)
+3. Vera Traub, Laura Vargas Koch, and Rico Zenklusen, *Single-Source Unsplittable Flows in Planar Graphs*, SODA 2024, 639–668; arXiv:2308.02651. [local PDF](../references/traub-vargaskoch-zenklusen-planar.pdf)
+4. Mohammed Majthoub Almoghrabi, Martin Skutella, and Philipp Warode, *Integer and unsplittable multiflows in series-parallel digraphs*, Mathematical Programming (2026), DOI 10.1007/s10107-026-02392-8; preliminary version at IPCO 2025, 427–441; arXiv:2412.05182. [local PDF](../references/almoghrabi-skutella-warode-series-parallel.pdf)
+5. Chaitanya Swamy, Vera Traub, Laura Vargas Koch, and Rico Zenklusen, *Unsplittable Cost Flows from Unweighted Error-Bounded Variants*, SOSA 2026, 512–523; arXiv:2510.21287. [local PDF](../references/swamy-traub-vargaskoch-zenklusen-cost-flows.pdf)
 6. Dmitry Rybin, public announcement of a counterexample to Goemans' cost conjecture, July 22, 2026: https://x.com/DmitryRybin1/status/2079904005652893709 (public post with linked model transcript). Cited for historical attribution only; the instance is verified directly and self-containedly in §A.2.

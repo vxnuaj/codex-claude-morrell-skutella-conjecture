@@ -330,11 +330,11 @@ Committed Phase-1 evidence:
 
 ### Phase 2 — Root navigation and project tooling
 
-- [ ] Add a concise root `README.md`.
-- [ ] Add root `pyproject.toml` and `uv.lock`.
-- [ ] Create `docs/STATUS.md` as the sole live global status.
-- [ ] Create `docs/ROADMAP.md` as the sole live queue.
-- [ ] Keep all prior status and roadmap text in the archive.
+- [x] Add a concise root `README.md`.
+- [x] Add root `pyproject.toml` and `uv.lock`.
+- [x] Create `docs/STATUS.md` as the sole live global status.
+- [x] Create `docs/ROADMAP.md` as the sole live queue.
+- [x] Keep all prior status and roadmap text in the archive.
 
 ### Phase 3 — Proof and Lean packages
 
