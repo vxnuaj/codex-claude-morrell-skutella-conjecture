@@ -3,11 +3,13 @@
 Date: 2026-07-23  
 Scope: S2X ordered model, \(m=q=1\), \(s\notin S\), all three
 terminals in \(S\).  
-Status while this file is being audited: **candidate proof on paper;
-not yet promoted in MANUSCRIPT**.
+Status at first writing: **candidate proof on paper**. Current status:
+proved on paper and incorporated into the placement-complete proof
+[`S2X.md`](S2X.md), with the internal audit recorded at
+[`reviews/InternalAudit.md`](reviews/InternalAudit.md).
 
-This file replaces the open interleaving induction in MANUSCRIPT
-§17.4 by one exact certificate family and a four-level potential.
+This file replaces the open interleaving induction in the K3 core
+proof §17.4 by one exact certificate family and a four-level potential.
 Finite checks are recorded separately and are not used as proof.
 
 ## 1. Exact statement
@@ -178,8 +180,9 @@ Subtracting \(C=3+\alpha+\beta\), the first line leaves
 \(1-\beta^2>0\).  The three expressions on the second line leave,
 respectively,
 \(1+2\beta-\alpha>0\), \(1\), and
-\(1+\alpha-\beta>0\).  The two lower bounds on the third line leave
-positive quantities by the same calculations.  On the last line the
+\(1+\alpha-\beta>0\). The lower bound on the third line therefore
+leaves at least
+\(\min(1+2\beta-\alpha,1)>0\). On the last line the
 five differences are
 \[
 1+2\beta-\alpha,\quad 1+\beta,\quad 1+\alpha,\quad
@@ -283,7 +286,7 @@ certificate (EW).
 ## 5. Falsification and exact checks
 
 The independent implementation is
-`audit/code/coverage_blocks.py`.  It reconstructs every multiplier,
+`verification/coverage_blocks.py`. It reconstructs every multiplier,
 checks all columns and the RHS formula in `Fraction` arithmetic, and
 separately enumerates the formula.  `coverage_dp.py` is a run-state
 falsifier; it is not part of the proof.
@@ -299,5 +302,6 @@ positive RHS and the two-ledger LP has margin
 has the exact dual extracted by the LP and exact RHS \(-12\).  This
 is a positive control for the new internal run block.
 
-Exact campaign counts and the final audit verdict must be inserted
-before this candidate proof is promoted.
+Exact campaign counts and the final audit verdict are recorded in
+[`S2X.md`](S2X.md) §7 and
+[`reviews/InternalAudit.md`](reviews/InternalAudit.md).

@@ -14,7 +14,7 @@ Imported Mathlib results used here:
 Assumptions not encoded by typeclass inference: none.
 Exactly equivalent to the manuscript statement: YES.
 -/
-import Msverify.Basic
+import Msverify.Shared.Basic
 
 namespace Msverify
 

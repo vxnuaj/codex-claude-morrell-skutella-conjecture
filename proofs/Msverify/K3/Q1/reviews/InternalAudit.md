@@ -3,14 +3,14 @@
 Date: 2026-07-23  
 Reviewed artifacts:
 
-- `Q1-COVERAGE.md`
-- `Q1-S2X.md`
-- `Q1-PC1D.md`
-- `code/coverage_blocks.py`
-- `code/ordered_twoledger.py`
-- `code/pc1d_ordered.py`
-- `code/pc1d_coverage.py`
-- `code/pc1d_states.py`
+- `../CoverageAppendix.md`
+- `../S2X.md`
+- `../PC1D.md`
+- `../verification/coverage_blocks.py`
+- `../verification/ordered_twoledger.py`
+- `../verification/pc1d_ordered.py`
+- `../verification/pc1d_coverage.py`
+- `../verification/pc1d_states.py`
 
 Review rule: finite enumeration is not used to validate an
 all-length implication.  The proof and the exact gates were reviewed
@@ -20,7 +20,7 @@ as separate channels.
 
 No substantive error was found in either all-length proof after the
 checks below.  One expository defect was found and fixed during
-review: the list of distinct strict differences in `Q1-PC1D.md`
+review: the list of distinct strict differences in `../PC1D.md`
 omitted \(1-\alpha\); the transition itself used the correct strict
 inequality.
 
@@ -150,7 +150,7 @@ the previous potential are
 For \(U=2\), the two placements of the cost are both retained:
 two thin exits, adjusted cost \(2\), and one mid exit, adjusted cost
 \(2+\beta\).  Recalculation gives exactly the bounds printed in
-`Q1-S2X.md`; every subcase either reaches the required next potential
+`../S2X.md`; every subcase either reaches the required next potential
 or is strictly above \(C\).
 
 The two boundary identities were checked separately:

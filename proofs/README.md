@@ -1,0 +1,34 @@
+# Proof index
+
+This directory is both the human proof library and the single Lake
+project. Every package keeps its complete Markdown proof beside any
+Lean formalization and exact Python verification associated with that
+proof.
+
+| Package | Paper status | Lean status |
+|---|---|---|
+| [`Msverify/K2/`](Msverify/K2/) | `k=2` proved on paper | project reduction partially Lean-verified; published MS4 is an explicit hypothesis |
+| [`Msverify/EstablishedBounds/`](Msverify/EstablishedBounds/) | Theorems A–F proved on paper as individually stated | generally not Lean-verified |
+| [`Msverify/K3/Core/`](Msverify/K3/Core/) | audited core lemmas; open obligations explicitly separated | selected foundational/scalar lemmas only |
+| [`Msverify/K3/Q1/`](Msverify/K3/Q1/) | proved on paper, internally audited, pending external specialist review | not Lean-verified |
+| [`Msverify/Shared/`](Msverify/Shared/) | shared definitions and lemmas | selected lemmas Lean-verified |
+
+The only global status authority is
+[`../docs/STATUS.md`](../docs/STATUS.md). The complete historical
+paper-to-Lean correspondence is preserved at
+[`../archive/formalization/LEAN-CORRESPONDENCE.md`](../archive/formalization/LEAN-CORRESPONDENCE.md).
+
+## Build
+
+```sh
+cd proofs
+lake build
+```
+
+The open-obligation registry is kept with active research rather than
+inside a proved package:
+
+```sh
+cd proofs
+lake env lean ../research/K3/Q2/OpenObligations.lean
+```

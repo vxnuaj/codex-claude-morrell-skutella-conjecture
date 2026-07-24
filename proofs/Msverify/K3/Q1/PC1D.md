@@ -1,9 +1,10 @@
 # Q1 — PC1(d) ordered-model extension and proof
 
 Date: 2026-07-23  
-Scope: the residual crossing-witness case of PC1 in MANUSCRIPT §12.  
-Current status: **candidate proof on paper; under adversarial audit**.
-It is not yet promoted into `MANUSCRIPT.md`.
+Scope: the residual crossing-witness case of PC1 in
+[`../Core/Proof.md`](../Core/Proof.md) §12.
+Current status: **proved on paper, internally audited, pending external
+specialist review**. It is incorporated into the core proof at §18.
 
 This file supplies the item that D16.1 could not express: the
 designated exit \(a^\ast\), its cap-one/count contribution, its
@@ -21,7 +22,8 @@ Recall \(d_1=c+\rho_1\), \(d_2=c+\rho_2\), and
 \tag{1}
 \]
 
-The only PC1 witness class left open in MANUSCRIPT §12 has
+The only PC1 witness class left open before this proof, in the core
+proof's §12, has
 \(s\notin W\), crosses the successor-closed region
 \(U_3=\{v:v\not\rightsquigarrow t_3\}\), and has the designated arc
 \(a^\ast\in\delta^+(W)\) with
@@ -75,7 +77,7 @@ We now group commodities 1 and 2:
 \[
  m_{12}=X^1+X^2,\qquad m_3=X^3.
 \]
-Exactly as in `Q1-S2X.md`, the branch-B \(d_2\)-envelope is a
+As derived in [`S2X.md`](S2X.md), the branch-B \(d_2\)-envelope is a
 consequence of the full branch row because \(d_1\ge d_2\).
 Grouped boxes, prefix rows, and conservation are sums of valid rows.
 At \(X^\ast\), retain the special box \(m_3\le0\).  Hence it is enough
@@ -83,7 +85,7 @@ to prove the grouped model infeasible.
 
 ## 2. Ordinary run score and PC1D exit costs
 
-For an entry-run \(R\), use the quantities of `Q1-S2X.md` and define
+For an entry-run \(R\), use the quantities of [`S2X.md`](S2X.md) and define
 \[
 \begin{aligned}
  b_R&=T_R+\alpha A_R+\beta B_{2,R},\\
@@ -115,7 +117,7 @@ Thus an ordinary aligned prefix or internal frame with score \(>C\),
 or an ordinary suffix/global frame with score \(>h\), is an exact
 Farkas certificate.
 
-The integer-partition calculation in `Q1-S2X.md` applies without
+The integer-partition calculation in [`S2X.md`](S2X.md) applies without
 change.  If no one-run frame certifies, then \(T_R\le3\), and
 \[
 \begin{array}{c|ccc}
@@ -411,14 +413,14 @@ designated exit.
 Therefore one of the exact certificate frames has negative Farkas
 RHS.  The grouped PC1D ordered model is infeasible, so by
 REL-PC1D the residual crossing witness is impossible.  Together with
-the three witness classes already proved impossible in MANUSCRIPT
+the three witness classes already proved impossible in the core proof
 §12, this proves PC1.
 
 ## 6. Falsification and exact checks
 
 The exact model is independently rebuilt in
-`audit/code/pc1d_ordered.py`; the certificate construction is
-`audit/code/pc1d_coverage.py`.
+`verification/pc1d_ordered.py`; the certificate construction is
+`verification/pc1d_coverage.py`.
 
 Recorded checks at the time of writing:
 
@@ -438,4 +440,5 @@ Recorded checks at the time of writing:
 These are computational evidence and regression gates, not the
 all-length proof.  The independent audit of the model correspondence,
 terminal-thread RHS, two disjunctive state invariants, and terminal
-case table is `REVIEW-Q1-SESSION6.md`; it found no substantive error.
+case table is [`reviews/InternalAudit.md`](reviews/InternalAudit.md);
+it found no substantive error.

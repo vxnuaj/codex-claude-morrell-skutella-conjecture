@@ -16,9 +16,9 @@ the conclusion is arcwise equality `n = lo` on `δ⁻(S)`.
 All hypotheses are explicit; integrality is over ℤ (the manuscript's flows
 are integral here).
 -/
-import Msverify.Basic
-import Msverify.DirectedCuts
-import Msverify.FiniteSumEquality
+import Msverify.Shared.Basic
+import Msverify.Shared.DirectedCuts
+import Msverify.Shared.FiniteSumEquality
 
 namespace Msverify
 

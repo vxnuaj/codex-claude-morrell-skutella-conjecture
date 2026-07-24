@@ -1,7 +1,7 @@
 # Repository migration plan
 
-Status: **Phase 1 inventory complete; no repository content has yet
-been moved**
+Status: **Phases 0–3 complete; active-research, archive, experiment,
+and final-reconciliation phases remain in progress**
 
 Migration branch: `repo-reorganization`  
 Migration worktree: `/Users/vxuaj/Documents/code/math-llm-migration`  
@@ -338,15 +338,15 @@ Committed Phase-1 evidence:
 
 ### Phase 3 — Proof and Lean packages
 
-- [ ] Move the shared Lean foundation.
-- [ ] Build the K2 package.
-- [ ] Build the established-bounds package.
-- [ ] Build the K3 core package.
-- [ ] Build the Q1 package with complete Markdown proofs, review, and
+- [x] Move the shared Lean foundation.
+- [x] Build the K2 package.
+- [x] Build the established-bounds package.
+- [x] Build the K3 core package.
+- [x] Build the Q1 package with complete Markdown proofs, review, and
       verification dependency closure.
-- [ ] Create exact package-level formalization correspondence files.
-- [ ] Update Lean imports without changing theorem content.
-- [ ] Run `lake build`.
+- [x] Create exact package-level formalization correspondence files.
+- [x] Update Lean imports without changing theorem content.
+- [x] Run `lake build`.
 
 ### Phase 4 — Active research
 

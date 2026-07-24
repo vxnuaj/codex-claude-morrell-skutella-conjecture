@@ -3,17 +3,18 @@
 Date: 2026-07-23  
 Scope: D16.1, the S2X profile, \(m=q=1\), both source placements
 and all eight terminal placements.  
-Current status: **candidate proof on paper; under adversarial audit**.
-It is not yet promoted into `MANUSCRIPT.md`.
+Current status: **proved on paper, internally audited, pending external
+specialist review**. It is incorporated into
+[`../Core/Proof.md`](../Core/Proof.md) §17.5.
 
 The proof has two components:
 
 1. the exact enhanced run-frame certificate of
-   `Q1-COVERAGE.md`;
+   [`CoverageAppendix.md`](CoverageAppendix.md);
 2. grouped conservation, which closes a frame at the terminal side.
 
 The second component is what makes the proof placement-complete.
-Computational checks in `audit/code/ordered_twoledger.py` are
+Computational checks in `verification/ordered_twoledger.py` are
 falsification evidence only and are not used in the proof.
 
 ## 1. Exact theorem
@@ -42,7 +43,8 @@ S2X rows and the violation count
 is infeasible.  Here \(T\) is the sum of positive entry targets and
 \(U\) is the sum of exit units (thin \(=1\), mid \(=2\)).
 
-Consequently, by Theorem REL of MANUSCRIPT §16, the S2X cap system is
+Consequently, by Theorem REL of
+[`../Core/Proof.md`](../Core/Proof.md) §16, the S2X cap system is
 feasible in the \(m=q=1\) regime.
 
 This theorem is proved for the grouped two-ledger relaxation.  A full
@@ -90,7 +92,8 @@ The precise frame endpoints below ensure that every included run is
 included through its last positive entry.
 
 The local multiplier assignment producing (3) is the assignment in
-`Q1-COVERAGE.md` §2.  In brief: use the \(c\)-frame; upgrade every
+[`CoverageAppendix.md`](CoverageAppendix.md) §2. In brief: use the
+\(c\)-frame; upgrade every
 target-2 branch-B entry locally; and, in a profitable run, use a
 \(\rho _2\) group-3 prefix block to upgrade every branch-B entry and
 every target-3 branch-A entry.  The exact run gain is
@@ -186,7 +189,7 @@ Thus \(Q(J)>\operatorname{cost}(J)\) is an exact Farkas certificate.
 If a one-run internal frame has \(q_R>C\), (6) already certifies
 infeasibility.  Assume no such certificate.  Then \(q_R\le C\), and
 the exhaustive integer-partition calculation of
-`Q1-COVERAGE.md` §3 gives
+[`CoverageAppendix.md`](CoverageAppendix.md) §3 gives
 \[
 \begin{array}{c|c}
 T_R&\text{lower bound on }q_R\\ \hline
@@ -382,7 +385,7 @@ global-frame bound in (15).
 ## 7. Falsification record
 
 The independent implementation is
-`audit/code/ordered_twoledger.py`.  It rebuilds the placement-complete
+`verification/ordered_twoledger.py`. It rebuilds the placement-complete
 prefix and conservation rows, constructs the selected multiplier,
 and checks every column and RHS in exact rational arithmetic.
 
@@ -400,7 +403,8 @@ Current recorded gates:
   word/placement/parameter cases; zero uncovered.
 
 These are computational evidence and regression gates, not the
-all-length proof.  The status remains candidate until the independent
-audit has checked (i) every boundary RHS, (ii) the reset/suffix
-interpretation, (iii) all strict inequalities, and (iv) the mapping
-from full D16.1 to the grouped relaxation.
+all-length proof. The independent audit in
+[`reviews/InternalAudit.md`](reviews/InternalAudit.md) checked every
+boundary RHS, the reset/suffix interpretation, all strict
+inequalities, and the mapping from full D16.1 to the grouped
+relaxation; it found no substantive error.

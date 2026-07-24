@@ -1,0 +1,48 @@
+name: Create Release
+
+on:
+  push:
+    branches:
+      - 'main'
+      - 'master'
+    paths:
+      - 'proofs/lean-toolchain'
+
+jobs:
+  lean-release-tag:
+    name: Add Lean release tag
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+    - uses: actions/checkout@v5
+      with:
+        fetch-depth: 0
+    - name: Add Lean release tag
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        BEFORE: ${{ github.event.before }}
+        AFTER: ${{ github.event.after }}
+      run: |
+        set -euo pipefail
+        if [[ "$BEFORE" == "0000000000000000000000000000000000000000" ]]; then
+          commits=$(git log --reverse --pretty=format:"%H" "$AFTER" -- proofs/lean-toolchain)
+        else
+          commits=$(git log --reverse --pretty=format:"%H" "$BEFORE..$AFTER" -- proofs/lean-toolchain)
+        fi
+        for commit in $commits; do
+          toolchain=$(git show "$commit:proofs/lean-toolchain")
+          if [[ "$toolchain" =~ ^leanprover/lean4:(.*)$ ]]; then
+            version="${BASH_REMATCH[1]}"
+          else
+            continue
+          fi
+          if git ls-remote --tags --exit-code origin "$version" >/dev/null; then
+            continue
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git tag -a "$version" -m "Release $version" "$commit"
+          git push origin "$version"
+          gh release create "$version" --title "$version" --notes "Automated release for Lean version $version"
+        done
