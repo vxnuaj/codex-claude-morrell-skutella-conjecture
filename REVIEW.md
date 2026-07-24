@@ -549,7 +549,7 @@ not prove either side.
 **Missing:** a proof/counterexample, equivalently one for Conjecture 1, and
 Lean.
 
-#### B10. Corrected Theorem F′ — \(k=3\) per-arc dichotomy
+#### ✅ B10. Corrected Theorem F′ — \(k=3\) per-arc dichotomy
 
 **Status:** Proven with sufficient confidence; formally Lean-verified.
 
@@ -578,7 +578,7 @@ and the archived historical damage analysis in
 **Missing:** none for the corrected per-arc theorem. Universal coupled
 feasibility is the separate B11a statement below.
 
-#### B10x. Original Theorem F as printed
+#### ✅ B10x. Original Theorem F as printed
 
 **Status:** False.
 
@@ -595,7 +595,7 @@ pre-repair compendium
 **Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
 **Missing:** none; the false text is retained only as labeled history.
 
-#### B11. Theorem F′ conditional constrained-rounding corollary
+#### ✅ B11. Theorem F′ conditional constrained-rounding corollary
 
 **Status:** Proven with sufficient confidence; formally Lean-verified.
 
