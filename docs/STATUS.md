@@ -13,6 +13,16 @@ counterexample is known in this project.
 
 ## Established results
 
+- **Stage 0 external boundary audit: complete as an audit, not as full
+  formalization.** E01 (integral max-flow/min-cut) and E02
+  (Gale--Hoffman) now have self-contained, sign-checked project proofs.
+  E03--E12 have exact source statements, scope audits, and explicit
+  non-implications. The published proofs for E03--E12 are not reproduced,
+  and none of E01--E12 is fully Lean-verified. In particular, the 2026
+  transshipment paper gives separate upper and lower routings, not one
+  two-sided routing; the current outerplanar congestion bound is
+  \(2d_{\max}\), superseding \(18d_{\max}/5\). See the
+  [`ExternalInputs` package](../proofs/Msverify/ExternalInputs/).
 - **Theorem A (`k=2`): proved on paper.** The project contribution—the
   rounding reduction with the published Morell–Skutella Theorem 4 as an
   explicit hypothesis—is partially Lean-verified.
@@ -64,9 +74,11 @@ Theorem F′ and its conditional constrained-rounding corollary. It also
 verifies selected foundational cut identities, scalar safety algebra,
 part of the units-of-`n` theorem, closing FINAL-CAP arithmetic, and the
 project reduction for `k=2`. It now also verifies the exact finite-graph
-Q2-04x/Q2-05/Q2-06/Q2-07 graph certificates. It does not verify
+Q2-04x/Q2-05/Q2-06/Q2-07 graph certificates. The Stage 0 package adds
+exact finite-network interfaces and proved necessity/reduction lemmas, but
+does not smuggle any external theorem in as an axiom. It does not verify
 universal coupled feasibility, the full K3 manuscript, Q1, general Q2,
-or the general conjecture.
+any Stage 0 theorem in full, or the general conjecture.
 
 Exact paper-to-Lean scope is recorded in package-level
 `Formalization.md` files.

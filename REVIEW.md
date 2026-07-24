@@ -13,6 +13,12 @@ does **not** claim that the \(k=3\) case or Conjecture 1 is solved.
   confidence, conditional only on the published Morell--Skutella Theorem 4.
   The existing Lean file verifies the arithmetic reduction, not the complete
   graph-level theorem.
+- **Stage 0 (E01--E12) has been source- and scope-audited.** E01 and E02
+  now have self-contained project proofs. E03--E12 have exact source
+  statements and explicit non-implications, but their published proofs are
+  not reproduced and none of E01--E12 has a full Lean proof. The canonical
+  boundary package is
+  [`proofs/Msverify/ExternalInputs/`](proofs/Msverify/ExternalInputs/).
 - **The chain-tail theorem, the general additive bound, the
   \(d_{\min}/3\) bound for \(k=3\), and the splice-closure equivalence** have
   complete paper proofs that survived the repository audit. None has a full
@@ -95,32 +101,53 @@ Status vocabulary used below is exactly:
 
 ### Stage 0 — external inputs and published boundary results
 
+The Stage 0 source/scope audit itself is complete. No E01--E12 result
+header is green, because the ledger reserves green for `C`: every entry
+still lacks a full exact Lean proof, and E03--E12 also lack a
+self-contained project reproduction of the published proof.
+
 #### E01. Integral max-flow/min-cut
 
-**Status:** Proven with sufficient confidence (standard external theorem).
-The exact integral capacitated form is the input to two-path selection.
+**Status:** Proven with sufficient confidence. The exact finite
+integer-capacity decision form used by two-path selection now has a
+self-contained augmenting-path proof.
 
 **Sources/dependencies:** cited by Theorem TP in
 [`proofs/Msverify/K3/Core/Proof.md`](proofs/Msverify/K3/Core/Proof.md);
-no project proof.
+formal statement, proof, and scope audit in
+[`proofs/Msverify/ExternalInputs/Proof.md`](proofs/Msverify/ExternalInputs/Proof.md#e01-integral-max-flowmin-cut).
 
-**Checklist:** [x] S · [x] D · [ ] A · [ ] M · [ ] L · [ ] C
-**Missing:** precise library theorem selection, a project-facing formal note,
-and exact Lean integration.
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [ ] L · [ ] C
+
+**Lean:** `STCutCondition` and `IntegralSTFlow` are exact finite interfaces,
+and `stCutCondition_of_flow` proves necessity. The sufficiency theorem
+`stFlow_of_galeHoffman` explicitly assumes E02 sufficiency, so it is not a
+full Lean proof of E01.
+**Missing:** unconditional exact Lean formalization of integral
+max-flow/min-cut.
 
 #### E02. Gale--Hoffman integral transshipment feasibility
 
-**Status:** Proven with sufficient confidence (standard external theorem).
-For integral lower/upper bounds and integral supplies, the cut conditions are
-necessary and sufficient and admit an integral solution.
+**Status:** Proven with sufficient confidence. For integral lower/upper
+bounds and integral supplies, the exact cut conditions are necessary and
+sufficient and admit an integral solution. The project note includes a
+sign-checked proof and the finite big-\(M\) reduction for \(+\infty\) upper
+bounds.
 
 **Sources/dependencies:** Theorem H in
 [`proofs/Msverify/K3/Core/Proof.md`](proofs/Msverify/K3/Core/Proof.md);
 used by L1, L1′, M, FC, V1Q2, CAP-M1, and the PC2 fixed-path reduction.
+The exact source is Schrijver (2003), Theorem 11.2 and Corollary 11.2f;
+formal note in
+[`proofs/Msverify/ExternalInputs/Proof.md`](proofs/Msverify/ExternalInputs/Proof.md#e02-gale--hoffman-integral-bounded-transshipment).
 
-**Checklist:** [x] S · [x] D · [ ] A · [ ] M · [ ] L · [ ] C
-**Missing:** exact bibliographic theorem/version, standalone note, and Lean
-formalization of the bounded-flow criterion.
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [ ] L · [ ] C
+
+**Lean:** `BoundedTransshipment`, `HoffmanCutCondition`, and
+`boundedTransshipment_implies_cutCondition` are exact for finite upper
+bounds. `GaleHoffmanSufficiency` is a proposition interface for which no
+proof is supplied, not a theorem or axiom.
+**Missing:** Lean proof of sufficiency and the \(+\infty\) extension.
 
 #### E03. Morell--Skutella Theorem 4 (MS4)
 
@@ -133,11 +160,18 @@ box.
 [`proofs/Msverify/EstablishedBounds/Proof.md`](proofs/Msverify/EstablishedBounds/Proof.md)
 and [`proofs/Msverify/K2/Proof.md`](proofs/Msverify/K2/Proof.md); the project
 records direct verification against the published PDF. It is the external
-input to the residual-riding construction and hence Theorems A--D′.
+input to the residual-riding construction and hence Theorems A--D′. The
+exact scope audit is
+[`proofs/Msverify/ExternalInputs/Proof.md`](proofs/Msverify/ExternalInputs/Proof.md#e03-morell--skutella-theorem-4).
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** the published proof is not reproduced in a project Markdown note
-and MS4 is only an explicit hypothesis in Lean.
+
+**Lean:** `MorellSkutella4` records the exact load/convex-combination
+conclusion for a supplied finite route family. It does not encode the
+common-DAG/path-validity hypothesis or the universal graph theorem, and K2
+still supplies its per-arc consequence as an explicit hypothesis.
+**Missing:** a self-contained reproduction/audit of the published proof and
+a full Lean proof.
 
 #### E04. Dinitz--Garg--Goemans one-sided upper theorem
 
@@ -145,10 +179,14 @@ and MS4 is only an explicit hypothesis in Lean.
 an unsplittable flow satisfies \(y_a\le x_a+d_{\max}\) on every arc.
 
 **Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.1 and the
-reference ledger. It is contextual, not a dependency of the new proofs.
+reference ledger. The exact strict source theorem and its weaker repository
+form are distinguished in the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e04-dinitz--garg--goemans-upper-side-theorem).
+It is contextual, not a dependency of the new proofs.
 
-**Checklist:** [x] S · [x] D · [ ] A · [ ] M · [ ] L · [ ] C
-**Missing:** project proof/source-extraction note and Lean formalization.
+**Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
+**Missing:** a self-contained project proof and full graph-level Lean
+formalization. The Lean package records only the exact upper-error predicate.
 
 #### E05. Morell--Skutella one-sided lower theorem and essential tightness
 
@@ -156,20 +194,24 @@ reference ledger. It is contextual, not a dependency of the new proofs.
 there is an unsplittable \(y\) with \(y_a\ge x_a-d_{\max}\), and the
 one-sided error is essentially tight.
 
-**Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.2.
+**Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.2 and the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e05-morell--skutella-lower-side-theorem-and-tightness).
 
-**Checklist:** [x] S · [x] D · [ ] A · [ ] M · [ ] L · [ ] C
-**Missing:** exact extracted source statement/proof note and Lean.
+**Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
+**Missing:** a self-contained reproduction of the published proof and
+tightness construction, and full Lean.
 
 #### E06. Morell--Skutella simultaneous factor-two theorem
 
 **Status:** Proven with sufficient confidence (published background result):
 \(x_a/2-d_{\max}\le y_a\le2x_a+d_{\max}\).
 
-**Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.3.
+**Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.3 and the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e06-morell--skutella-simultaneous-factor-two-theorem).
 
-**Checklist:** [x] S · [x] D · [ ] A · [ ] M · [ ] L · [ ] C
-**Missing:** project proof note and Lean.
+**Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
+**Missing:** a self-contained reproduction of the published proof and full
+Lean.
 
 #### E07. Planar single-source theorem
 
@@ -179,10 +221,13 @@ variant uses \(2d_{\max}\) additive error.
 
 **Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.5 and
 [`docs/LITERATURE.md`](docs/LITERATURE.md). It justifies the necessary
-nonplanarity of any counterexample.
+nonplanarity of any counterexample. Exact rational/real and cost scopes are
+in the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e07-planar-single-source-theorem).
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** full source-extraction/proof note and Lean.
+**Missing:** a self-contained reproduction of the published planar proofs
+and full graph/planarity Lean formalization.
 
 #### E08. Series-parallel multiflow theorem
 
@@ -193,10 +238,13 @@ combination of unsplittable multiflows with strict error below
 
 **Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.6 and
 [`docs/LITERATURE.md`](docs/LITERATURE.md). It excludes
-series-parallel counterexamples.
+series-parallel counterexamples. The aggregate-load/strict-inequality scope
+is fixed in the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e08-series-parallel-multiflow-theorem).
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** standalone extraction/proof note and Lean.
+**Missing:** a self-contained reproduction of the published proof and full
+Lean formalization of directed series-parallel multiflows.
 
 #### E09. Cost transfer from Conjecture 1
 
@@ -205,10 +253,13 @@ conditional theorem). Conjecture 1 would imply a cost-preserving result
 with two-sided additive error \(2d_{\max}\).
 
 **Sources/dependencies:** [`docs/PROBLEM.md`](docs/PROBLEM.md) §5.7 and
-[`docs/LITERATURE.md`](docs/LITERATURE.md).
+[`docs/LITERATURE.md`](docs/LITERATURE.md); exact algorithmic hypothesis,
+nonnegative-cost scope, and conclusion in the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e09-conditional-cost-transfer).
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** standalone source proof note and Lean.
+**Missing:** a self-contained reproduction of the published transfer proof
+and full Lean.
 
 #### E10. Liu--Reis parallel-prefix bound
 
@@ -218,37 +269,52 @@ the general DAG conjecture.
 
 **Sources/dependencies:** [`docs/LITERATURE.md`](docs/LITERATURE.md). It
 inspired the historical EDF and ordered-prefix architectures but is not a
-logical input to the current Q1 proof.
+logical input to the current Q1 proof. Exact assignment constraints and the
+sharp constant are in the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e10-liu--reis-weighted-chairman--parallel-prefix-theorem).
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** a theorem-specific extraction/proof note and Lean.
 
-#### E11. Unsplittable transshipment one-sided upper theorem
+**Lean:** `LiuReisStatement` records the exact finite theorem statement but
+has no proof.
+**Missing:** a self-contained reproduction of the published proof and full
+Lean.
 
-**Status:** Proven with sufficient confidence only at the abstract/metadata
-level recorded in the literature ledger. The verified abstract states a
-one-sided upper theorem for transshipments; the stronger “matching lower”
-description from one search report was not verified and must not be cited.
+#### E11. Unsplittable transshipment one-sided theorems
+
+**Status:** Proven with sufficient confidence (published external
+theorems). Direct PDF inspection verifies an upper routing
+\(y^+_a<x_a+d_{\max}\) and a generally different lower routing
+\(y^-_a>x_a-d_{\max}\). They are not a simultaneous two-sided theorem.
 
 **Sources/dependencies:** [`docs/LITERATURE.md`](docs/LITERATURE.md),
-Debgupta--Morell--Skutella entry. This is contextual and unused downstream.
+Debgupta--Morell--Skutella, ICALP 2026, Theorems 3 and 6 and Remark 5;
+exact note
+[`here`](proofs/Msverify/ExternalInputs/Proof.md#e11-unsplittable-transshipment-one-sided-theorems).
+This is contextual and unused downstream.
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** inspect and extract the exact PDF theorem before any technical
-use; then add a formal note and Lean only if it becomes a dependency.
+**Missing:** a self-contained reproduction of the published algorithms and
+proofs and a graph-level Lean formalization. Simultaneous two-sided
+transshipment rounding remains open.
 
-#### E12. Outerplanar cut-condition congestion bound
+#### E12. Outerplanar cut-condition congestion bounds
 
-**Status:** Proven with sufficient confidence at the published-abstract
-level recorded in the ledger: the cited outerplanar multicommodity result
-has additive congestion constant \(18/5\), not the exact single-source
-two-sided conjecture.
+**Status:** Proven with sufficient confidence (published external theorem).
+The current bound is \(2d_{\max}\). The earlier \(18d_{\max}/5\) theorem is
+valid but superseded, not the current frontier. The current paper also
+proves the lower bound \(4/3-\varepsilon\).
 
-**Sources/dependencies:** `docs/LITERATURE.md`,
-Alemán-Espinosa--Kumar entry. It is orthogonal and unused.
+**Sources/dependencies:** [`docs/LITERATURE.md`](docs/LITERATURE.md),
+Alemán Espinosa--Schlomberg, ICALP 2026, Theorems 1 and 2; predecessor
+Alemán-Espinosa--Kumar, IPCO 2025, Theorem 3.1. Exact statements and scope
+are in the
+[`external-input note`](proofs/Msverify/ExternalInputs/Proof.md#e12-outerplanar-cut-condition-congestion-bounds).
+The result is orthogonal and unused.
 
-**Checklist:** [x] S · [x] D · [ ] A · [ ] M · [ ] L · [ ] C
-**Missing:** full theorem extraction if ever used.
+**Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
+**Missing:** self-contained reproduction of the published proof and a full
+Lean formalization of undirected outerplanar multicommodity routing.
 
 ### Stage 1 — definitions and elementary flow infrastructure
 

@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated": "2026-07-24 audit; Theorem F and Q2 deficit supplements",
-    "statuses": ["defined", "verified-algebraically", "lean-verified", "lean-verified-partial", "proved-on-paper", "proved-pending-review", "proof-sketch", "partially-proved", "computationally-supported", "open", "false", "obsolete", "external-axiom"]
+    "generated": "2026-07-24 audit; Stage 0, Theorem F, and Q2 deficit supplements",
+    "statuses": ["defined", "verified-algebraically", "lean-verified", "lean-verified-partial", "proved-on-paper", "proved-pending-review", "proof-sketch", "partially-proved", "computationally-supported", "open", "false", "obsolete", "external-theorem"]
   },
   "nodes": {
-    "GH": {"name": "Gale-Hoffman feasibility", "status": "external-axiom"},
-    "MFMC": {"name": "integral max-flow-min-cut", "status": "external-axiom"},
-    "MS4": {"name": "Morell-Skutella Theorem 4", "status": "external-axiom"},
+    "GH": {"name": "Gale-Hoffman feasibility", "status": "proved-on-paper", "source": "Schrijver (2003), Theorem 11.2 and Corollary 11.2f", "note": "self-contained project proof; exact finite Lean interface and necessity, but no Lean sufficiency proof"},
+    "MFMC": {"name": "integral max-flow-min-cut", "status": "proved-on-paper", "source": "Ford-Fulkerson (1962); Schrijver (2003), Chapter 10", "note": "self-contained project proof; exact finite Lean interface and necessity/reduction, but no unconditional Lean sufficiency proof"},
+    "MS4": {"name": "Morell-Skutella Theorem 4", "status": "external-theorem", "source": "Morell-Skutella (2022), Theorem 4", "note": "statement verified directly from the published PDF; published proof not reproduced; Lean statement interface only"},
     "D0": {"name": "definitions", "status": "defined"},
     "LemmaR": {"name": "open-regime reduction", "status": "proved-on-paper"},
     "F1": {"name": "arc-load bound / path decomposition", "status": "proved-on-paper"},

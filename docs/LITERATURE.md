@@ -7,7 +7,7 @@ sweep outputs are "reported" until verified.
 
 ## Sweep 2026-07-23 (external search agent: Grok 5; cross-checked items marked)
 
-### Verified directly (arXiv fetch, 2026-07-23)
+### Verified directly (initial fetch 2026-07-23; items 4--5 updated 2026-07-24)
 
 1. **Liu–Reis, arXiv:2511.18546** (ITCS 2026). Weighted chairman
    assignment / prefix discrepancy; confirms MS Conjecture 1 on the
@@ -22,19 +22,23 @@ sweep outputs are "reported" until verified.
    MS two-sided conjecture ⟹ Goemans cost conjecture with 2·d_max
    violation. [Already in corpus.]
 4. **Debgupta–Morell–Skutella, "Unsplittable Transshipments",
-   arXiv:2602.07230** (Feb 2026, ICALP 2026). NEW to corpus. Verified
-   2026-07-23 via abstract: multi-source/multi-sink transshipments,
-   ONE-SIDED upper bound y_a < x_a + d_max; multi-round capacity
-   results; NP-completeness under unit capacities. Abstract does NOT
-   state the two-sided bound or fixed-k results. (Search-agent claim of
-   a "matching lower-bound version" NOT verified from abstract — check
-   PDF body before relying on it.) No overlap with Theorems A/B/C/D'/E/F.
-   NOTE: shows the Morell–Skutella group is actively extending this
-   line as of Feb 2026 — priority-timing signal for outreach.
-5. **Alemán-Espinosa–Kumar, arXiv:2505.13635** (May 2025). NEW to
-   corpus. Verified 2026-07-23 via abstract: outerplanar multicommodity;
-   cut condition ⟹ unsplittable routing exceeding capacities by
-   ≤ (18/5)·d_max. Orthogonal (multicommodity, different constant).
+   arXiv:2602.07230; ICALP 2026, DOI
+   10.4230/LIPIcs.ICALP.2026.74.** Direct PDF inspection completed
+   2026-07-24. Theorem 3 gives an upper routing
+   \(y^+_a<x_a+d_{\max}\); Theorem 6 gives a generally different lower
+   routing \(y^-_a>x_a-d_{\max}\). These are separate one-sided
+   theorems, not one simultaneous two-sided routing; the paper explicitly
+   leaves that question open. Remark 5 refines the upper error to the
+   minimum of the maximum supply and maximum demand. No overlap with
+   Theorems A/B/C/D'/E/F.
+   [Local PDF](../references/debgupta-morell-skutella-unsplittable-transshipments.pdf);
+   [exact extraction](../proofs/Msverify/ExternalInputs/Proof.md#e11-unsplittable-transshipment-one-sided-theorems).
+5. **Alemán-Espinosa–Kumar, arXiv:2505.13635** (May 2025). Direct PDF
+   theorem inspection completed 2026-07-24: outerplanar undirected
+   multicommodity; Theorem 3.1 gives
+   \((2\alpha_{\rm RL}+1)d_{\max}\), hence \((18/5)d_{\max}\) from the
+   cited ring-loading bound. This remains true but is superseded by item
+   8 below. [Local PDF](../references/aleman-espinosa-kumar-outerplanar.pdf).
 
 ### Reported by sweep, not independently verified
 
@@ -55,7 +59,7 @@ public claim.
 
 ## Sweep 2026-07-23b (external search agent: GPT 5.5) — reconciled
 
-### Verified directly (2026-07-23)
+### Verified directly (2026-07-23; item 8 added 2026-07-24)
 
 6. **Traub–Vargas Koch–Zenklusen, "Single-source unsplittable flows in
    planar and bounded-genus graphs", Math. Programming, DOI
@@ -73,13 +77,23 @@ public claim.
    "when demands are integer multiples of each other" — i.e., only the
    classical full-divisibility case. No chain-tail, fixed-k, or additive
    theorem in the abstract.
+8. **Alemán Espinosa–Schlomberg, "Pinning on Tight Cuts: Improved
+   Algorithm and Bounds for Unsplittable Multicommodity Flows in
+   Outerplanar Graphs", arXiv:2606.04456; ICALP 2026, DOI
+   10.4230/LIPIcs.ICALP.2026.11.** Direct PDF inspection completed
+   2026-07-24. Theorem 1 gives additive capacity violation
+   \(2d_{\max}\) for arbitrary demand graphs on undirected outerplanar
+   supply graphs whenever the instance is feasible (equivalently, it
+   satisfies the cut condition). Theorem 2 gives a lower bound of
+   \((4/3-\varepsilon)d_{\max}\). This supersedes item 5's
+   \(18d_{\max}/5\) upper bound. It concerns undirected multicommodity
+   congestion, not approximation to a prescribed directed arc-load
+   vector.
+   [Local PDF](../references/aleman-espinosa-schlomberg-pinning-tight-cuts.pdf);
+   [exact extraction](../proofs/Msverify/ExternalInputs/Proof.md#e12-outerplanar-cut-condition-congestion-bounds).
 
 ### Reported by sweep, not independently verified
 
-- **Pinning on Tight Cuts** (Alemán Espinosa–Schlomberg,
-  arXiv:2606.04456, ICALP 2026): improved outerplanar congestion
-  constants; "residual" = residual capacity, not residual demands.
-  Adjacent only. (arXiv entry seen in search results — exists.)
 - **Unsplittable Flow Cut Gap in Undirected Graphs** (Alemán
   Espinosa–Kumar–Poremba–Shepherd, SODA 2026): 2·d_max congestion under
   planarity condition, 1.5·d_max lower bound; undirected, adjacent.
@@ -99,17 +113,16 @@ public claim.
   min cost 60 > 58 = c(x)) — a public cost-counterexample claim is
   consistent with known facts and does NOT touch Conjecture 1.
 
-### Inter-sweep discrepancies (both agents fallible)
+### Inter-sweep discrepancies and resolutions
 
-1. Transshipments lower bound: Grok claimed a "matching lower-bound
-   version y > x − d_max" in arXiv:2602.07230; GPT 5.5 + our direct
-   abstract check say ONE-SIDED upper only, with the two-sided case
-   explicitly open even single-source (and the one-sided LOWER guarantee
-   attributed to the SOSA 2026 cost-transfer paper instead). Ledger
-   position: one-sided upper only.
+1. Transshipments lower bound: **resolved by direct PDF inspection on
+   2026-07-24.** Theorem 6 does give a separate lower routing
+   \(y^-_a>x_a-d_{\max}\), while Theorem 3 gives an upper routing
+   \(y^+_a<x_a+d_{\max}\). The paper does not assert that these routings
+   coincide; simultaneous two-sided transshipment rounding remains open.
 2. Liu–Reis citations: 0 vs 1 — see above.
 
-### Impact after both sweeps (position unchanged, confidence higher)
+### Impact after the reconciled sweeps
 
 - Conjecture 1 open in general and for every fixed k ≥ 2 as of
   2026-07-22 (journal-dated evidence).
@@ -130,9 +143,8 @@ public claim.
 
 ### Pending
 
-- If outreach approved later: check arXiv:2602.07230 PDF body for any
-  lower-bound statement; eyeball the planar journal intro's openness
-  sentence; verify the Liu–Reis citing paper.
+- If outreach is approved later: eyeball the planar journal intro's
+  openness sentence and verify the Liu–Reis citing paper.
 
 
 ## Internal review ledger (proof of k=3)

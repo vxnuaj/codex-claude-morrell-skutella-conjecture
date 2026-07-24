@@ -8,6 +8,7 @@ Start here:
 
 - [Problem statement](docs/PROBLEM.md)
 - [Authoritative research status](docs/STATUS.md)
+- [External theorem boundary](proofs/Msverify/ExternalInputs/README.md)
 - [Live roadmap](docs/ROADMAP.md)
 - [Proof index](proofs/README.md)
 - [Active research](research/K3/README.md)

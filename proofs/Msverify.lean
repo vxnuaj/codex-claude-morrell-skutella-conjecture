@@ -1,6 +1,7 @@
 import Msverify.Shared.Basic
 import Msverify.Shared.DirectedCuts
 import Msverify.Shared.FiniteSumEquality
+import Msverify.ExternalInputs.ExternalInputs
 import Msverify.EstablishedBounds.TheoremF
 import Msverify.K3.Core.SafetyAlgebra
 import Msverify.K3.Core.UnitsOfN

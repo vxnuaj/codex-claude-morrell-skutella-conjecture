@@ -44,6 +44,11 @@ satisfying its additional coupled inequalities. The universal
 feasibility premise is open and is not represented by an axiom,
 placeholder, or `True` marker.
 
+The published MS4 theorem and the classical flow inputs are catalogued
+with exact statement interfaces in
+[`../ExternalInputs/Formalization.md`](../ExternalInputs/Formalization.md).
+That package does not turn any external statement into a Lean axiom.
+
 ## Build and independent gate
 
 ```sh

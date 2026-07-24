@@ -7,6 +7,7 @@ proof.
 
 | Package | Paper status | Lean status |
 |---|---|---|
+| [`Msverify/ExternalInputs/`](Msverify/ExternalInputs/) | Stage 0 exact statements; E01/E02 proved in-project; E03–E12 source-audited external theorems | honest interfaces and necessity lemmas; no published theorem is assumed as a Lean axiom |
 | [`Msverify/K2/`](Msverify/K2/) | `k=2` proved on paper | project reduction partially Lean-verified; published MS4 is an explicit hypothesis |
 | [`Msverify/EstablishedBounds/`](Msverify/EstablishedBounds/) | Theorems A–E proved on paper; corrected Theorem F′ proved | Theorem F′ fully Lean-verified; A–E generally not |
 | [`Msverify/K3/Core/`](Msverify/K3/Core/) | audited core lemmas; open obligations explicitly separated | selected foundational/scalar lemmas only |

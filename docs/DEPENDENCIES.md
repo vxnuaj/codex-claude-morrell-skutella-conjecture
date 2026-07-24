@@ -6,16 +6,22 @@ computational observation, or an obsolete version. Computational evidence
 appears ONLY as annotation, never as a dependency. Every node lists
 "downstream affected if false" (transitive users).
 
-## External axioms (accepted at the outset)
+## External theorem boundary
 
 | node | statement | status |
 |---|---|---|
-| GH | Gale–Hoffman integral feasibility (Theorem H) | classical, cited |
-| MFMC | integral max-flow–min-cut | classical, cited |
-| MS4 | Morell–Skutella Theorem 4 (divisible chains) | published; verbatim-verified from PDF |
+| GH | Gale–Hoffman integral feasibility (Theorem H) | self-contained project paper proof; exact Lean interface and necessity only |
+| MFMC | integral max-flow–min-cut | self-contained project paper proof; exact Lean interface and necessity/reduction only |
+| MS4 | Morell–Skutella Theorem 4 (divisible chains) | published external theorem; statement source-verified; Lean statement interface only |
 
-MS4 is used ONLY by the proofs/Msverify/EstablishedBounds/Proof.md layer (T-A…T-F); the k=3 core
-(§§1–10 of proofs/Msverify/K3/Core/Proof.md) does NOT use MS4.
+The canonical exact statements, proofs/interfaces, citations, and
+non-implications are in
+[`proofs/Msverify/ExternalInputs/`](../proofs/Msverify/ExternalInputs/).
+No node is installed as a custom Lean axiom. E04--E12 are contextual
+boundary results with no dependency edge into the project's proofs. MS4
+is used only by the `proofs/Msverify/EstablishedBounds/Proof.md` layer
+(T-A--T-D′ and the MS4-tree invariants used by T-F′); the K3 core
+(§§1--10 of `proofs/Msverify/K3/Core/Proof.md`) does not use MS4.
 
 ## Node table (k=3 core; proofs/Msverify/K3/Core/Proof.md names)
 

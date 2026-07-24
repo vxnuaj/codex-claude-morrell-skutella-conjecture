@@ -23,6 +23,10 @@ The detailed K2 formalization package is
 [`../K2/`](../K2/). Among the remaining results in this compendium,
 Theorems B--E are not claimed to be Lean-verified.
 
+The exact statements and proof/formalization boundary for the classical
+and published inputs used here are recorded in
+[`../ExternalInputs/`](../ExternalInputs/).
+
 ## Theorem F verification
 
 ```sh

@@ -144,10 +144,14 @@ $b(V)=0$. The system $\{n\in\mathbb Z^A:\ \ell\le n\le u,\
 \operatorname{div}(n)=b\}$ is feasible **iff** for every $S\subseteq V$:
 $b(S)\le u(\delta^+(S))-\ell(\delta^-(S))$.
 *Source:* Hoffman's circulation theorem with the standard transshipment
-reduction and TU integrality; see Schrijver, *Combinatorial Optimization*
-(2003), Theorem 11.2 and Corollary 12.2a-type derivations. Necessity is F2
-plus the bounds. This is classical and used as stated; it is the only
-imported feasibility theorem in this document.
+reduction and integral form; see Schrijver, *Combinatorial Optimization*
+(2003), Theorem 11.2 and Corollary 11.2f. Schrijver uses the opposite
+divergence convention, so the displayed form follows by taking complements.
+The exact sign conversion, the transshipment reduction, and the
+\(+\infty\)-upper-bound extension are proved in
+[`../../ExternalInputs/Proof.md`](../../ExternalInputs/Proof.md#e02-gale--hoffman-integral-bounded-transshipment).
+Necessity is F2 plus the bounds. This is classical and used as stated; it is
+the only imported feasibility theorem in this document.
 
 **Convention.** All Hoffman applications below verify the condition for
 EVERY $S\subseteq V$, splitting by (a) $\delta^+(S)$ containing a

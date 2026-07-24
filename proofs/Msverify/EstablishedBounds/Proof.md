@@ -304,13 +304,19 @@ germ of Theorem A, though the proof above took the algebraic route instead.
    chain-tail, or purely additive general-demand result appears there
    either, and the conjecture remains open in general per all sources
    found. A second sweep (2026-07-23, external search agent, key items
-   re-verified against arXiv directly; see `docs/LITERATURE.md`) added two adjacent but
-   non-overlapping items: Debgupta–Morell–Skutella, *Unsplittable
-   Transshipments* (arXiv:2602.07230, ICALP 2026; one-sided $y < x +
-   d_{\max}$ for the multi-source generalization — no two-sided or fixed-$k$
-   claims in the abstract) and Alemán-Espinosa–Kumar (arXiv:2505.13635;
-   outerplanar multicommodity, $\tfrac{18}{5} d_{\max}$). A third sweep the
-   same day (second agent; see `docs/LITERATURE.md` for full reconciliation) added the
+   re-verified against primary sources; see `docs/LITERATURE.md`) added two
+   adjacent but non-overlapping items. Direct inspection of
+   Debgupta–Morell–Skutella, *Unsplittable Transshipments*
+   (arXiv:2602.07230, ICALP 2026), verifies separate routings with strict
+   one-sided bounds $y^+<x+d_{\max}$ and $y^->x-d_{\max}$; it does not give
+   one routing satisfying both sides. Alemán Espinosa–Schlomberg
+   (arXiv:2606.04456, ICALP 2026) proves an outerplanar undirected
+   multicommodity capacity-violation bound of $2d_{\max}$, superseding the
+   earlier $\tfrac{18}{5}d_{\max}$ theorem of Alemán-Espinosa–Kumar
+   (arXiv:2505.13635). These transshipment and undirected congestion results
+   do not contain two-sided fixed-$k$ statements for the present model. A
+   third sweep the same day (second agent; see `docs/LITERATURE.md` for full
+   reconciliation) added the
    journal version of the planar paper (Traub–Vargas Koch–Zenklusen,
    *Math. Programming*, published 2026-07-22, extending to bounded genus) and
    Morell's 2025 PhD thesis (verified: consolidates only the classical

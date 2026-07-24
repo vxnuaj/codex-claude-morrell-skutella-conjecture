@@ -10,6 +10,11 @@ the root `CLAUDE.md`.*
 
 ## Program state (honest labels)
 
+- ✅ **Stage 0 boundary audit: complete.** E01--E12 now have exact
+  statements, citations, scope audits, and an explicit paper/Lean boundary
+  in `../proofs/Msverify/ExternalInputs/`. This is audit completion, not
+  full Lean certification: E01/E02 have project paper proofs; E03--E12
+  remain source-verified published inputs/context.
 - ✅ **k=2: Proved** (paper + formal document + Lean-verified
   reduction with MS4 as explicit hypothesis). Ready for specialist
   priority check at the user's call.
