@@ -17,8 +17,11 @@ import itertools
 import random
 import sys
 from fractions import Fraction
+from pathlib import Path
 
-sys.path.insert(0, __file__.rsplit("/", 1)[0])
+REPO_ROOT = Path(__file__).resolve().parents[1]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+sys.path.insert(0, str(LEGACY_CODE))
 from usflow import Instance, routing_loads
 import gen
 

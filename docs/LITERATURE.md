@@ -1,6 +1,6 @@
 # Literature ledger
 
-Purpose: every novelty-relevant claim in THEOREM.md is checked against
+Purpose: every novelty-relevant claim in proofs/Msverify/EstablishedBounds/Proof.md is checked against
 this ledger. Each entry states verification status. Rule: nothing enters
 as "verified" without direct inspection (arXiv abstract or PDF); agent
 sweep outputs are "reported" until verified.
@@ -45,11 +45,11 @@ sweep outputs are "reported" until verified.
   Traub, Olver, Morell pages). Ganian–Rocton–Unterberger (param.
   complexity) irrelevant to additive bounds.
 
-### Impact on THEOREM.md novelty claims (as of this sweep)
+### Impact on proofs/Msverify/EstablishedBounds/Proof.md novelty claims (as of this sweep)
 
 Theorems A (k=2), B (chain tail), C/D' (additive), E (splice
 equivalence), F (dichotomy) remain unclaimed in all sources found.
-Standing caveat in THEOREM.md remark 1 unchanged: novelty is relative to
+Standing caveat in proofs/Msverify/EstablishedBounds/Proof.md remark 1 unchanged: novelty is relative to
 the reviewed corpus; specialist priority check still required before any
 public claim.
 
@@ -137,21 +137,21 @@ public claim.
 
 - 2026-07-23 round 1 (GPT 5.5, via user): corrections to REPORT-era
   claims — adopted earlier (see HANDOFF).
-- 2026-07-23 round 2 (GPT 5.5, via user): review of PROOF-K3.md.
+- 2026-07-23 round 2 (GPT 5.5, via user): review of archive/failed-proof-attempts/PROOF-K3.md.
   Verdict: substantially correct; all six objections verified
   internally and integrated (HANDOFF §14). Key: Hoffman single-cap
   proofs repaired (sharper results); T3 restated non-circularly;
   honest open-theorem status restored. This ledger entry exists so no
   future session trusts pre-round-2 versions of thin-cap/L2.
-- 2026-07-23 round 3 (external, via user): review of PROOF-K3.md's
+- 2026-07-23 round 3 (external, via user): review of archive/failed-proof-attempts/PROOF-K3.md's
   closing sections. Five findings, ALL VERIFIED AND ACCEPTED:
   pi-escape count broken (terminal-placement assumption); excursion
   bound underived; forced-full corollary FALSE (counterexample
   s->u->t2, S={s,t2}); T4 unwritten; FINAL-CAP m>=2 sketch-grade.
-  Integrated: PROOF-K3.md round-3 section (OVERRIDES its closing
+  Integrated: archive/failed-proof-attempts/PROOF-K3.md round-3 section (OVERRIDES its closing
   appendices), HANDOFF SS27 + SS0, CLAUDE.md. k=3 status: candidate
   proof, NOT proved. Do not trust the closing appendices of
-  PROOF-K3.md without the round-3 overrides.
+  archive/failed-proof-attempts/PROOF-K3.md without the round-3 overrides.
 
 - 2026-07-23 round 4 (internal fresh-context agent + external GPT-5.5,
   independently, on REVIEW-PACKET-2): CONCORDANT verdicts. V1Q2 SOUND,
@@ -252,11 +252,11 @@ public claim.
   real. Same-session postscript: the deficit-3 OM hunt (4.76M LPs)
   found 26 deficit-3 configurations at (9,9,5) all-terminals-inside
   — no constant deficit bound for PC2; replacement target is the
-  per-cut relief-capacity bound (NEXT.md Q2).
+  per-cut relief-capacity bound (docs/ROADMAP.md Q2).
 
 - 2026-07-23 round 8 (internal adversarial review requested by user;
   MANUSCRIPT §§17.2–§17.4; full artifact
-  `audit/REVIEW-S17-ROUND8.md`).  Verdict: NOT SOUND AS WRITTEN;
+  `audits/2026-07-23/reviews/REVIEW-S17-ROUND8.md`).  Verdict: NOT SOUND AS WRITTEN;
   three exact local refutations, each separated from Lemma OM:
   (1) Proposition T1's RHS was correct but its iff omitted C3
   (no exit between first exit and first ferry); exact word
@@ -287,11 +287,11 @@ public claim.
   the conjecture.
 
 - 2026-07-23 round 9 / session 6 (internal fresh audit of Q1;
-  `audit/REVIEW-Q1-SESSION6.md`).  The review reconstructed the exact
+  `proofs/Msverify/K3/Q1/reviews/InternalAudit.md`).  The review reconstructed the exact
   statements, full-model-to-grouped implications, certificate
   columns/RHS, max-plus inductions, and every source/terminal
-  placement for the new all-length proofs in `audit/Q1-S2X.md` and
-  `audit/Q1-PC1D.md`.  It found one expository omission—the strict
+  placement for the new all-length proofs in `proofs/Msverify/K3/Q1/S2X.md` and
+  `proofs/Msverify/K3/Q1/PC1D.md`.  It found one expository omission—the strict
   difference \(1-\alpha\) was absent from a list although used
   correctly in the transition—and no substantive mathematical error.
   Status: S2X-q1, residual PC1(d), and Lemma OM/Q1 are proved on paper

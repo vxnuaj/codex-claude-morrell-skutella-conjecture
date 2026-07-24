@@ -1,6 +1,6 @@
 # Deliverable D — Dependency graph (audited, recomputed from scratch)
 
-Machine-readable form: `deps.json` (same nodes/edges). Rules enforced
+Machine-readable form: `docs/deps.json` (same nodes/edges). Rules enforced
 (Part V): no result depends on a later result, a conjectural statement, a
 computational observation, or an obsolete version. Computational evidence
 appears ONLY as annotation, never as a dependency. Every node lists
@@ -14,10 +14,10 @@ appears ONLY as annotation, never as a dependency. Every node lists
 | MFMC | integral max-flow–min-cut | classical, cited |
 | MS4 | Morell–Skutella Theorem 4 (divisible chains) | published; verbatim-verified from PDF |
 
-MS4 is used ONLY by the THEOREM.md layer (T-A…T-F); the k=3 core
-(§§1–10 of MANUSCRIPT.md) does NOT use MS4.
+MS4 is used ONLY by the proofs/Msverify/EstablishedBounds/Proof.md layer (T-A…T-F); the k=3 core
+(§§1–10 of proofs/Msverify/K3/Core/Proof.md) does NOT use MS4.
 
-## Node table (k=3 core; MANUSCRIPT.md names)
+## Node table (k=3 core; proofs/Msverify/K3/Core/Proof.md names)
 
 | node | depends on | unproved deps | downstream affected if false |
 |---|---|---|---|
@@ -59,7 +59,7 @@ node above (verified: the audited chain never cites them).
 
 ## Session-5 / round-8 OM supplement
 
-`deps.json` now includes the later ordered-model program.  The live
+`docs/deps.json` now includes the later ordered-model program.  The live
 chain is:
 
 ```text
@@ -107,12 +107,12 @@ Lemma OM + OPEN PC2 covering induction + FC
   ─ OPEN joint selection at m=1,q=1
 ```
 
-The full proofs are `Q1-S2X.md` and `Q1-PC1D.md`; the audit is
-`REVIEW-Q1-SESSION6.md`.  `deps.json` carries the updated machine-readable
+The full proofs are `proofs/Msverify/K3/Q1/S2X.md` and `proofs/Msverify/K3/Q1/PC1D.md`; the audit is
+`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`.  `docs/deps.json` carries the updated machine-readable
 statuses.  Q2 remains an open dependency, so no downstream joint-selection
 node is promoted.
 
-## THEOREM.md layer
+## proofs/Msverify/EstablishedBounds/Proof.md layer
 
 | node | depends on | downstream |
 |---|---|---|

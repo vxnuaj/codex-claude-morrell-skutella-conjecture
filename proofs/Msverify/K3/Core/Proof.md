@@ -17,7 +17,7 @@ review]` per the project's process rule 2.*
 closes S2X-q1 for both source placements and all terminal placements;
 the separate designated-exit model and terminal-thread proof close
 the residual PC1(d) crossing case.  The adversarial review is
-`REVIEW-Q1-SESSION6.md`.  Queue item Q1 is therefore proved on paper
+`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`.  Queue item Q1 is therefore proved on paper
 (internally audited; pending external specialist review).  Q2 remains
 open, so \(m=1,q=1\), \(k=3\), and Conjecture 1 remain unproved.
 
@@ -60,7 +60,7 @@ $\rho_1:=d_1-e_1\in[0,c)$, $\rho_2:=d_2-e_2$.
 
 **Lemma R (regime reduction).** If $d_3\mid d_2$ (over $\mathbb R$:
 $d_2=cd_3$, $c\in\mathbb Z$) then Conjecture 1 holds for the instance, by
-THEOREM.md Theorem B (audited: INVENTORY-2 T-B). **Standing assumption for
+proofs/Msverify/EstablishedBounds/Proof.md Theorem B (audited: INVENTORY-2 T-B). **Standing assumption for
 the rest of this document: the open regime $d_3\nmid d_2$, equivalently
 $\rho_2\in(0,e_3)$.**
 
@@ -136,7 +136,7 @@ ceilings of $\max(0,-c)/c$ vanish. Terminals are reachable from $s$
 (a commodity flow of positive value ends there; F1), so $t_i\in S$ and
 $b(S)=(q{+}1)-q-1=0$, $\tilde b(S)=(q{+}2)-q-1-1=0$. $\square$
 **Dependencies:** F1. **Note.** This lemma repairs the $s\in S$ hole found by
-the audit in L1/L1′ (GAPS.md #G1).
+the audit in L1/L1′ (audits/global/GAPS.md #G1).
 
 **Theorem H (Gale–Hoffman, integral form; cited).** Let $\ell,u:A\to
 \mathbb Z\cup\{+\infty\}$ with $0\le\ell\le u$, and $b:V\to\mathbb Z$ with
@@ -338,7 +338,7 @@ $e_3>(2+j)c-(j{+}1)e_3-2\rho_2\ge4e_3+2je_3-je_3-e_3-2e_3=e_3+je_3\ge e_3$
 **Dependencies:** M, AL. **Unproved claims used:** none.
 **Scope note (audit).** The corresponding $m=1$ absorbed claim
 "$\kappa_{\min}\le1$" is **Open** for witnesses with $s\notin S$ and
-$\rho_2>c/2$ — see GAPS.md #G3. Only the $m\ge2$ statement above and the
+$\rho_2>c/2$ — see audits/global/GAPS.md #G3. Only the $m\ge2$ statement above and the
 $m=1$, $s\in S$ case (same computation with $\varepsilon=0$, $e_3=c$) are
 proved.
 
@@ -441,7 +441,7 @@ the indicators at $a$. Atomic steps:
     $c(q{-}1)\le e_1-c$, an equality. $\square$
 **Dependencies:** UN(3), AL, D0.5–D0.6. **Unproved claims used:** none.
 **Audit note.** The pre-audit statement listed hypotheses (i)+(ii) only; the
-case $a\in Q\setminus R$, $n_a=q{+}1$ breaks that version (GAPS.md #G2). The
+case $a\in Q\setminus R$, $n_a=q{+}1$ breaks that version (audits/global/GAPS.md #G2). The
 repair is (ii′), which Theorem UN(3) supplies for free.
 
 **Theorem SUF (sufficiency).** If additionally the routing satisfies the
@@ -601,7 +601,7 @@ the full-value discipline from (i) alone.) $\square$
 $$\text{native no-gap}\ \Longrightarrow\ \text{Conjecture 1 at }k=3.$$
 The converse — that a final-good routing yields a T3-feasible
 $(n,Q,R,\pi)$, i.e. that the reduction is an equivalence — is **Open**
-(GAPS.md #G6). Pre-audit claims of "$k=3\iff$ native no-gap" and of
+(audits/global/GAPS.md #G6). Pre-audit claims of "$k=3\iff$ native no-gap" and of
 "reformulation-invariance" of the open kernel are therefore withdrawn; the
 no-gap property is one sufficient route. The empirical facts (native system
 never gapped in 160 scans + 1,647 direct IP decisions; gaps exist at
@@ -655,7 +655,7 @@ Discretionary co-location on non-tight arcs is Open (F4/F5); see §11.
 pre-date it); the $m\ge2$ proof is* `[AUDIT-NEW — pending external review]`
 *and closes former frontier item F1. Falsify-first record: 1,110 flows,
 exhaustive exact cut enumeration, zero violations, positive control fired
-(`audit/code/fc_check.py`) —* **Computational evidence; not a proof** *(the
+(`audits/2026-07-23/verification/fc_check.py`) —* **Computational evidence; not a proof** *(the
 proof is below).*
 
 **Theorem FC.** For every open-regime instance and flow:
@@ -820,7 +820,7 @@ $\beta+\ell>c$, hence (AL.5, $\beta\le x'$) with $x_{a'}>c$ on an entering
 arc $a'$. But F2 with all crossing demands zero gives
 $x(\delta^-(S))=x(\delta^+(S))=x_a<d_3\le c$ — contradiction. $\square$
 **Dependencies:** B, F2, AL.6. **Scope.** $s\in S$ ONLY; the
-$s\notin S$ case is **Open** (GAPS.md #G5). Not on the critical path.
+$s\notin S$ case is **Open** (audits/global/GAPS.md #G5). Not on the critical path.
 
 ---
 
@@ -835,8 +835,8 @@ threshold on upper-window-satisfying arcs; SUB-T kills every threshold at
 tight-set entries; TP arranges $Q\cap R$ avoidance on any prescribed
 $O'\subseteq\{n\le q\}$.
 
-**What is NOT proved (the complete list; see OPEN-THEOREM.md for the formal
-statement and GAPS.md for details).**
+**What is NOT proved (the complete list; see research/K3/JointSelection.md for the formal
+statement and audits/global/GAPS.md for details).**
 - **(F2/π-thin)** $m\ge2$: existence of $\pi$ avoiding thin arcs used by
   $Q$ or $R$ (equivalently, threshold rows involving $\pi$ on thin arcs).
 - **(F4/forced-full)** arcs with $x_a<d_2$ where EVERY feasible $n$ has
@@ -936,8 +936,8 @@ $(13,13,5)$ there is an explicit DAG ("zigzag", `t1zig.build_zig(K)`,
 $K=11,15,8,9$) and an exact rational flow such that the cut
 $S=\{$spine$\}\cup\{$terminals$\}$ has $b(S)=0$, all $K$ exits mid, and
 entering $n^0_{\mathrm{lo}}$-mass $K{+}1$ — violating Hoffman by one
-unit. Verified in exact arithmetic (`audit/code/t1zig.py`; certificates
-`results/t1zig-cert.jsonl`). **Status: False (exact certificates).**
+unit. Verified in exact arithmetic (`audits/2026-07-23/verification/t1zig.py`; certificates
+`experiments/legacy/results/t1zig-cert.jsonl`). **Status: False (exact certificates).**
 Structure of the witnesses: all terminals INSIDE $S$; the flow makes
 $K{+}1$ excursions out of $S$ re-entering on arcs with
 $x'+\ell>c$ while exiting through mid arcs just under $d_2$ — a
@@ -977,7 +977,7 @@ mid chain. Status:
   $p_1{+}p_2\le2$, against the commodity-3 exit budget
   $Z\le c\cdot\#$exits) — the $s\notin S$, $\ell>0$ branch remains to
   be written carefully. **Partially proved.**
-- Falsification: fat-exit zigzag attack (`audit/code/t1fat.py`) found
+- Falsification: fat-exit zigzag attack (`audits/2026-07-23/verification/t1fat.py`) found
   NO violation for $m=1$ at any $q$ — including the configurations the
   audit's own preliminary analysis predicted attackable at $q\ge2$,
   $\rho_1<\rho_2$; that prediction was WRONG (the commodity-1 crossing
@@ -997,7 +997,7 @@ mid chain. Status:
   precisely stated; candidate bridge to the proved $k=2$ machinery.
 
 **Session-3 late results (s∉S adversary, `t1dzig.py`; certificates
-`results/t1dzig-cert.jsonl`).**
+`experiments/legacy/results/t1dzig-cert.jsonl`).**
 - **S2X REFUTED for $m=1$, $q\ge2$** (killing regime): downstream
   zigzag cuts ($s\notin S$, $t_2\in S$ only, $b(S)=-1$) violate the
   2-capped system exactly for $(16,15,8)$ and $(12,11,6)$ — e.g.
@@ -1261,7 +1261,7 @@ because PC1d needs the distinct designated-exit model in §18.
 *Consequences: S2X-q1 via the S2X REL, and PC1(d) via the separate
 §18 correspondence; hence—with PC2—the complete $m=1,q=1$ case.*
 Designated proof architecture: Liu–Reis
-telescoping (PROOF-K3.md Appendix B): at a hypothetical feasible
+telescoping (archive/failed-proof-attempts/PROOF-K3.md Appendix B): at a hypothetical feasible
 configuration, telescope the per-commodity prefix inequalities over
 the interval structure defined by the exits; the binding quantities
 are the commodity-1/2 masses of heavy entries ($\ge tc+\text{waste}$
@@ -1475,10 +1475,10 @@ covering induction Open.**
 
 **Session-5 addendum: the deficit-1 hope is FALSE (exact refutation).**
 The falsify-first gate for Open (i) fired. The ordered $\nu$-model
-adversary (`audit/code/nu2.py`, 2.3M LPs) found 1,653 deficit-2
+adversary (`research/K3/Q2/verification/nu2.py`, 2.3M LPs) found 1,653 deficit-2
 configurations; one was certified exactly
-(`nu2_cert.py`, `results/nu2-deficit2-cert.jsonl`) and then REALIZED
-as a genuine flow (`nu3.py`, `results/nu3-deficit2-flow.jsonl`):
+(`nu2_cert.py`, `research/K3/Q2/certificates/nu2-deficit2-cert.jsonl`) and then REALIZED
+as a genuine flow (`nu3.py`, `research/K3/Q2/certificates/nu3-deficit2-flow.jsonl`):
 demands $(9,8,5)$ ($c{=}5,\rho_1{=}4,\rho_2{=}3$, $m{=}q{=}1$),
 instance `nu3-ferry`, cut $S=\{v_0,v_2,v_4,v_6,t_3\}$
 ($s,t_1,t_2\notin S$, $t_3\in S$, $b(S)=0$). Mechanism: a **ferry** —
@@ -1726,7 +1726,7 @@ correspondence is now proved in §18.
 
 ## §17. The dual certificate Ansatz (Q1.1, step 1 — session 5)
 
-**Computation (`audit/code/dual_extract.py`; maximized-margin LPs per
+**Computation (`proofs/Msverify/K3/Q1/verification/dual_extract.py`; maximized-margin LPs per
 round-5/6 hygiene).** On the extremal family
 E3A [X2 E1B E1B]$^g$ X2 E3A ($s\notin S$, all terminals inside):
 1. The two-ledger system's maximized margin REPRODUCES the round-6
@@ -1759,7 +1759,7 @@ with its explicit form in hand.
 ### §17.1 The prefix-position rule, decoded and exactly verified (session 5, same day)
 
 **The rule** (dual weights for the two-ledger system of a word;
-`audit/code/dual_verify.py`). For a word with branch-A entries,
+`proofs/Msverify/K3/Q1/verification/dual_verify.py`). For a word with branch-A entries,
 branch-B ferry entries, and exits:
 - *Skeleton (always):* weight $c$ on every branch-A entry row, every
   exit class cap, and the LAST entry slot's in-prefix rows of both
@@ -1874,7 +1874,7 @@ repairs the proposition.  The old generated family placed only one
 exit before each ferry group and therefore did not exercise this
 case.  Exact exhaustive review through length 5 found mismatches for
 the former criterion and zero for C1–C3+(★)
-(`audit/code/review_s17.py`; computational evidence supporting the
+(`audits/2026-07-23/verification/review_s17.py`; computational evidence supporting the
 paper derivation).
 
 **The rule is INCOMPLETE (counterexample, machine-verified).** The
@@ -2079,7 +2079,7 @@ branch.**
 $\rho_2\le\rho_1<c$.  Round-8 adversarial review found and repaired
 three false local statements in the former version of this section;
 the full record and exact counterexamples are in
-`audit/REVIEW-S17-ROUND8.md`.*
+`audits/2026-07-23/reviews/REVIEW-S17-ROUND8.md`.*
 
 **Position Lemma P4 (round-8 audited).** Any violating word whose
 pre-first-exit target mass is $\ge4$ is T4-covered.  Put
@@ -2224,7 +2224,7 @@ h=i_1(1+a)+i_2(1+b)+i_3,
 where \(\sigma=\mathbf1[s\in S]\).  Suffix/global frames use grouped
 conservation.  Their weighted RHS is exactly \(-c^2\) times
 score-minus-boundary-cost.  The full column calculation, including
-the position-zero \(s\in S\) repair, is `Q1-S2X.md` §§2–3.
+the position-zero \(s\in S\) repair, is `proofs/Msverify/K3/Q1/S2X.md` §§2–3.
 
 If a one-run score is at most \(C\), complete enumeration of the
 integer partitions of \(T_R\) gives
@@ -2267,7 +2267,7 @@ has only three nontrivial cases:
 \((\Phi(L),U)=(2,1),(3,1),(3,2)\).  For \(U=2\), both two-thin
 \((E=2)\) and one-mid \((E=2+b)\) are checked.  Substitution of
 (17.5.3) gives the next potential or forces \(L'>C\); the complete
-case table is `Q1-S2X.md` §5.  The same three cases prove the
+case table is `proofs/Msverify/K3/Q1/S2X.md` §5.  The same three cases prove the
 trailing-exit transition.
 
 At word end, absence of a suffix/global certificate gives \(L\le h\).
@@ -2285,8 +2285,8 @@ and all terminal placements.  Hence D16.1 is infeasible for every
 violating shape, and Theorem REL proves S2X-q1.
 
 **Status:** **Proved on paper (internally audited; pending external
-specialist review).**  Full proof: `Q1-S2X.md`; independent audit:
-`REVIEW-Q1-SESSION6.md`.  Exact finite gates are evidence only.
+specialist review).**  Full proof: `proofs/Msverify/K3/Q1/S2X.md`; independent audit:
+`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`.  Exact finite gates are evidence only.
 **Dependencies:** PRE, the corrected S2X REL (§16), grouped ordered
 rows, and the target-range facts.  **Unproved claims used:** none.
 
@@ -2322,7 +2322,7 @@ designated.  The ordinary state \(L\) uses \(q_R\).  The second state
 every later exit with a \(B_3\) box, and uses \(r_R\).  Its extra exit
 cost is \(b\) at every non-designated exit and zero at \(a^\ast\);
 its terminal cost is \(h+b i_3\).  The exact multiplier construction
-and column/RHS calculation are `Q1-PC1D.md` §§2–3.
+and column/RHS calculation are `proofs/Msverify/K3/Q1/PC1D.md` §§2–3.
 
 Across a gap of ordinary/open costs \(g,G\),
 \[
@@ -2353,7 +2353,7 @@ L\ge3+\mu-b\ \lor\ R\ge3+\mu+b.
 \]
 The only gaps requiring work have raw cost one or two:
 thin, mid, two thin, designated, and designated-plus-thin.  The
-complete transition table in `Q1-PC1D.md` §4 proves these invariants
+complete transition table in `proofs/Msverify/K3/Q1/PC1D.md` §4 proves these invariants
 and \(V\le3\); no gap type or branch of either disjunction is omitted.
 
 The terminal table then closes every \(I=0,1,2,3\) placement.  The
@@ -2361,14 +2361,14 @@ only no-tail case requiring \(R\) is \(I=2,V=3\); each of its three
 terminal-thread costs is strictly below \(3+b\).  With trailing
 exits, \(V\le3\) leaves only raw tail totals one or two, whose thin,
 mid, two-thin, designated, and designated-plus-thin cases are listed
-separately in `Q1-PC1D.md` §5.  Therefore every violating PC1D shape
+separately in `proofs/Msverify/K3/Q1/PC1D.md` §5.  Therefore every violating PC1D shape
 has an exact negative-RHS certificate.  REL-PC1D rules out the
 residual crossing witness; combined with the three PC1 witness
 classes already proved impossible in §12, PC1 follows.
 
 **Status:** **Proved on paper (internally audited; pending external
 specialist review).**  Full proof and correspondence:
-`Q1-PC1D.md`; independent audit: `REVIEW-Q1-SESSION6.md`.
+`proofs/Msverify/K3/Q1/PC1D.md`; independent audit: `proofs/Msverify/K3/Q1/reviews/InternalAudit.md`.
 **Dependencies:** CAP-M1, PRE, Z-REGION, the three previously closed
 PC1 witness classes, and the entry range/branch facts.
 **Unproved claims used:** none.

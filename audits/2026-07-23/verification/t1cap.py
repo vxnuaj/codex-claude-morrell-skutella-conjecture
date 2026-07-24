@@ -27,9 +27,14 @@ import json
 import random
 import sys
 from fractions import Fraction as F
+from pathlib import Path
 
-sys.path.insert(0, "../../code")
-sys.path.insert(0, ".")
+REPO_ROOT = Path(__file__).resolve().parents[3]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+LEGACY_RESULTS = REPO_ROOT / "experiments" / "legacy" / "results"
+VERIFICATION_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(LEGACY_CODE))
+sys.path.insert(0, str(VERIFICATION_DIR))
 
 import numpy as np  # noqa: E402
 from scipy import sparse  # noqa: E402
@@ -273,10 +278,11 @@ def main():
         for _ in range(n_flows):
             run_one(inst, tag=f"fresh:{inst.name}")
 
-    for fn in ["../../results/astress-s511.jsonl",
-               "../../results/astress-s512.jsonl",
-               "../../results/sstar-s211.jsonl",
-               "../../results/sstar-s212.jsonl"]:
+    for name in ["astress-s511.jsonl",
+                 "astress-s512.jsonl",
+                 "sstar-s211.jsonl",
+                 "sstar-s212.jsonl"]:
+        fn = LEGACY_RESULTS / name
         for rec in corpus_records(fn, limit=60):
             inst, _ = Instance.from_json(rec["inst_json"])
             pw = [[F(w) for w in pl] for pl in rec["pw"]]
@@ -294,7 +300,7 @@ def main():
         print("c4d replay failed:", exc)
 
     print("stats:", stats)
-    with open("../../results/t1cap-findings.jsonl", "w") as f:
+    with open(LEGACY_RESULTS / "t1cap-findings.jsonl", "w") as f:
         for v in bad:
             f.write(json.dumps(v) + "\n")
     sim = [v for v in bad if v["kind"] in ("V1", "V1P")]

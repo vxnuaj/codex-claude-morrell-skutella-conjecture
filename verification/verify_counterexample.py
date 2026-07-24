@@ -13,7 +13,11 @@ exact rational arithmetic and exhaustive enumeration:
 Verdict COUNTEREXAMPLE iff that minimum is > 0.
 """
 import sys
+from pathlib import Path
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+sys.path.insert(0, str(LEGACY_CODE))
 from usflow import Instance, check_flow_conservation, min_max_violation
 
 

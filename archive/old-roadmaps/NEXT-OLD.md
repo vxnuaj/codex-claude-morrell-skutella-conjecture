@@ -7,7 +7,8 @@ governs). Refutation ledgers here remain valid.)*
 
 > E1 passed (0 refutations / 2,200 runs); Route A evolved through the
 > lemma ladder into Theorem F + the S\*\* statement. The live plan is now
-> in [HANDOFF.md](HANDOFF.md) §2–3 and [NOTES-K3.md](NOTES-K3.md).
+> in [the pre-audit handoff](../sessions/pre-audit/HANDOFF.md) §2–3
+> and [the K3 notes](../failed-proof-attempts/NOTES-K3.md).
 > This file is kept for the original reasoning and the fallback routes
 > (§4 fallbacks remain valid).
 

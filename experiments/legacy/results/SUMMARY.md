@@ -38,7 +38,7 @@ Instances additionally certified in >=1 variable-demand mode: 223
 
 Counterexample files: NONE
 
-Act II instruments (see NOTES-H1.md): 40,300+ potential-descent trials (0 violating strict termini on short/medium graphs); 454 exact weak-local-min violation certificates (all plateau); 141 robust long-graph local-search failures (plus 28 margin-STRICT ones, h1lp3), every one verified to still admit a satisfying routing; flagship worst-case flows exactly verified (exact-upgrade.md).
+Act II instruments (see archive/failed-proof-attempts/NOTES-H1.md): 40,300+ potential-descent trials (0 violating strict termini on short/medium graphs); 454 exact weak-local-min violation certificates (all plateau); 141 robust long-graph local-search failures (plus 28 margin-STRICT ones, h1lp3), every one verified to still admit a satisfying routing; flagship worst-case flows exactly verified (exact-upgrade.md).
 
 `holds` = numeric certificate that Conjecture 1 holds for ALL fractional flows on the instance (t* <= 0). A positive max t* would be a counterexample candidate; none occurred (t* = 0 = tight instances only).
 
@@ -84,7 +84,7 @@ c4direct, t1, t5) are the 2026-07-22 campaigns tallied above.
   decoded rule was then verified WITHOUT LP as exact Farkas
   certificates: 1,144/1,144 (dual_verify.py; controls passed) —
   see MANUSCRIPT §17.1.
-- (session-5 late) dichotomy gate: audit/code/dichotomy_gate.py —
+- (session-5 late) dichotomy gate: proofs/Msverify/K3/Q1/verification/dichotomy_gate.py —
   exhaustive words to len 6, full alphabet, 179,729 violating ×4
   params. T0∨T1∨T2 leaves 15,520 uncovered (all LP-infeasible; zero
   feasible violating words). T3 (pure-B, conservation-augmented)
@@ -103,4 +103,4 @@ c4direct, t1, t5) are the 2026-07-22 campaigns tallied above.
   After adding `master_weights_all`, the repaired exact run checked
   1,582,030 violating words at four parameter points with zero
   uncovered.  This is finite computational evidence, not a proof of
-  all-length coverage; see audit/REVIEW-S17-ROUND8.md.
+  all-length coverage; see audits/2026-07-23/reviews/REVIEW-S17-ROUND8.md.

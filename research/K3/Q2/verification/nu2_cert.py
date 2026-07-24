@@ -138,7 +138,11 @@ def main():
                "seq": [list(s) for s in SEQ], "branches": list(BR),
                "deficit": 2,
                "point": [[str(v) for v in row] for row in xs]}
-        p = pathlib.Path(__file__).resolve().parents[2] / "results" / "nu2-deficit2-cert.jsonl"
+        p = (
+            pathlib.Path(__file__).resolve().parents[1]
+            / "certificates"
+            / "nu2-deficit2-cert.jsonl"
+        )
         with open(p, "w") as f:
             f.write(json.dumps(rec) + "\n")
         print("saved:", p)

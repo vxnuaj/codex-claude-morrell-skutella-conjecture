@@ -17,9 +17,16 @@ import itertools
 import json
 import sys
 from fractions import Fraction as F
+from pathlib import Path
 
-sys.path.insert(0, "../../code")
-sys.path.insert(0, ".")
+REPO_ROOT = Path(__file__).resolve().parents[4]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+AUDIT_VERIFICATION = (
+    REPO_ROOT / "audits" / "2026-07-23" / "verification"
+)
+CERTIFICATES = Path(__file__).resolve().parents[1] / "certificates"
+sys.path.insert(0, str(LEGACY_CODE))
+sys.path.insert(0, str(AUDIT_VERIFICATION))
 
 from usflow import Instance          # noqa: E402
 from e1 import make_chain            # noqa: E402
@@ -216,9 +223,10 @@ def main():
                                 if v in S and u not in S},
                "proved_bound_check":
                    "v0=2 <= km+1[t3 in S]-1[s in S]=4+1-0=5 (consistent)"}
-        with open("../../results/nu3-deficit2-flow.jsonl", "w") as f:
+        output = CERTIFICATES / "nu3-deficit2-flow.jsonl"
+        with open(output, "w") as f:
             f.write(json.dumps(rec) + "\n")
-        print("saved: ../../results/nu3-deficit2-flow.jsonl")
+        print(f"saved: {output}")
     else:
         print("\nrealization FAILED to reach deficit 2 (max", best,
               ") — hand construction wrong or a real constraint bites; "

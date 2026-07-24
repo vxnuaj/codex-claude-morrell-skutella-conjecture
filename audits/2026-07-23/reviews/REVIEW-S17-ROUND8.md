@@ -2,7 +2,7 @@
 
 Date: 2026-07-23  
 Scope: every paper claim and reproducibility claim in
-`MANUSCRIPT.md` §§17.2–17.4.  
+`proofs/Msverify/K3/Core/Proof.md` §§17.2–17.4.
 Method: re-derive the Farkas columns and RHS values from `rows_exact`,
 search first for counterexamples, verify every displayed certificate in
 `Fraction` arithmetic, and rerun the checked-in gates through `uv`.
@@ -398,7 +398,7 @@ one single-window family.
 
 ## 9. Computational reproduction and controls
 
-The independent review harness is `audit/code/review_s17.py`.
+The independent review harness is `audits/2026-07-23/verification/review_s17.py`.
 At maximum word length five and five parameter points it obtained:
 
 - 18,175 active-thread T1 cases: the printed criterion has mismatches;

@@ -19,9 +19,13 @@ exhaustive Hoffman).
 """
 import sys
 from fractions import Fraction as F
+from pathlib import Path
 
-sys.path.insert(0, "../../code")
-sys.path.insert(0, ".")
+REPO_ROOT = Path(__file__).resolve().parents[3]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+VERIFICATION_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(LEGACY_CODE))
+sys.path.insert(0, str(VERIFICATION_DIR))
 
 import numpy as np  # noqa: E402
 from scipy import optimize, sparse  # noqa: E402

@@ -4,14 +4,20 @@ Each record contains everything an independent verifier needs, with no
 reference to this repo's code: the DAG (nodes/arcs), source, terminals,
 demands, the exact rational commodity flows x1,x2,x3 per arc, the
 violated vertex set S, and the claimed system parameters. Written to
-results/t1zig-cert-full.jsonl (replaces the metadata-only file).
+the legacy-results file `t1zig-cert-full.jsonl` (replaces the
+metadata-only file).
 """
 import json
 import sys
 from fractions import Fraction as F
+from pathlib import Path
 
-sys.path.insert(0, "../../code")
-sys.path.insert(0, ".")
+REPO_ROOT = Path(__file__).resolve().parents[3]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+LEGACY_RESULTS = REPO_ROOT / "experiments" / "legacy" / "results"
+VERIFICATION_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(LEGACY_CODE))
+sys.path.insert(0, str(VERIFICATION_DIR))
 
 import numpy as np  # noqa: E402
 from scipy import optimize, sparse  # noqa: E402
@@ -122,7 +128,7 @@ def full_cert(K, demands, delta=F(1, 100)):
 
 
 def main():
-    with open("../../results/t1zig-cert-full.jsonl", "w") as f:
+    with open(LEGACY_RESULTS / "t1zig-cert-full.jsonl", "w") as f:
         for demands, K in [((5, 5, 2), 11), ((7, 7, 3), 15),
                            ((11, 11, 4), 8), ((13, 13, 5), 9)]:
             rec = full_cert(K, demands)

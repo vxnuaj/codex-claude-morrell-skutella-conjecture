@@ -11,7 +11,8 @@ proved-then-refuted local-search reduction with structural fallout, and an
 enumeration-free adversary that opened the previously-unsearchable
 long-graph regime (§5a, NOTES-H1.md, THEOREM.md Theorem E).)*
 
-1. **New rigorous partial results** (proofs in [THEOREM.md](THEOREM.md),
+1. **New rigorous partial results** (proofs in
+   [the established-results compendium](../../proofs/Msverify/EstablishedBounds/Proof.md),
    modulo the published Morell–Skutella Theorem 4, whose statement we
    verified verbatim against the paper):
    - **Theorem A.** Conjecture 1 is **true for $k = 2$ commodities** — for
@@ -75,7 +76,8 @@ paid, commodity 2 free, commodity 3 paid).
 
 ### 1.2 New partial theorems
 
-See [THEOREM.md](THEOREM.md) for full statements and proofs. The proof
+See [the established-results compendium](../../proofs/Msverify/EstablishedBounds/Proof.md)
+for full statements and proofs. The proof
 technique: round the demands **bottom-up along the sorted order** into a
 divisibility chain ($e_k = d_k$, $e_i = \lfloor d_i / e_{i+1}\rfloor e_{i+1}$),
 apply Morell–Skutella's divisible-demands theorem to the rescaled flow

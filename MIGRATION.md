@@ -1,7 +1,7 @@
 # Repository migration plan
 
-Status: **Phases 0–3 complete; active-research, archive, experiment,
-and final-reconciliation phases remain in progress**
+Status: **Phases 0–6 complete; final reconciliation remains in
+progress**
 
 Migration branch: `repo-reorganization`  
 Migration worktree: `/Users/vxuaj/Documents/code/math-llm-migration`  
@@ -350,28 +350,28 @@ Committed Phase-1 evidence:
 
 ### Phase 4 — Active research
 
-- [ ] Create `research/K3/` and the Q2 package.
-- [ ] Move the precise open theorem, Q2 notes, code, and certificates.
-- [ ] Preserve the distinction between proved Q1 and open Q2.
-- [ ] Ensure no open statement is placed or labeled as a proved result.
+- [x] Create `research/K3/` and the Q2 package.
+- [x] Move the precise open theorem, Q2 notes, code, and certificates.
+- [x] Preserve the distinction between proved Q1 and open Q2.
+- [x] Ensure no open statement is placed or labeled as a proved result.
 
 ### Phase 5 — Audits and historical archive
 
-- [ ] Move global inventories and gap reports.
-- [ ] Move dated reviews.
-- [ ] Archive all handoffs, superseded proof attempts, notes, and old
+- [x] Move global inventories and gap reports.
+- [x] Move dated reviews.
+- [x] Archive all handoffs, superseded proof attempts, notes, and old
       roadmaps intact.
-- [ ] Add archive indexes that state chronology and supersession without
+- [x] Add archive indexes that state chronology and supersession without
       rewriting historical content.
 
 ### Phase 6 — Experiments and results
 
-- [ ] Move legacy code and results while preserving their dependency
+- [x] Move legacy code and results while preserving their dependency
       relationships.
-- [ ] Separate cited exact certificates from numerical evidence without
+- [x] Separate cited exact certificates from numerical evidence without
       deleting either.
-- [ ] Update paths only after import and result-file consumers are known.
-- [ ] Run all UV regressions.
+- [x] Update paths only after import and result-file consumers are known.
+- [x] Run all UV regressions.
 
 ### Phase 7 — Final reconciliation
 

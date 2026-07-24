@@ -17,8 +17,15 @@ import pathlib
 import sys
 from fractions import Fraction as F
 
-sys.path.insert(0, "../../code")
-sys.path.insert(0, ".")
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+AUDIT_VERIFICATION = (
+    REPO_ROOT / "audits" / "2026-07-23" / "verification"
+)
+VERIFICATION_DIR = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(LEGACY_CODE))
+sys.path.insert(0, str(AUDIT_VERIFICATION))
+sys.path.insert(0, str(VERIFICATION_DIR))
 
 from e1 import make_chain            # noqa: E402
 from sstar import window_data        # noqa: E402

@@ -25,8 +25,12 @@ import json
 import random
 import sys
 from fractions import Fraction as F
+from pathlib import Path
 
-sys.path.insert(0, "../../code")
+REPO_ROOT = Path(__file__).resolve().parents[3]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+LEGACY_RESULTS = REPO_ROOT / "experiments" / "legacy" / "results"
+sys.path.insert(0, str(LEGACY_CODE))
 
 from usflow import Instance  # noqa: E402
 from e1 import make_chain, sort_commodities  # noqa: E402
@@ -192,12 +196,13 @@ def main():
             run_one(inst, tag=f"fresh:{inst.name}")
 
     # loaded corpora (killing regime + S*-infeasible)
-    for fn in ["../../results/astress-s511.jsonl",
-               "../../results/astress-s512.jsonl",
-               "../../results/sstar-s211.jsonl",
-               "../../results/sstar-s212.jsonl",
-               "../../results/sstar-s213.jsonl",
-               "../../results/sstar-smoke.jsonl"]:
+    for name in ["astress-s511.jsonl",
+                 "astress-s512.jsonl",
+                 "sstar-s211.jsonl",
+                 "sstar-s212.jsonl",
+                 "sstar-s213.jsonl",
+                 "sstar-smoke.jsonl"]:
+        fn = LEGACY_RESULTS / name
         for r in corpus_records(fn, limit=80):
             inst, _xj = Instance.from_json(r["inst_json"])
             pw = [[F(w) for w in pl] for pl in r["pw"]]

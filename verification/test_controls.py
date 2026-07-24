@@ -15,8 +15,11 @@ With the true bound d_max both instances must certify `holds` (they are
 tight but not violated: t* = 0).
 """
 import sys
+from pathlib import Path
 
-sys.path.insert(0, __file__.rsplit("/", 1)[0])
+REPO_ROOT = Path(__file__).resolve().parents[1]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+sys.path.insert(0, str(LEGACY_CODE))
 import gen
 from usflow import Adversary
 

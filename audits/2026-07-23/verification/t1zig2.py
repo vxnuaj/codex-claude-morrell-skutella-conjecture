@@ -1,8 +1,8 @@
 """t1zig2.py — follow-ups to the V1 refutation.
 
 (a) Re-derive the four confirmed zigzag violations and PERSIST exact
-    certificates (instance JSON + exact commodity flows) to
-    results/t1zig-cert.jsonl.
+    certificates (instance JSON + exact commodity flows) to the
+    legacy-results file `t1zig-cert.jsonl`.
 (b) Attack the m=1 system V1' (mid cap q+1) with the same zigzag
     machinery — falsify-first on the audit's own V1' proof.
 (c) Test V3 (the JOINT statement that replaces T1-strong for m>=2):
@@ -15,9 +15,14 @@
 import json
 import sys
 from fractions import Fraction as F
+from pathlib import Path
 
-sys.path.insert(0, "../../code")
-sys.path.insert(0, ".")
+REPO_ROOT = Path(__file__).resolve().parents[3]
+LEGACY_CODE = REPO_ROOT / "experiments" / "legacy" / "code"
+LEGACY_RESULTS = REPO_ROOT / "experiments" / "legacy" / "results"
+VERIFICATION_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(LEGACY_CODE))
+sys.path.insert(0, str(VERIFICATION_DIR))
 
 import numpy as np  # noqa: E402
 from scipy import sparse  # noqa: E402
@@ -99,7 +104,7 @@ def v3_milp(inst, chain, x, x1, x2):
 
 
 def main():
-    out = open("../../results/t1zig-cert.jsonl", "w")
+    out = open(LEGACY_RESULTS / "t1zig-cert.jsonl", "w")
     print("=== (a) persist m>=2 V1 certificates + (c) V3 joint test ===")
     for demands, K in [((5, 5, 2), 11), ((7, 7, 3), 15),
                        ((11, 11, 4), 8), ((13, 13, 5), 9)]:

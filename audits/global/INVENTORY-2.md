@@ -1,4 +1,4 @@
-# Deliverable A (continued) — inventory C11–C30 and THEOREM.md items
+# Deliverable A (continued) — inventory C11–C30 and proofs/Msverify/EstablishedBounds/Proof.md items
 
 ## C11. Ultrathin identity
 
@@ -9,7 +9,7 @@
   $\tilde n_{\mathrm{lo}}(a)=1\Rightarrow n^0_{\mathrm{hi}}(a)\ge1$.
 - **Audited status: Verified algebraically** (all three parts re-derived; (a)
   needs the auxiliary implication $x<\rho_2\Rightarrow w>0$, which follows from
-  $\rho_1d_2<cd_1$ — included in MANUSCRIPT.md; (b) $x'+\ell<2e_3\le c$;
+  $\rho_1d_2<cd_1$ — included in proofs/Msverify/K3/Core/Proof.md; (b) $x'+\ell<2e_3\le c$;
   (c) $x'+\ell<c+\rho_2<2c$ and the $w+\ell\le\rho_2$ split).
 
 ## C12. Z-lemma, single-crossing case
@@ -24,7 +24,7 @@
   $\ge d_3$ through the single thin exit — contradiction). **GAP:** witnesses
   with $s\notin S$ (needing $\sum_{\delta^-(S)}n_{\mathrm{lo}}\ge1+q\mathbf
   1[t_1\in S]+\mathbf 1[t_2\in S]$) are not addressed by the manuscript
-  argument. See GAPS.md #G5. Downstream impact: low (used only to motivate the
+  argument. See audits/global/GAPS.md #G5. Downstream impact: low (used only to motivate the
   empirical $Z$-vacuity; not on the surviving critical path).
 
 ## C13. Per-cut triple-capacity theorem
@@ -56,7 +56,7 @@
   is a sum of 3 unit paths, arcs carrying 2 units are pairwise comparable
   (pigeonhole $2+2>3$; shared unit's path contains both), and pairwise
   comparability is a strict total order (antisymmetry and transitivity via
-  DAG reachability composition — spelled out in MANUSCRIPT.md, since
+  DAG reachability composition — spelled out in proofs/Msverify/K3/Core/Proof.md, since
   "comparable" is not transitive for arbitrary arc pairs in a DAG).
   The final application clause ("$\pi$ can ride the whole chain, only the
   sink-side assignment remains") is **Proof sketch** — it asserts a rerouting
@@ -86,7 +86,7 @@
   =d_2+d_3$, attained loading the two smallest demands). One presentational
   fix: the "(ii)-row" must be encoded as $n-Q-R\le q-1$ (this single linear
   row implies both the full-value rule and $n\le q+\mathbf 1_R$ for 0/1
-  points — audit note in MANUSCRIPT.md §7).
+  points — audit note in proofs/Msverify/K3/Core/Proof.md §7).
 
 ## C19. "Final reduction": $k=3\iff$ native no-gap
 
@@ -96,13 +96,13 @@
   exists) $\Rightarrow$ Conjecture 1 at $k=3$; this uses C18 (LP always
   feasible), the decomposition-extension argument (any $f_I\le n$ with the
   right divergence extends $\{Q,R\}$ to a decomposition of $n$ — written out
-  in MANUSCRIPT.md), units-of-$n$(3), C8 (amended), C9. **GAP (Part IV):** the
+  in proofs/Msverify/K3/Core/Proof.md), units-of-$n$(3), C8 (amended), C9. **GAP (Part IV):** the
   converse "Conjecture 1 at $k=3$ $\Rightarrow$ the T3 IP is feasible for
   every flow" was never proved: a final-good routing need not satisfy the
   lower-window row (L) with any admissible $n$. Consequently the
   "reformulation-invariance" claims (HANDOFF §§17–18) are also only one-way.
   The correct statement: native no-gap is a SUFFICIENT condition for $k=3$,
-  one possible route. See GAPS.md #G6.
+  one possible route. See audits/global/GAPS.md #G6.
 
 ## C20. Acyclicity shield
 
@@ -185,7 +185,7 @@
 - **Audited status:**
   - $m=1$, both cases ($s\in S$, $s\notin S$): **Proved on paper** — the
     audit re-derived both contradiction chains line-by-line and they are
-    correct (MANUSCRIPT.md §9 has the atomic rewrite with the full
+    correct (proofs/Msverify/K3/Core/Proof.md §9 has the atomic rewrite with the full
     terminal-membership case table).
   - $m\ge2$: **the audit constructs a complete proof** (previously open as
     F1), with explicit terminal-placement case tables for $s\in S$ and
@@ -195,7 +195,7 @@
     ($k+1<k/m$ resp. $k+1<(k+2)/m$ — impossible for $m\ge2$, $k\ge0$).
     Per process rule 2 this NEW derivation is labelled
     **Proved on paper (audit derivation; pending external review)** and was
-    falsify-first tested: `audit/code/fc_check.py`, 1110 flows including the
+    falsify-first tested: `audits/2026-07-23/verification/fc_check.py`, 1110 flows including the
     killing-regime corpora (astress-s511/512), the S*-infeasible corpus
     (sstar-s211/212/213), and c4d-s1-33, exhaustive exact-arithmetic cut
     enumeration, positive control fired 8464 times, ZERO violations —
@@ -210,9 +210,9 @@
   terminals outside $U^*$; in the operative placement
   ($t_1,t_2\in U^*$, $t_3\notin U^*$) conservation yields only
   $k\ge2$. The free-exit estimate does not follow. The correct per-placement
-  crossing demands are tabulated in OPEN-THEOREM.md.
+  crossing demands are tabulated in research/K3/JointSelection.md.
 
-## C28. T4 discretionary avoidance — **Open (F5)** (no written statement exists; the audit supplies the precise required statement in OPEN-THEOREM.md).
+## C28. T4 discretionary avoidance — **Open (F5)** (no written statement exists; the audit supplies the precise required statement in research/K3/JointSelection.md).
 
 ## C29. Excursion/backward-mass bound — **Open (F3)** (asserted only).
 
@@ -223,7 +223,7 @@
 
 ---
 
-## THEOREM.md items (support layer)
+## proofs/Msverify/EstablishedBounds/Proof.md items (support layer)
 
 | id | result | audited status | notes |
 |---|---|---|---|
@@ -234,7 +234,7 @@
 | T-B | chain-tail demands, any $k$ | **Proved on paper** | includes the open-regime reduction used by the $k=3$ program |
 | T-C | additive bound $d_{\max}+\sum_{i\ge3}d_{(i)}$ | **Proved on paper** | |
 | T-D′ | $k=3$ within $d_{\min}/3$ | **Proved on paper** | real-divisibility chain base; calculus of $\min(R(q_0),R(q_0{+}1))$ audited incl. the crossing value $d_3/(q_0{+}2)$ |
-| T-E | splice-closure equivalence | **Proved on paper** | both directions audited incl. the reverse-induction splice; note: extra sourceless vertices in the constructed DAG carry no flow (harmless) — recorded in MANUSCRIPT.md |
+| T-E | splice-closure equivalence | **Proved on paper** | both directions audited incl. the reverse-induction splice; note: extra sourceless vertices in the constructed DAG carry no flow (harmless) — recorded in proofs/Msverify/K3/Core/Proof.md |
 | T-F | dichotomy lemma ($k=3$ tree) | **Proved on paper** (necessity + width claims; audited via the deviation identity, $h$-integrality, and grid-offset pigeonhole) | on the superseded architecture; not on the surviving critical path |
 | T-PE | antichain bound (Prop E) | **Proved on paper** | |
 | T-PF | overlap bound (Prop F) | **Proved on paper** | |
@@ -244,7 +244,7 @@
 L-C4; A1$<$1; T2 hard steering; T3 margin box; S*; ($\alpha'$-a); SL-2R;
 SL-2R″; forced-full corollary (C25); $\pi$-escape count as written (C27);
 single-commodity local search; TDI/pure-matrix no-gap routes (above-native
-gap witnesses `results/t3gap-s972.jsonl`). All carry exact certificates or
+gap witnesses `experiments/legacy/results/t3gap-s972.jsonl`). All carry exact certificates or
 explicit counterexamples in the repository; statuses re-confirmed as
 **False** without re-litigating the certificates (spot-audited: C25, C27).
 
@@ -261,17 +261,17 @@ These entries supersede the older “Coverage Open”, “PC1(d) open”, and
   certificate with negative Farkas RHS.  **Status: Proved on paper
   (internally audited; pending external specialist review).**
   Dependencies: corrected REL, PRE, grouped conservation, ordered
-  branch/box rows, and target range facts.  Proof: `Q1-S2X.md`.
+  branch/box rows, and target range facts.  Proof: `proofs/Msverify/K3/Q1/S2X.md`.
 - **C32 (REL-PC1D and PC1D Coverage).**  A residual PC1 witness maps
   to the separate designated-exit model; its ordinary/terminal-thread
   two-state recurrence covers every finite word and terminal
   placement.  **Status: Proved on paper (internally audited; pending
   external specialist review).**  Dependencies: CAP-M1, PRE,
   Z-REGION, the three previously closed PC1 witness classes, and the
-  entry range/branch facts.  Proof: `Q1-PC1D.md`.
+  entry range/branch facts.  Proof: `proofs/Msverify/K3/Q1/PC1D.md`.
 - **C33 (Lemma OM / Q1).**  C31 and C32 close all Q1 branches.
   **Status: Proved on paper (internally audited; pending external
-  specialist review).**  Audit: `REVIEW-Q1-SESSION6.md`.
+  specialist review).**  Audit: `proofs/Msverify/K3/Q1/reviews/InternalAudit.md`.
 
 No C31–C33 statement depends on Q2.  Conversely, the
 \(m=1,q=1\) joint-selection assembly still depends on open Q2/PC2, so

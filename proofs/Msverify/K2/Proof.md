@@ -3,8 +3,8 @@
 *A formal, self-contained proof document. Status: rigorous, modulo one
 published theorem (Theorem 3.1 below), cited with its exact published
 statement. Companion machine verification: §8. Source collection:
-`solution/THEOREM.md` (unchanged); audit trail:
-`solution/audit/INVENTORY-2.md` (items T-L1, T-L2, T-A).*
+`proofs/Msverify/EstablishedBounds/Proof.md` (unchanged); audit trail:
+`audits/global/INVENTORY-2.md` (items T-L1, T-L2, T-A).*
 
 ---
 
@@ -257,7 +257,7 @@ $d_1\ge d_2>0$; the fixed commodity decomposition (Definition 1.3).
 reference papers (Dinitz–Garg–Goemans 1999; Morell–Skutella 2022;
 Traub–Vargas Koch–Zenklusen 2024; Almoghrabi–Skutella–Warode 2025/26;
 Swamy–Traub–Vargas Koch–Zenklusen 2026) and three live literature
-sweeps (2026-07-23; ledger in `solution/LIT.md`) found no resolution of
+sweeps (2026-07-23; ledger in `docs/LITERATURE.md`) found no resolution of
 the $k=2$ case and no additive-residual rounding argument; the
 conjecture is reported open in general and for every fixed $k$ as of
 2026-07-22. Novelty is claimed only relative to this corpus; the
@@ -276,12 +276,12 @@ of the cost conjectures (problem statement, §6).
 exactly: $e_1+\rho_1=d_1$. Any chain with $\rho_2>0$ would exceed
 $d_{\max}$ by $\rho_2$ — which is precisely why this argument yields
 $k=2$ (and chain-tail demand classes) but not general $k$; see
-`solution/THEOREM.md`, Remark 3.
+`proofs/Msverify/EstablishedBounds/Proof.md`, Remark 3.
 
 **Remark 7.4 (computational validation — evidence, not proof).**
-`solution/code/test_k2_theorem.py` validates the reduction end-to-end
+`verification/test_k2_theorem.py` validates the reduction end-to-end
 in exact rational arithmetic on hundreds of random instances; the MILP
-adversary (`solution/code/usflow.py`) certified `holds` on every $k=2$
+adversary (`experiments/legacy/code/usflow.py`) certified `holds` on every $k=2$
 instance tested, including variable-demand modes. Theorem 6.1 does not
 depend on any of this.
 
@@ -290,7 +290,7 @@ depend on any of this.
 ## 8. Machine verification (Lean 4)
 
 The reduction is machine-checked in
-`solution/audit/msverify/Msverify/K2.lean` (Lean 4 + Mathlib; compiles
+`proofs/Msverify/K2/K2.lean` (Lean 4 + Mathlib; compiles
 with zero `sorry`; axiom footprint
 `[propext, Classical.choice, Quot.sound]` only):
 
@@ -302,4 +302,4 @@ with zero `sorry`; axiom footprint
 
 Machine-checked scope = the reduction (this document's contribution);
 Lemma 2.1, Construction 5.1's flow-level steps, and Theorem 3.1 itself
-remain paper-level. See `solution/audit/LEAN-CORRESPONDENCE.md`.
+remain paper-level. See `archive/formalization/LEAN-CORRESPONDENCE.md`.

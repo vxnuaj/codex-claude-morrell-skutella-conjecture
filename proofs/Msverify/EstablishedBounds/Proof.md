@@ -266,7 +266,7 @@ tree:*
    the placement constraints of the four achievable
    $(\alpha, \beta)$-combinations, hence always contains one of them.*
 
-*Proof sketch (full derivations in NOTES-K3.md; each is three lines from
+*Proof sketch (full derivations in archive/failed-proof-attempts/NOTES-K3.md; each is three lines from
 the deviation identity $y^d_a - x_a = D_a + \sum_i \rho_i(\mathbf
 1_{P_i}(a) - p_i(a))$ and the $e_2$-integrality of $h$):* upper damage
 needs $D_a > e_1 - w(a)$ with $D_a = \sigma_a + e_1 - h_a$ and
@@ -288,7 +288,7 @@ the level-2 stage-B slack available where level 1 is blocked by
 conservation. Empirically: level 1 alone is feasible on $\approx 80\%$
 of flows (each such flow is then settled outright — every continuation
 of the tree below the steered $z$ is damage-free); the deterministic
-two-level algorithm (`code/t5rule.py`) is unbeaten on all 3,041 flows
+two-level algorithm (`experiments/legacy/code/t5rule.py`) is unbeaten on all 3,041 flows
 tested, including every adversarially constructed hard case.*
 
 **Status:** Theorem F and the reduction are proved; the coupled
@@ -347,13 +347,13 @@ germ of Theorem A, though the proof above took the algebraic route instead.
    chain-tail, or purely additive general-demand result appears there
    either, and the conjecture remains open in general per all sources
    found. A second sweep (2026-07-23, external search agent, key items
-   re-verified against arXiv directly; see `LIT.md`) added two adjacent but
+   re-verified against arXiv directly; see `docs/LITERATURE.md`) added two adjacent but
    non-overlapping items: Debgupta–Morell–Skutella, *Unsplittable
    Transshipments* (arXiv:2602.07230, ICALP 2026; one-sided $y < x +
    d_{\max}$ for the multi-source generalization — no two-sided or fixed-$k$
    claims in the abstract) and Alemán-Espinosa–Kumar (arXiv:2505.13635;
    outerplanar multicommodity, $\tfrac{18}{5} d_{\max}$). A third sweep the
-   same day (second agent; see `LIT.md` for full reconciliation) added the
+   same day (second agent; see `docs/LITERATURE.md` for full reconciliation) added the
    journal version of the planar paper (Traub–Vargas Koch–Zenklusen,
    *Math. Programming*, published 2026-07-22, extending to bounded genus) and
    Morell's 2025 PhD thesis (verified: consolidates only the classical
@@ -414,10 +414,10 @@ germ of Theorem A, though the proof above took the algebraic route instead.
    Corollary D guarantees deviation $\le 20$ on that instance; the actual
    optimum there is $6$.
 
-5. **Computational validation.** `code/test_k2_theorem.py` validates the
+5. **Computational validation.** `verification/test_k2_theorem.py` validates the
    reduction end-to-end in exact rational arithmetic on hundreds of random
    instances: every routing satisfying the divisible bounds w.r.t.
    $(x', e)$ also satisfies the Conjecture-1 bounds w.r.t. $(x, d)$, and such
    routings always existed. Independently, the MILP adversary
-   (`code/usflow.py`) certified `holds` on every $k=2$ instance tested,
+   (`experiments/legacy/code/usflow.py`) certified `holds` on every $k=2$ instance tested,
    including with demands ranging over all ratios (variable-demand mode).

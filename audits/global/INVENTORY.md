@@ -1,7 +1,7 @@
 # Deliverable A — Audited theorem inventory (k=3 program)
 
 *Audit session 2026-07-23. Auditor: adversarial re-derivation of every claim in
-`PROOF-K3.md` (primary) and its dependencies in `THEOREM.md`. Every status label
+`archive/failed-proof-attempts/PROOF-K3.md` (primary) and its dependencies in `proofs/Msverify/EstablishedBounds/Proof.md`. Every status label
 below was independently re-checked; the manuscript's own labels were NOT
 trusted. Status vocabulary (Part XX): Defined / Verified algebraically /
 Lean-verified / Proved on paper / Proof sketch / Partially proved /
@@ -10,7 +10,7 @@ Computationally supported / Open / False / Obsolete.*
 *Convention: "Proved on paper (audited)" means the auditor reconstructed a
 complete proof; where the manuscript's own text had a hole but a complete proof
 exists, the entry says so and the repaired proof appears in
-`MANUSCRIPT.md` with the repair stated as a separate lemma per Part III.*
+`proofs/Msverify/K3/Core/Proof.md` with the repair stated as a separate lemma per Part III.*
 
 Global setting for all entries (fixed once): finite DAG $D=(V,A)$, single
 source $s$, terminals $t_1,t_2,t_3$ (not necessarily distinct from each
@@ -22,7 +22,7 @@ fractional flow $x = x^1+x^2+x^3$ with commodity decomposition
 
 ---
 
-## D0. Definitions block (PROOF-K3.md "Setting") — **Defined** (audited, two clarifications required)
+## D0. Definitions block (archive/failed-proof-attempts/PROOF-K3.md "Setting") — **Defined** (audited, two clarifications required)
 
 | symbol | definition | audit note |
 |---|---|---|
@@ -41,8 +41,8 @@ fractional flow $x = x^1+x^2+x^3$ with commodity decomposition
 
 **Clarification 2 (regime reduction):** the restriction to the open regime is
 legitimate only because $d_3\mid d_2$ implies the $(d_2,d_3)$ tail is a
-divisibility chain, so Theorem B (THEOREM.md, audited below as T-B) settles
-that case. This reduction must be (and in MANUSCRIPT.md is) stated as an
+divisibility chain, so Theorem B (proofs/Msverify/EstablishedBounds/Proof.md, audited below as T-B) settles
+that case. This reduction must be (and in proofs/Msverify/K3/Core/Proof.md is) stated as an
 explicit lemma, not ambient prose.
 
 ---
@@ -56,7 +56,7 @@ explicit lemma, not ambient prose.
   at successor-closed $S$ with (implicitly) $s\notin S$. Successor-closed sets
   with $s\in S$ exist (e.g. $S=V$) and there the condition reads
   $\sum_{\delta^-(S)}n_{\mathrm{lo}}\le -b(S)=0$, which does NOT follow from the
-  written argument. **Repair (separate lemma, MANUSCRIPT.md Lemma U):** if
+  written argument. **Repair (separate lemma, proofs/Msverify/K3/Core/Proof.md Lemma U):** if
   $s\in S$ and $S$ is successor-closed then every vertex of $V\setminus S$ is
   unreachable from $s$, hence carries no flow and no $P_3$ arc, so
   $x'=\ell=0$ and $\beta=0$ on $\delta^-(S)$, giving $n_{\mathrm{lo}}=0$ there.
@@ -66,7 +66,7 @@ explicit lemma, not ambient prose.
 - **Hypotheses:** open regime; $m\ge2$; $P_3$ any $s$–$t_3$ path; DAG; the fixed
   commodity decomposition.
 - **Dependencies:** Hoffman/Gale feasibility for integral transshipment with
-  lower bounds (classical; must be cited precisely — see MANUSCRIPT.md §2),
+  lower bounds (classical; must be cited precisely — see proofs/Msverify/K3/Core/Proof.md §2),
   crossing identities (AL-3), unreachability lemma (Lemma U).
 - **Downstream:** construction case $m\ge2$; units-of-n; FINAL-CAP.
 - **Lean-suitable now?** The crossing identities and the ceiling arithmetic:
@@ -139,7 +139,7 @@ explicit lemma, not ambient prose.
     which for $\rho_2>c/2$ only yields $\kappa_{\min}\le2$. The claimed
     "$\le 1$" does not follow from $(\dagger)$ in the regime $m=1$,
     $\rho_2>c/2$, $t_2\in S$, $s \notin S$ — which is precisely the project's
-    known killing regime. See GAPS.md #G3.
+    known killing regime. See audits/global/GAPS.md #G3.
 - **Downstream:** "no thin arc forced to carry a $\{P_1,P_2\}$ pairing" —
   survives for $m\ge2$, $a\notin P_3$ only; the general form used by later
   assembly steps inherits the gap.
@@ -211,7 +211,7 @@ explicit lemma, not ambient prose.
   which holds automatically for decomposition pairs (C7 corollary). With
   (ii′) added, all remaining cases audited and correct (including the
   $w$/$\ell$ clipping and the $\pi$-substitution, which is exactly the window
-  hypothesis whether or not $a\in\pi$). See GAPS.md #G2.
+  hypothesis whether or not $a\in\pi$). See audits/global/GAPS.md #G2.
 - **Note (Part III):** hypothesis (i) is NOT used by the proof; recorded.
 - **Downstream:** sufficiency theorem; every assembly.
 
@@ -236,13 +236,13 @@ explicit lemma, not ambient prose.
   \mathbf 1_R$): if $a\in Q\cap R$ then $x_a\ge d_2$; if $a\in Q\cap\pi$
   then $x_a\ge d_3$. (Hence (iii) can bind only on window-violating arcs.)
 - **Audited status: Proved on paper** — re-derived from scratch (see
-  MANUSCRIPT.md §5): from $n_a\ge2$ on $Q\cap R$,
+  proofs/Msverify/K3/Core/Proof.md §5): from $n_a\ge2$ on $Q\cap R$,
   $\sigma\le c-w$ gives $x'\ge cn_a+e_3\mathbf 1_\pi-c+w\ge c+w$, and
   $x = x'+\rho_1p_1+\rho_2p_2 \ge c+w+\rho_1p_1+\rho_2p_2\ge c+\rho_2=d_2$
   using the pointwise identity $w+\rho_1p_1+\rho_2p_2\ge\rho_2$ (AL-4).
   The $Q\cap\pi$ case likewise with $n_a\ge1$, $\mathbf 1_\pi=1$:
   $x\ge e_3+\rho_2 \ge d_3$... audited variant: $x' \ge c + e_3 - c + w$;
-  full derivation in MANUSCRIPT.md. Both check.
+  full derivation in proofs/Msverify/K3/Core/Proof.md. Both check.
 
-*(Inventory continues in INVENTORY-2.md: C11–C30 and the THEOREM.md items
+*(Inventory continues in audits/global/INVENTORY-2.md: C11–C30 and the proofs/Msverify/EstablishedBounds/Proof.md items
 T-MS4, T-L1, T-L2, T-A, T-B, T-C, T-D′, T-E, T-F, T-PE, T-PF.)*

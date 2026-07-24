@@ -4,12 +4,12 @@
 addenda below).**  In the \(m=1,q=1\) decomposition, S2X-q1 and the
 residual PC1(d) crossing case—together Lemma OM / queue item Q1—are
 proved on paper and internally audited, pending external specialist
-review (`Q1-S2X.md`, `Q1-PC1D.md`,
-`REVIEW-Q1-SESSION6.md`).  Q2/PC2, the multi-relief covering
+review (`proofs/Msverify/K3/Q1/S2X.md`, `proofs/Msverify/K3/Q1/PC1D.md`,
+`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`).  Q2/PC2, the multi-relief covering
 induction, remains open.  Thus Conjecture JS at \(m=1,q=1\), \(k=3\),
 and Conjecture 1 remain open.
 
-All notation is MANUSCRIPT.md §0 (D0.1–D0.6). Fixed data: a finite DAG
+All notation is proofs/Msverify/K3/Core/Proof.md §0 (D0.1–D0.6). Fixed data: a finite DAG
 $D=(V,A)$; source $s$; terminals $t_1,t_2,t_3\ne s$; real demands
 $d_1\ge d_2\ge d_3>0$ with $d_3\nmid d_2$ (open regime — the complementary
 case is settled by Theorem B); a fractional flow $x=x^1+x^2+x^3$ with a
@@ -39,10 +39,10 @@ $\tilde b=b+\mathbf 1_s-\mathbf 1_{t_3}$.
 > (No thin-cap restriction is part of the statement; thin caps are a
 > PROVED device — Theorem FC — available to any proof attempt.)
 
-**Proved (MANUSCRIPT.md Theorems LS, UN, SUF/DA):** JS for a given
+**Proved (proofs/Msverify/K3/Core/Proof.md Theorems LS, UN, SUF/DA):** JS for a given
 $(instance, x)$ implies a final-good routing for $(instance, x)$; hence
 JS for all data implies Conjecture 1 at $k=3$. The converse implication
-is NOT known (GAPS.md #G6): JS is one sufficient route.
+is NOT known (audits/global/GAPS.md #G6): JS is one sufficient route.
 
 ## G.2 Exact negation
 
@@ -121,10 +121,10 @@ program's viability.
 - Construction pipeline realizations: 1,800+ runs incl. engineered
   adversaries (`t6pipe.py`, `pocket*.py`), all grade A, exact.
 - FINAL-CAP: 360/360 (project) + 1,110 flows exhaustive-cut audit
-  falsifier (`audit/code/fc_check.py`), zero violations.
+  falsifier (`audits/2026-07-23/verification/fc_check.py`), zero violations.
 - No LP/IP gap ever observed at native thresholds (160+ scans); gaps
   exist at inflated thresholds $\mu\ge3/2$ (3 witnesses preserved,
-  `results/t3gap-s972.jsonl`) — so no proof may rely on matrix form
+  `experiments/legacy/results/t3gap-s972.jsonl`) — so no proof may rely on matrix form
   alone.
 - Whole-conjecture adversary: ~5,000 instance certifications, no
   counterexample candidate ever.
@@ -221,13 +221,13 @@ current decomposition is:
 
 - **S2X-q1:** proved on paper for both source placements, all terminal
   placements, and all word lengths by the enhanced-run/four-level
-  potential (`Q1-S2X.md`).
+  potential (`proofs/Msverify/K3/Q1/S2X.md`).
 - **PC1 / PC1(d):** the three earlier witness classes plus the separate
   designated-exit REL-PC1D correspondence and terminal-thread
   max-plus proof close every witness class on paper
-  (`Q1-PC1D.md`).
+  (`proofs/Msverify/K3/Q1/PC1D.md`).
 - **Lemma OM / Q1:** proved on paper, internally audited, pending
-  external specialist review (`REVIEW-Q1-SESSION6.md`).
+  external specialist review (`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`).
 - **PC2 / Q2:** open.  Its deficit-1 lemma is false, and the replacement
   must couple each bad cut's deficit to the number of entries usable
   by one possibly weaving \(s\)-to-\(t_3\) path.

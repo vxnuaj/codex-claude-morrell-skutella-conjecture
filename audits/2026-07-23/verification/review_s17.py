@@ -18,6 +18,13 @@ from __future__ import annotations
 import itertools
 import sys
 from fractions import Fraction as F
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[3]
+Q1_VERIFICATION = (
+    REPO_ROOT / "proofs" / "Msverify" / "K3" / "Q1" / "verification"
+)
+sys.path.insert(0, str(Q1_VERIFICATION))
 
 from dichotomy_gate import t0_weights
 from dual_scan import wname

@@ -10,17 +10,17 @@ open. No counterexample found by ~5,000 exact certifications.
 | file | contents |
 |---|---|
 | [HANDOFF.md](HANDOFF.md) | **START HERE** — §0 executive summary: state, supersession guide, code map, next actions |
-| [PROOF-K3.md](PROOF-K3.md) | the k=3 candidate proof — the ROUND-3 section at the end OVERRIDES the closing appendices |
-| [THEOREM.md](THEOREM.md) | statements + proofs of the solid results (Theorems A, B, C, D′, E, F; k=2 proved) |
-| [LIT.md](LIT.md) | literature sweeps + internal review ledger (novelty status; verification discipline) |
-| [NOTES-K3.md](NOTES-K3.md) | historical k=3 program log (superseded; refutation ledgers remain valid) |
-| [REPORT.md](REPORT.md) | main report: rigor vs evidence, methodology, counterexample constraints |
-| [NOTES-H1.md](NOTES-H1.md) | the local-search program: proved reduction, refutation on long graphs |
-| [NEXT.md](NEXT.md) | **the live k=3 roadmap** (post-audit critical path by regime; order of attack T1–T5) |
-| [NEXT-OLD.md](NEXT-OLD.md) | superseded pre-execution plan (historical; fallback routes in its §4 remain valid) |
-| [audit/](audit/) | **AUDITOR.md deliverables A–H** — audited inventory, clean manuscript, gaps, dependency graph, Lean project, open theorem, targets (start at audit/README.md) |
-| [code/](code/) | all code (map below + HANDOFF §0 for the 2026-07-23 additions) |
-| [results/](results/) | campaign logs, summary + results-file inventory (`SUMMARY.md`) |
+| [PROOF-K3.md](../../failed-proof-attempts/PROOF-K3.md) | the k=3 candidate proof — the ROUND-3 section at the end OVERRIDES the closing appendices |
+| [THEOREM.md](../../../proofs/Msverify/EstablishedBounds/Proof.md) | statements + proofs of the solid results (Theorems A, B, C, D′, E, F; k=2 proved) |
+| [LIT.md](../../../docs/LITERATURE.md) | literature sweeps + internal review ledger (novelty status; verification discipline) |
+| [NOTES-K3.md](../../failed-proof-attempts/NOTES-K3.md) | historical k=3 program log (superseded; refutation ledgers remain valid) |
+| [REPORT.md](../../reports/REPORT.md) | main report: rigor vs evidence, methodology, counterexample constraints |
+| [NOTES-H1.md](../../failed-proof-attempts/NOTES-H1.md) | the local-search program: proved reduction, refutation on long graphs |
+| [NEXT.md](../../../docs/ROADMAP.md) | **the live k=3 roadmap** (post-audit critical path by regime; order of attack T1–T5) |
+| [NEXT-OLD.md](../../old-roadmaps/NEXT-OLD.md) | superseded pre-execution plan (historical; fallback routes in its §4 remain valid) |
+| [audit/](../../../audits/) | **AUDITOR.md deliverables A–H** — audited inventory, clean manuscript, gaps, dependency graph, Lean project, open theorem, targets (start at audit/README.md) |
+| [code/](../../../experiments/legacy/code/) | all code (map below + HANDOFF §0 for the 2026-07-23 additions) |
+| [results/](../../../experiments/legacy/results/) | campaign logs, summary + results-file inventory (`SUMMARY.md`) |
 
 ## Code map
 

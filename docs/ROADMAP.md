@@ -59,8 +59,8 @@ Status and gates:
   independent state recurrence through length 6: 2,594,685 cases,
   zero invariant failures.
 - Full proof and audit:
-  `audit/Q1-S2X.md`, `audit/Q1-PC1D.md`,
-  `audit/REVIEW-Q1-SESSION6.md`, MANUSCRIPT §§17.5–18.
+  `proofs/Msverify/K3/Q1/S2X.md`, `proofs/Msverify/K3/Q1/PC1D.md`,
+  `proofs/Msverify/K3/Q1/reviews/InternalAudit.md`, MANUSCRIPT §§17.5–18.
 
 No k=3 resolution follows: Q2 is still required.
 
@@ -74,15 +74,15 @@ lemma is FALSE.** Exact flow realization `nu3-ferry` (demands
 (9,8,5), m=q=1) has a cut with v₀(S)=2 — a weaving commodity-3 path
 re-enters S four times (trunk ñ_lo=3 + three ferry re-entries ñ_lo=1
 vs four mid exits, b(S)=0). Certificates:
-`results/nu2-deficit2-cert.jsonl` (ordered model, exact),
-`results/nu3-deficit2-flow.jsonl` (flow level, exact, audited
+`research/K3/Q2/certificates/nu2-deficit2-cert.jsonl` (ordered model, exact),
+`research/K3/Q2/certificates/nu3-deficit2-flow.jsonl` (flow level, exact, audited
 primitives, exhaustive cuts, control passed). The old "max deficit 1"
 empirics were a random-sweep artifact. PC2 itself is NOT refuted: the
 same weaving π relieves the cut up to 4 times (multi-relief).
 MANUSCRIPT §15 session-5 addendum has the full record.
 Remaining, precisely:
 1. ~~Deficit-1 lemma~~ **REFUTED** (above). Deficit-3 OM hunt
-   COMPLETE (`audit/code/nu3b.py`, 4.76M LPs): 26 deficit-3
+   COMPLETE (`research/K3/Q2/verification/nu3b.py`, 4.76M LPs): 26 deficit-3
    configurations exist at (9,9,5) with all terminals inside S
    (b(S)=−2) — so "v₀ ≤ 2" is dead too; no constant bound. The
    replacement target is the structural bound
