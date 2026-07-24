@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-07-23 audit; session-5/round-8 supplement",
+    "generated": "2026-07-24 audit; Theorem F correction supplement",
     "statuses": ["defined", "verified-algebraically", "lean-verified", "proved-on-paper", "proved-pending-review", "proof-sketch", "partially-proved", "computationally-supported", "open", "false", "obsolete", "external-axiom"]
   },
   "nodes": {
@@ -77,7 +77,10 @@
     "TCadd": {"name": "Theorem C (additive)", "status": "proved-on-paper"},
     "TDp": {"name": "Corollary D' (dmin/3)", "status": "proved-on-paper"},
     "TE": {"name": "Theorem E (splice)", "status": "proved-on-paper"},
-    "TF": {"name": "Theorem F (dichotomy)", "status": "proved-on-paper", "note": "superseded architecture"},
+    "TF": {"name": "Corrected Theorem F' (per-arc dichotomy)", "status": "lean-verified", "note": "original parts (3)-(4) corrected; conditional reduction only; universal coupled feasibility open"},
+    "TFOld": {"name": "Original Theorem F as printed", "status": "false", "note": "four exact arithmetic/fixed-peel defects; retained as labeled history"},
+    "TFCR": {"name": "Theorem F' conditional constrained-rounding corollary", "status": "lean-verified"},
+    "TFCF": {"name": "universal sharing-aware coupled feasibility premise", "status": "open", "note": "stronger window-only variants false"},
     "TPE": {"name": "Prop E", "status": "proved-on-paper"},
     "TPF": {"name": "Prop F", "status": "proved-on-paper"}
   },
@@ -125,7 +128,10 @@
     ["JS", "F2pi"], ["JS", "F4"], ["JS", "F5"], ["F2pi", "F3x"],
     ["TL2", "MS4"], ["TL2", "TL1"],
     ["TA", "TL2"], ["TB", "TL2"], ["TCadd", "TL2"], ["TCadd", "TL1"], ["TDp", "TL2"], ["TDp", "TL1"],
-    ["TE", "F1"], ["TPE", "F1"], ["TPF", "F1"]
+    ["TE", "F1"],
+    ["TF", "TL2"], ["TF", "MS4"],
+    ["TFCR", "TF"], ["TFCF", "TF"],
+    ["TPE", "F1"], ["TPF", "F1"]
   ],
   "edge_semantics": "X depends on Y for [X, Y]"
 }

@@ -18,6 +18,8 @@ Archive map:
 - [`formalization/`](formalization/): the unchanged pre-migration
   paper-to-Lean correspondence and generated template README;
 - [`project-policy/`](project-policy/): byte-identical baseline project
-  policy retained before the root policy was normalized.
+  policy retained before the root policy was normalized;
+- [`superseded-proofs/`](superseded-proofs/): byte-identical proof
+  compendia retained before later mathematical corrections.
 
 No archived substantive file was deduplicated or discarded.

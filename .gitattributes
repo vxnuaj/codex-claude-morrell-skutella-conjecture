@@ -1,0 +1,2 @@
+# Byte-identical historical snapshots intentionally retain source whitespace.
+archive/superseded-proofs/** -whitespace

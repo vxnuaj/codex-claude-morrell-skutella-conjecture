@@ -122,7 +122,10 @@ node is promoted.
 | T-B (chain tail) | T-L2 | Lemma R (k=3 scope) |
 | T-C, T-D′ | T-L2, T-L1 | — |
 | T-E (splice equivalence) | F1 | — |
-| T-F (dichotomy) | T-L2 identities, MS4-tree | (superseded architecture) |
+| T-F′ (corrected per-arc dichotomy) | T-L2 identities, MS4-tree scalar invariants | T-F′-CR |
+| T-F-old (original printed statement) | — | FALSE; no live downstream use |
+| T-F′-CR (conditional reduction) | T-F′ | good leaf, conditional on T-F-CF |
+| T-F-CF (universal coupled feasibility) | T-F′ | OPEN; would activate T-F′-CR for every flow |
 | T-PE, T-PF | F1 | — |
 
 ## Invalidations performed by this audit (Part V: recomputed, not patched)

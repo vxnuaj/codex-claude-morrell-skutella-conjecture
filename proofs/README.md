@@ -8,7 +8,7 @@ proof.
 | Package | Paper status | Lean status |
 |---|---|---|
 | [`Msverify/K2/`](Msverify/K2/) | `k=2` proved on paper | project reduction partially Lean-verified; published MS4 is an explicit hypothesis |
-| [`Msverify/EstablishedBounds/`](Msverify/EstablishedBounds/) | Theorems A–F proved on paper as individually stated | generally not Lean-verified |
+| [`Msverify/EstablishedBounds/`](Msverify/EstablishedBounds/) | Theorems A–E proved on paper; corrected Theorem F′ proved | Theorem F′ fully Lean-verified; A–E generally not |
 | [`Msverify/K3/Core/`](Msverify/K3/Core/) | audited core lemmas; open obligations explicitly separated | selected foundational/scalar lemmas only |
 | [`Msverify/K3/Q1/`](Msverify/K3/Q1/) | proved on paper, internally audited, pending external specialist review | not Lean-verified |
 | [`Msverify/Shared/`](Msverify/Shared/) | shared definitions and lemmas | selected lemmas Lean-verified |

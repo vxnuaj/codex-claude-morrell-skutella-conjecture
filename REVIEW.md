@@ -17,11 +17,14 @@ does **not** claim that the \(k=3\) case or Conjecture 1 is solved.
   \(d_{\min}/3\) bound for \(k=3\), and the splice-closure equivalence** have
   complete paper proofs that survived the repository audit. None has a full
   Lean formalization.
-- **Theorem F should not currently be called proved.** Its canonical
-  write-up is expressly a proof sketch and uses the false displayed bound
-  \(w+\ell\le\rho _2-\rho _1\). The width conclusions look locally
-  repairable from the valid bound \(w+\ell\le\rho _2<e_3\), but that repair
-  must be written and audited.
+- **Corrected Theorem F′ is formally Lean-verified.** The fresh audit found
+  that the original theorem was false as written, not merely underproved:
+  its unconditional \(w+\ell\) bound, width lower bound, “nearest grid”
+  gloss, and joint-gap/fixed-peel interpretation all fail. The replacement
+  proves every upper/lower membership case from
+  \(w+\ell\le\rho _2<e_3\). Its conditional constrained-rounding
+  implication is also verified; universal coupled feasibility remains
+  open.
 - **The core \(k=3\) support layer contains many sound paper lemmas**, and
   FINAL-CAP survived two independent adversarial reviews. The surviving
   lemmas do not prove joint path selection.
@@ -37,13 +40,13 @@ does **not** claim that the \(k=3\) case or Conjecture 1 is solved.
   presently an unsupported/open claim.
 - **\(k=3\) is open; the general conjecture is open.** Native no-gap and
   joint selection are sufficient routes only. Their converses are not known.
-- The Lean project compiles without `sorry` or custom axioms, but it is a
-  deliberately partial formalization. `OpenObligations.lean` proves only a
-  registry marker `True`; it does not formalize or prove the open
-  propositions.
+- The Lean project compiles without `sorry` or custom axioms. It now fully
+  verifies corrected B10 and conditional B11, but remains deliberately
+  partial elsewhere. `OpenObligations.lean` proves only a registry marker
+  `True`; it does not formalize or prove the open propositions.
 
-Ledger count: **175 distinct results** after deduplication—75 proven with
-sufficient confidence, 20 requiring fresh review, 21 open, 23 false, and
+Ledger count: **177 distinct results** after deduplication—77 proven with
+sufficient confidence, 19 requiring fresh review, 21 open, 24 false, and
 36 obsolete. These counts classify mathematical statements, not files;
 different write-ups of the same theorem are intentionally one result.
 
@@ -546,43 +549,88 @@ not prove either side.
 **Missing:** a proof/counterexample, equivalently one for Conjecture 1, and
 Lean.
 
-#### B10. Theorem F — \(k=3\) dichotomy lemma
+#### B10. Corrected Theorem F′ — \(k=3\) per-arc dichotomy
 
-**Status:** Requires fresh review.
+**Status:** Proven with sufficient confidence; formally Lean-verified.
 
-Parts (1)--(2), the per-arc necessity conditions, are plausible and were
-historically rederived from the deviation identity. Parts (3)--(4) are
-presented only as a proof sketch. More importantly, the canonical text uses
+The exact replacement proves all four upper-membership cases and all four
+lower-membership cases. Upper damage requires
+\(a\in P_1\cap P_2\), \(w>0\),
+\(\sigma>e_2-w\), and \(\alpha>e_3-w\). Lower damage has the stronger
+necessary conclusion \(a\notin P_1\cup P_2\), together with
+\(\ell>0\), \(\sigma<\ell-e_2\), and \(\alpha<\ell-e_3\).
+The corrected arithmetic is
 \[
- w+\ell\le\rho_2-\rho_1,
+ w+\ell\le\rho_2<e_3.
 \]
-which is false in general (for example \(p_1=p_2=0\) gives
-\(w=\rho_2,\ell=0\)). The desired width conclusions appear to follow from
-the valid \(w+\ell\le\rho_2<e_3\): if both unclipped expressions are
-positive their sum is \(\rho_2-\rho_1\le\rho_2\), while if at most one is
-positive that term is individually at most \(\rho_2\). But that corrected
-derivation and the four-combination placement argument have not been
-written and freshly audited.
+It gives the exact level-1 direction characterizations and the abstract
+adjacent-\(e_2\)-grid arithmetic. Fixed-peel support compatibility is not
+silently inferred from that abstract arithmetic.
 
-**Sources/dependencies:** EstablishedBounds Theorem F and the historical
-damage analysis in `NOTES-K3.md`.
+**Sources/dependencies:** the standalone formal proof
+[`proofs/Msverify/EstablishedBounds/TheoremF.md`](proofs/Msverify/EstablishedBounds/TheoremF.md),
+Lean file
+[`proofs/Msverify/EstablishedBounds/TheoremF.lean`](proofs/Msverify/EstablishedBounds/TheoremF.lean),
+and the archived historical damage analysis in
+`archive/failed-proof-attempts/NOTES-K3.md`.
+
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
+**Missing:** none for the corrected per-arc theorem. Universal coupled
+feasibility is the separate B11a statement below.
+
+#### B10x. Original Theorem F as printed
+
+**Status:** False.
+
+Four exact defects are documented: the unconditional
+\(w+\ell\le\rho_2-\rho_1\) assertion, its displayed width bound, the
+“nearest grid point” gloss, and the \(e_2-e_3\) joint-gap/fixed-peel
+interpretation. The Markdown note gives rational counterexamples and a
+valid \(e_2=e_3\) boundary leaf; Lean verifies each refutation.
+
+**Sources/dependencies:** B10, TheoremF §7, and the byte-identical archived
+pre-repair compendium
+[`archive/superseded-proofs/EstablishedBounds-Proof-before-Theorem-F-repair.md`](archive/superseded-proofs/EstablishedBounds-Proof-before-Theorem-F-repair.md).
+
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
+**Missing:** none; the false text is retained only as labeled history.
+
+#### B11. Theorem F′ conditional constrained-rounding corollary
+
+**Status:** Proven with sufficient confidence; formally Lean-verified.
+
+The exact theorem says that a globally compatible leaf satisfying
+\[
+\begin{aligned}
+a\in P_1\cap P_2&\Longrightarrow \sigma_a\le e_2-w(a),\\
+a\notin P_2&\Longrightarrow \sigma_a\ge\ell(a)-e_2
+\end{aligned}
+\]
+is damage-free on every arc. B10 contradicts either inequality whenever
+the corresponding strict damage occurs. The global implication is
+formalized over arbitrary instance, flow, leaf, and arc types.
+
+**Sources/dependencies:** B10 and TheoremF §8; Lean declarations
+`good_of_coupled_safe` and `coupled_constrained_rounding_reduction`.
+
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
+**Missing:** none for the conditional implication.
+
+#### B11a. Universal coupled-feasibility premise
+
+**Status:** Open. This is the separate assertion that every \(k=3\)
+fractional flow has a peel-and-round leaf satisfying B11's coupled
+inequalities on every arc.
+
+**Sources/dependencies:** B10--B11 and the historical \(S^*/S^{**}\)
+program in `archive/failed-proof-attempts/NOTES-K3.md`. Exact
+counterexamples refute stronger window-only variants but do not decide this
+mixed sharing-aware premise.
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** replace the false inequality, write every necessity and
-grid-placement case without “proof sketch,” adversarially review the repaired
-statement, then formalize it.
-
-#### B11. Theorem F conditional constrained-rounding corollary
-
-**Status:** Open. It is a sufficient proof architecture, not a theorem that
-the required coupled rounding is always feasible.
-
-**Sources/dependencies:** the corollary following Theorem F in
-EstablishedBounds. Later counterexamples kill several stronger window-only
-versions.
-
-**Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** the global coupled-feasibility proof; B10 must first be repaired.
+**Missing:** a full existence proof or an exact counterexample to the
+sharing-aware universal statement. Proving B11a would be substantive new
+\(k=3\) progress; B11 does not assume it as an axiom.
 
 #### B12. Proposition E — antichain bound for heavily loaded arcs
 
@@ -2161,9 +2209,11 @@ This is the order in which unchecked gates should be attacked; it follows
 dependencies and does not optimize for an optimistic resolution.
 
 1. **Correct the record before proving anything new.**
-   Repair B10's false \(w+\ell\) line and downgrade/withdraw Q2-08 everywhere
-   it is asserted. Rationalize Q2-07 before calling deficit two false.
-   Rationalize H04 before calling the strict-local-minimum hypothesis false.
+   B10/B11 are now complete with the false original claims separately
+   certified as B10x and universal feasibility isolated as B11a. The
+   remaining record repairs are to downgrade/withdraw Q2-08 everywhere it
+   is asserted, rationalize Q2-07 before calling deficit two false, and
+   rationalize H04 before calling the strict-local-minimum hypothesis false.
 2. **Finish the foundational Lean layer.**
    Formalize F02, F03, F05, F06, then E01/E02 interfaces. These unlock the
    graph-level versions of K01--K03, K12--K13, and K20.
@@ -2190,13 +2240,16 @@ dependencies and does not optimize for an optimistic resolution.
 
 ## Source-completeness audit
 
-The pre-review tree contains 67 tracked Markdown files and 8 tracked Lean
-files (counting the tracked `AGENTS.md` symlink separately). Every one is
-accounted for below. Duplicate statements were assigned one result ID above;
-historical labels were checked against their superseding audit rather than
-copied. Python and certificate artifacts were inspected where a result above
-relies on them; they are evidence/counterexample payloads, not independent
-all-instance theorem sources.
+The pre-review tree contained 67 tracked Markdown files and 8 tracked Lean
+files (counting the tracked `AGENTS.md` symlink separately). `REVIEW.md`
+added one Markdown file; the B10/B11 completion pass added three Markdown
+files and one Lean file. The current census is therefore 71 Markdown files
+and 9 Lean files. Every one is accounted for below. Duplicate statements
+were assigned one result ID above; historical labels were checked against
+their superseding audit rather than copied. Python and certificate artifacts
+were inspected where a result above relies on them; they are
+evidence/counterexample payloads, not independent all-instance theorem
+sources.
 
 ### Root policy, migration, and navigation files
 
@@ -2221,8 +2274,11 @@ one of the 75 preexisting sources counted above.
 ```text
 proofs/README.md
 proofs/Msverify.lean
+proofs/Msverify/EstablishedBounds/Formalization.md
 proofs/Msverify/EstablishedBounds/Proof.md
 proofs/Msverify/EstablishedBounds/README.md
+proofs/Msverify/EstablishedBounds/TheoremF.lean
+proofs/Msverify/EstablishedBounds/TheoremF.md
 proofs/Msverify/K2/Formalization.md
 proofs/Msverify/K2/K2.lean
 proofs/Msverify/K2/Proof.md
@@ -2247,8 +2303,9 @@ proofs/Msverify/Shared/README.md
 
 Disposition:
 
-- EstablishedBounds is B01--B13 plus external input E03; the problem
-  appendix supplies B14--B16.
+- EstablishedBounds is B01--B13, B10x, B11a, plus external input E03; the
+  problem appendix supplies B14--B16. Its exact Python adversarial gate is
+  `proofs/Msverify/EstablishedBounds/verification/theorem_f_exact.py`.
 - K2 duplicates F02--F03 and B01--B03 at greater expository depth; its exact
   Lean limitations are recorded in those entries.
 - K3 Core is F01--F14, K01--K46, the historical Q1 template entries,
@@ -2299,8 +2356,10 @@ Disposition:
   for K20, K36--K40, F12--F14, and Q1-03--Q1-13.
 - INVENTORY/INVENTORY-2/GAPS were treated as indices, not authorities.
   Their C1--C33 and G1--G16 claims are all represented above. In particular,
-  inherited “proved” labels were overridden for B10, K30--K31, K41--K46,
-  Q2-03, and Q2-08 where the actual argument did not support them.
+  the inherited “proved” label for the original B10 text is replaced by the
+  B10/B10x correction record; inherited labels are also overridden for
+  K30--K31, K41--K46, Q2-03, and Q2-08 where the actual argument did not
+  support them.
 
 ### Problem, literature, dependency, roadmap, and status files
 
@@ -2345,12 +2404,16 @@ archive/sessions/README.md
 archive/sessions/pre-audit/HANDOFF.md
 archive/sessions/pre-audit/SOLUTION-README.md
 archive/sessions/session-5/HANDOFF.md
+archive/superseded-proofs/EstablishedBounds-Proof-before-Theorem-F-repair.md
 ```
 
 Disposition:
 
 - `NOTES-H1.md` is H01--H05.
 - `NOTES-K3.md` is H06--H23 plus historical antecedents of B10--B11.
+- `EstablishedBounds-Proof-before-Theorem-F-repair.md` is the byte-identical
+  pre-repair source for B10x; its SHA-256 is retained so the mathematical
+  correction loses no historical information.
 - `PROOF-K3.md` is the superseded source for K01--K35 and H24--H29; every
   false closing claim is separated from the surviving local lemma above.
 - `LEAN-CORRESPONDENCE.md` is the basis for every `L` judgment; the template
@@ -2380,7 +2443,7 @@ H21, H28, K05, K38--K39, Q1's finite gates, and Q2-05--Q2-07.
 
 ## Lean coverage audit
 
-The eight preexisting Lean sources are:
+The eight pre-review Lean sources are:
 
 ```text
 proofs/Msverify.lean
@@ -2393,8 +2456,17 @@ proofs/Msverify/Shared/FiniteSumEquality.lean
 research/K3/Q2/OpenObligations.lean
 ```
 
+The B10/B11 pass adds:
+
+```text
+proofs/Msverify/EstablishedBounds/TheoremF.lean
+```
+
 Exact conclusions:
 
+- Corrected B10 and conditional B11 are exact full matches over every
+  linear ordered field. The same file Lean-checks B10x's rational
+  counterexamples and fixed-peel boundary leaf.
 - Fully matched theorem: F04 crossing identity and its
   successor-closed corollary.
 - Exact reusable engine but missing Markdown gate: F07.
@@ -2403,8 +2475,9 @@ Exact conclusions:
   graph theorem.
 - Scalar/partial \(k=3\) fragments: F08, F09(a), K13(1), K18, and the
   scalar pieces of K20.
-- No Lean proof of B03--B17 as graph-level results, K01--K46 as complete
-  graph/path theorems, Q1, Q2, JS, \(k=3\), or Conjecture 1.
+- No Lean proof of B03--B09 or B12--B17 as graph-level results,
+  B11a, K01--K46 as complete graph/path theorems, Q1, Q2, JS, \(k=3\),
+  or Conjecture 1.
 - `OpenObligations.lean` certifies no mathematical open proposition.
 
 ## Omission and consistency checks to rerun after edits

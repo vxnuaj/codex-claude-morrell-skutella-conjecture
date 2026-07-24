@@ -31,6 +31,12 @@ ALLOWED_MISSING_HEADINGS = {
         "Audit directory — <PATH>.md deliverables (2026-07-23)"
     },
 }
+ARCHIVED_BASELINE_COPIES = {
+    "solution/THEOREM.md": (
+        "archive/superseded-proofs/EstablishedBounds-Proof-before-Theorem-F-repair.md",
+        "7c7edff:proofs/Msverify/EstablishedBounds/Proof.md",
+    ),
+}
 
 
 def git_blob(blob: str) -> bytes:
@@ -82,6 +88,7 @@ def main() -> None:
     python_symbols_checked = 0
     markdown_documents = 0
     lowest_markdown_retention = 1.0
+    archived_baselines = 0
 
     for row in manifest:
         before = git_blob(row["source_git_blob"])
@@ -92,6 +99,20 @@ def main() -> None:
             edited += 1
 
         source = row["source_path"]
+        retained_after = after
+        if source in ARCHIVED_BASELINE_COPIES:
+            archive_path, pre_repair_revision = ARCHIVED_BASELINE_COPIES[source]
+            archived = (ROOT / archive_path).read_bytes()
+            expected = subprocess.check_output(
+                ["git", "show", pre_repair_revision], cwd=ROOT
+            )
+            if archived != expected:
+                raise SystemExit(
+                    f"archived pre-repair copy is not byte-identical: {source}"
+                )
+            retained_after = archived
+            archived_baselines += 1
+
         if source.endswith(".lean"):
             old = set(LEAN_DECL.findall(before.decode("utf-8")))
             new = set(LEAN_DECL.findall(after.decode("utf-8")))
@@ -114,7 +135,7 @@ def main() -> None:
 
         if source.endswith(".md") and source != "CLAUDE.md":
             old_text = before.decode("utf-8")
-            new_text = after.decode("utf-8")
+            new_text = retained_after.decode("utf-8")
             old_headings = normalized_headings(old_text)
             new_headings = normalized_headings(new_text)
             allowed = ALLOWED_MISSING_HEADINGS.get(source, set())
@@ -143,7 +164,8 @@ def main() -> None:
         f"{python_symbols_checked} Python definitions/classes retained; "
         f"{markdown_documents} Markdown heading sets retained "
         f"(minimum token retention {lowest_markdown_retention:.2%}); "
-        "baseline policy archived byte-identically"
+        f"{archived_baselines} mathematically superseded source(s) archived "
+        "byte-identically; baseline policy archived byte-identically"
     )
 
 

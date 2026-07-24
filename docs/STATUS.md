@@ -21,12 +21,18 @@ counterexample is known in this project.
   the `k=3` case is known within `d_min/3` beyond the conjectured bound.
 - **Theorem E (ordered splice-closed path-system equivalence): proved on
   paper.**
-- **Theorem F (the `k=3` dichotomy lemma): proved on paper for its stated
-  necessity/window conclusions; it belongs to a superseded proof
-  architecture.
+- **Corrected Theorem F′ (the `k=3` per-arc dichotomy): formally
+  Lean-verified.** The original Theorem F was false as written; its
+  unconditional window-sum bound, “nearest grid” gloss, and level-2 gap
+  claim have exact counterexamples. The repaired necessity theorem and
+  conditional constrained-rounding implication are proved. Universal
+  coupled feasibility remains open, so this result does not prove
+  `k=3`.
 
 The complete compendium is
 [`proofs/Msverify/EstablishedBounds/Proof.md`](../proofs/Msverify/EstablishedBounds/Proof.md).
+The authoritative corrected proof is
+[`proofs/Msverify/EstablishedBounds/TheoremF.md`](../proofs/Msverify/EstablishedBounds/TheoremF.md).
 
 ## The `k=3`, `m=1`, `q=1` program
 
@@ -47,11 +53,12 @@ The remaining open program is indexed at
 
 ## Formal verification
 
-The Lean project compiles with zero `sorry`. It verifies selected
-foundational cut identities, scalar safety algebra, part of the
-units-of-`n` theorem, closing FINAL-CAP arithmetic, and the project
-reduction for `k=2`. It does not verify the full K3 manuscript, Q1,
-Q2, or the general conjecture.
+The Lean project compiles with zero `sorry`. It fully verifies corrected
+Theorem F′ and its conditional constrained-rounding corollary. It also
+verifies selected foundational cut identities, scalar safety algebra,
+part of the units-of-`n` theorem, closing FINAL-CAP arithmetic, and the
+project reduction for `k=2`. It does not verify universal coupled
+feasibility, the full K3 manuscript, Q1, Q2, or the general conjecture.
 
 Exact paper-to-Lean scope is recorded in package-level
 `Formalization.md` files.

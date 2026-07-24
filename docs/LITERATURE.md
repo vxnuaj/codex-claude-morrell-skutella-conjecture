@@ -116,9 +116,11 @@ public claim.
 - Frontier: exact ±d_max on series-parallel digraphs (all k, multiflow)
   and planar single-source DAGs (+ genus extension). Our counterexample
   constraints (nonplanar, non-series-parallel) already reflect this.
-- Theorems A/B/C/D'/E/F and the Hoffman/grid/(α′-a) program: still
-  absent from the indexed literature per both sweeps (absence claims
-  remain "reported").
+- Theorems A/B/C/D'/E and corrected F′, together with the
+  Hoffman/grid/(α′-a) program: still absent from the indexed literature
+  per both sweeps (absence claims remain "reported"). This is a novelty
+  record only; F′ is a conditional per-arc theorem and does not prove
+  universal coupled feasibility.
 - Methodological note (GPT 5.5): the series-parallel paper's local
   invariant "≤ 2 commodities fractionally interacting per component" is
   the closest published relative of a commodity-count reduction —

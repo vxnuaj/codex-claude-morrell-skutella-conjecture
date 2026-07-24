@@ -229,74 +229,31 @@ the "crossover" mechanism that defeats all known counterexample attempts:
 interleaving element-sharing (which raises discrepancy in unrestricted set
 systems) automatically enriches the path sets (which lowers it).
 
-## Theorem F: the Dichotomy Lemma for k = 3 (proved 2026-07-23)
+## Theorem F: superseded original and corrected theorem
 
-Setting: k=3, floor chain $e_3 \mid e_2 \mid e_1$, $\rho_1 = d_1 - e_1$,
-$\rho_2 = d_2 - e_2 \in (0, e_3)$, $\rho_3 = 0$; the peel-and-round tree
-of MS Theorem 4 (round $x'$ to an $e_3$-grid box flow $z$; peel $P_3$;
-round to an $e_2$-grid box flow $g$; peel $P_2$; every $s$–$t_1$ path of
-$h = g - e_2\mathbf 1_{P_2}$, together with arcs at full value $e_1$, is
-an admissible $P_1$). Write $\alpha_a = (z-x')_a$,
-$\beta_a = (g - z + e_3\mathbf 1_{P_3})_a$; grid bounds give
-$\alpha_a \in \{-f_a,\, e_3 - f_a\}$ ($f_a$ = the $e_3$-fractional part of
-$x'_a$) and $|\beta_a| \le e_2 - e_3$. Damage windows:
-$w(a) = (\rho_2(1-p_2(a)) - \rho_1 p_1(a))^+$,
-$\ell(a) = (\rho_2 p_2(a) - \rho_1(1-p_1(a)))^+$; note
-$w(a) + \ell(a) \le \rho_2 - \rho_1$ pointwise when both are positive
-(their defining expressions sum to $\rho_2 - \rho_1$).
+The version formerly printed here was false as written. A fresh audit
+found four distinct defects:
 
-**Theorem F (per-arc necessity + dichotomy).** *In every leaf of the
-tree:*
-1. *upper damage at $a$ (i.e. $y^d_a > x_a + d_1$) requires
-   $a \in P_1 \cap P_2$, $w(a) > 0$, and $\alpha_a + \beta_a > e_2 - w(a)$
-   — in particular $\alpha_a > e_3 - w(a)$;*
-2. *lower damage at $a$ requires $2 \notin S(a)$, $\ell(a) > 0$, and
-   $\alpha_a + \beta_a < \ell(a) - e_2$ — in particular
-   $\alpha_a < \ell(a) - e_3$;*
-3. *(level-1 dichotomy) the safe interval
-   $[\ell(a) - e_3,\, e_3 - w(a)]$ has width
-   $2e_3 - (w(a)+\ell(a)) \ge 2e_3 - (\rho_2 - \rho_1) > e_3$, hence
-   contains at least one of the two available offsets $\alpha_a$; an arc
-   is constrained at all only if $f_a < w(a)$ (then it must round down)
-   or $f_a > e_3 - \ell(a)$ (round up) — i.e. only near-grid arcs, and
-   then toward the nearest grid point;*
-4. *(level-2 dichotomy) the joint interval
-   $[\ell(a) - e_2,\, e_2 - w(a)]$ for $\sigma_a = \alpha_a + \beta_a$
-   has width $> 2e_2 - e_3$, exceeding every gap ($\le e_2 - e_3$) and
-   the placement constraints of the four achievable
-   $(\alpha, \beta)$-combinations, hence always contains one of them.*
+1. the unconditional inequality
+   $w+\ell\le\rho_2-\rho_1$ is false;
+2. the displayed level-1 width lower bound based on that inequality is
+   therefore false;
+3. a forced safe direction need not point to the metrically nearest
+   grid point;
+4. joint offsets can be one full $e_2$ apart, and a fixed $P_3$ peel can
+   remove an abstract adjacent option at the nonnegativity boundary.
 
-*Proof sketch (full derivations in archive/failed-proof-attempts/NOTES-K3.md; each is three lines from
-the deviation identity $y^d_a - x_a = D_a + \sum_i \rho_i(\mathbf
-1_{P_i}(a) - p_i(a))$ and the $e_2$-integrality of $h$):* upper damage
-needs $D_a > e_1 - w(a)$ with $D_a = \sigma_a + e_1 - h_a$ and
-$h_a \ge e_2$ on $P_1 \cap P_2$ (both paths present force $h_a$ to be a
-positive multiple of $e_2$), giving $\sigma_a > e_2 - w(a)$; with
-$\beta_a \le e_2 - e_3$ this forces $\alpha_a > e_3 - w(a)$. Lower
-damage (both subcases) similarly forces
-$\sigma_a < \ell(a) - e_2$ via $h_a \le e_1 - e_2$ off $P_1$ (full-value
-arcs are forced onto $P_1$). The width claims are arithmetic:
-$w + \ell \le \rho_2 - \rho_1 < e_3$. The interval-vs-grid-offsets
-containment is the pigeonhole of an interval longer than the largest
-gap. $\square$
+The complete corrected statement, all eight path-membership cases,
+the exact counterexamples, and the conditional constrained-rounding
+corollary are in
+[`TheoremF.md`](TheoremF.md). The corrected proof uses
+$w+\ell\le\rho_2<e_3$ and is formally verified in
+[`TheoremF.lean`](TheoremF.lean).
 
-**Corollary (reduction of k=3).** *Conjecture 1 for $k = 3$ follows if
-the constrained rounding system is always feasible: a $0/1$ direction
-vector $u$ (per arc) with $\mathrm{div}(u) = \mathrm{div}(f)/e_3$,
-forced toward the nearest grid point on near-grid arcs (level 1), with
-the level-2 stage-B slack available where level 1 is blocked by
-conservation. Empirically: level 1 alone is feasible on $\approx 80\%$
-of flows (each such flow is then settled outright — every continuation
-of the tree below the steered $z$ is damage-free); the deterministic
-two-level algorithm (`experiments/legacy/code/t5rule.py`) is unbeaten on all 3,041 flows
-tested, including every adversarially constructed hard case.*
-
-**Status:** Theorem F and the reduction are proved; the coupled
-feasibility statement is the single remaining open step for exact
-$k = 3$. It is a Hoffman-type cut condition whose required inequalities
-involve the fractional masses $p_1, p_2$ summed over cuts — the
-structure the proof must exploit, and the point where damage-correlation
-along comparable chains (the referee's caveat) genuinely enters.
+**Current status.** The corrected per-arc necessity theorem and the
+conditional implication “global coupled feasibility implies a good
+leaf” are proved and Lean-verified. Universal coupled feasibility is an
+open premise. No proof of the $k=3$ conjecture follows.
 
 ## Appendix: structural facts about heavily loaded arcs
 
