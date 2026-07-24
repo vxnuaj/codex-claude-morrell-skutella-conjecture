@@ -15,3 +15,13 @@ uv run python verification/test_k3_bound.py 2 40
 
 `verify_counterexample.py <instance.json>` is the standalone exact
 checker for a proposed counterexample.
+
+The exact Q2 deficit-cluster regression is package-specific:
+
+```sh
+uv run python research/K3/Q2/verification/deficit_cluster_exact.py
+```
+
+It checks the finite deficit-two and deficit-three graph certificates
+and the explicit `nu3-ferry` PC2 decomposition. It does not prove
+general Q2.

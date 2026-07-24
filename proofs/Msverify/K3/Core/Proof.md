@@ -1444,9 +1444,11 @@ applies; with $v_0(S):=b(S)+\tilde n_{\mathrm{lo}}(\delta^-(S))-k_t-k_m$
 the baseline deficit, feasibility for a given $\pi$ requires exactly
 $$v_0(S)\ \le\ \#\{a\in\delta^-(S)\cap\pi:\tilde n_{\mathrm{lo}}(a)\ge1\}
 \ -\ \#\{a\in\delta^+(S)\cap\pi:\ \text{thin}(a)\}$$
-for every $S$ — the RELIEF CALCULUS: $\pi$ relieves a bad cut only by
-entering through lower-bound-carrying arcs, and $\pi$ pays for thin
-exits it uses. PC2 $\iff$ some $\pi$ relieves every bad cut.
+for every **finite-cap** $S$ (one having no fat exit). A cut with a fat
+exit has infinite upper capacity and imposes no Hoffman inequality.
+Thus the RELIEF CALCULUS says that $\pi$ relieves a bad finite-cap cut
+only by entering through lower-bound-carrying arcs, and pays for thin
+exits it uses. PC2 $\iff$ some $\pi$ relieves every bad finite-cap cut.
 
 **Proved fragments (new):**
 1. *(no-relief cuts are impossible)* A bad cut with NO entering
@@ -1457,17 +1459,21 @@ exits it uses. PC2 $\iff$ some $\pi$ relieves every bad cut.
    terminal reachability (Lemma U reasoning); $s\notin S$ cases have
    $b(S)\le0<v_0$ forcing entering lower bounds. Hence EVERY bad cut
    can in principle be relieved. $\blacksquare$
-2. *(deficit bound)* $v_0(S)\le k_m+\mathbf 1[t_3\in S]-\mathbf
-   1[s\in S]$, from CAP-M1's feasibility (proved) applied to the same
-   cut. NOT yet $\le1$ in general.
+2. *(finite-cap deficit bound)* For every finite-cap cut,
+   $v_0(S)\le k_m+\mathbf 1[t_3\in S]-\mathbf 1[s\in S]$, from
+   CAP-M1's feasibility (proved) applied to the same cut. The
+   finite-cap qualifier is essential: `nu3-ferry` has a cut with one
+   fat exit, $v_0=3$, and zero right-hand side. See
+   `proofs/Msverify/K3/Q2/DeficitBounds.md` §3--§4.3.
 
 **Empirics (evidence, not proof):** exhaustive cut enumeration on 102
 fresh $m{=}1$ flows (9 demand tuples incl. killing regime): max
 deficit $=1$; bad-cut pairs 44 nested/disjoint vs 4 crossing (NOT
 laminar in general — the covering induction must handle crossings).
 
-**Open:** (i) deficit $\le1$ at proof level (or the induction handles
-$d\ge2$ via multiple entries); (ii) the covering induction itself:
+**Historical session-4 open list (superseded below):** (i) deficit
+$\le1$ at proof level (or the induction handles $d\ge2$ via multiple
+entries); (ii) the covering induction itself:
 one path relieving all bad cuts simultaneously (deficit-1 + relief
 calculus + near-laminarity are the ingredients). **PC2: Partially
 proved (reformulation + relief calculus + no-relief-impossibility);
@@ -1503,12 +1509,31 @@ Decided exactly (`nu3b.py`): of the instance's 4 $s\to t_3$ paths, 3
 Consequences: Open (i) is settled NEGATIVELY; the covering induction
 (Open (ii)) must be built on **multi-relief** — a weaving path can
 relieve one cut several times — and on a deficit bound $\ge2$.
-Deficit-3 hunt COMPLETE (`nu3b.py`, 4.76M LPs): 26 ordered-model
-deficit-3 configurations at $(9,9,5)$, all terminals inside
-($b(S)=-2$) — no constant deficit bound; the replacement target is
-the per-cut structural bound $v_0(S)\le\#(\pi$-usable entries$)$,
-i.e. deficit and relief capacity bounded together (float hits;
-rationalize before citing individual configurations).
+
+**2026-07-24 exact deficit audit.** The 4.76M floating-point LP hunt in
+`nu3b.py` found 26 ordered-model deficit-three candidates at
+$(9,9,5)$ with all terminals inside. Those hits were discovery
+evidence only. One candidate has now been rationalized, checked against
+every strict ordered constraint, and realized as an exact
+three-commodity flow on a 21-vertex two-track DAG. Its finite-cap cut
+has entering lower counts $(3,3,2,1)$, four mid exits,
+$b(S)=-2$, and hence
+$$v_0(S)=-2+9-4=3.$$
+The full graph/flow table, paper refutation, Lean certificate, and
+independent exact gate are in
+`proofs/Msverify/K3/Q2/DeficitBounds.md`,
+`proofs/Msverify/K3/Q2/DeficitBounds.lean`, and
+`research/K3/Q2/verification/deficit_cluster_exact.py`. Therefore the
+uniform deficit-two lemma is false.
+
+This single finite example does **not** prove that deficits are
+unbounded. The precise absolute-constant question—whether one
+$C\in\mathbb N$, independent of the DAG, demands, flow, and cut, bounds
+every finite-cap $v_0(S)$ in the $m=q=1$ regime—is open in both
+directions. The live replacement target for PC2 is the per-cut
+structural inequality
+$v_0(S)\le\#(\pi\text{-usable entries of }S)$: deficit and relief
+capacity must be controlled together.
 
 **Round-5 external review of §13–§14 (GPT-5.5; verified and adopted).**
 Verdicts: PRE/BUF/GAP/MASTER/CORE/C12/corner-kill/B1–B3 SOUND. Status

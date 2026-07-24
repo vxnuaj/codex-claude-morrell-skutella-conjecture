@@ -35,6 +35,18 @@ verified file accidentally depends on an obligation).
 - **G6 (converse of Theorem RED).** "Conjecture 1 at k=3 ⟹ T3 IP
   feasible" — open; the pre-audit equivalence claim is withdrawn.
 
+- **Q2 / PC2 multi-relief covering.** One `s`–`t3` path must satisfy
+  every finite-cap cut's relief inequality simultaneously. The
+  deficit-one and deficit-two auxiliaries are false by exact
+  Lean-checked graph-flow certificates; neither is an assumption here.
+
+- **Absolute finite-cap deficit bound.** It is open whether one
+  constant, independent of the graph, demands, flow, and cut, bounds
+  every open-regime `m=q=1` baseline deficit. The historical claim
+  that no such constant exists is withdrawn. This question is not a
+  dependency of Q2: a direct deficit-versus-relief theorem could
+  bypass it.
+
 ## Paper-proved but NOT Lean-verified (see LEAN-CORRESPONDENCE.md)
 
 Theorems L1, L1′, M(†), TC, SC, B, LS, SUF, CI, TP, UN(2)(3), W, RED,

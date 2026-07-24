@@ -7,9 +7,13 @@
     instance iff some pi clears every cut. (Expect: YES via the
     weaving pi — multi-relief.)
 
-(2) Deficit-3 hunt in the ordered nu-model (nu2.py with the violation
+(2) Historical floating-point deficit-3 hunt in the ordered nu-model
+    (nu2.py with the violation
     count shifted to +3): does any configuration reach v0 = 3 at
-    these sizes? (Gate for the "deficit <= 2" replacement lemma.)
+    these sizes? This was a discovery gate for the "deficit <= 2"
+    replacement lemma. Exact certification now lives in
+    deficit_cluster_exact.py; this float hunt cannot establish an
+    unbounded family.
 """
 import importlib.util
 import itertools
@@ -161,7 +165,9 @@ def deficit3_hunt():
                                                       tin, seq, br)
     print(f"(2) deficit-3 OM hunt: {tried} LPs, hits: {hits}"
           + ("  -> deficit<=2 SUPPORTED at these sizes (evidence)"
-             if hits == 0 else "  -> deficit unbounded past 2?!"))
+             if hits == 0 else
+             "  -> float candidates against deficit<=2; "
+             "run deficit_cluster_exact.py for the exact certificate"))
 
 
 if __name__ == "__main__":

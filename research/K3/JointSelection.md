@@ -228,9 +228,13 @@ current decomposition is:
   (`proofs/Msverify/K3/Q1/PC1D.md`).
 - **Lemma OM / Q1:** proved on paper, internally audited, pending
   external specialist review (`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`).
-- **PC2 / Q2:** open.  Its deficit-1 lemma is false, and the replacement
-  must couple each bad cut's deficit to the number of entries usable
-  by one possibly weaving \(s\)-to-\(t_3\) path.
+- **PC2 / Q2:** open. Its deficit-one and deficit-two lemmas are false
+  by exact graph-flow certificates. The former assertion that no
+  absolute constant bound exists was unsupported and is withdrawn;
+  that separate question is open. The replacement must couple each
+  bad cut's deficit to the number of entries usable by one possibly
+  weaving \(s\)-to-\(t_3\) path. See
+  `proofs/Msverify/K3/Q2/DeficitBounds.md`.
 
 Accordingly, the proved conditional assembly now waits on one item:
 \[

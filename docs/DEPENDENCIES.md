@@ -72,7 +72,7 @@ P4 + S4 + boundary + multi-thread + windows
   ─ OPEN all-length Coverage Theorem
   ─ PARTIALLY PROVED s∉S branch
   ─ PARTIALLY PROVED Lemma OM
-Lemma OM + OPEN PC2 covering induction + FC
+Lemma OM + OPEN PC2 covering induction + CAP-M1
   ─ OPEN joint selection at m=1,q=1
 ```
 
@@ -103,7 +103,7 @@ separate REL-PC1d + designated z=0 exit + terminal thread
 S2X branches + REL-PC1d + PC1d Coverage
   ─ Lemma OM / Q1 (proved-pending-review)
 
-Lemma OM + OPEN PC2 covering induction + FC
+Lemma OM + OPEN PC2 covering induction + CAP-M1
   ─ OPEN joint selection at m=1,q=1
 ```
 
@@ -111,6 +111,28 @@ The full proofs are `proofs/Msverify/K3/Q1/S2X.md` and `proofs/Msverify/K3/Q1/PC
 `proofs/Msverify/K3/Q1/reviews/InternalAudit.md`.  `docs/deps.json` carries the updated machine-readable
 statuses.  Q2 remains an open dependency, so no downstream joint-selection
 node is promoted.
+
+## 2026-07-24 Q2 deficit supplement
+
+The deficit auxiliaries are now separated so no false finite bound or
+unsupported unboundedness claim can enter a live dependency:
+
+| node | status | depends on | downstream use |
+|---|---|---|---|
+| CAPM1 | proved on paper | GH, U, F1, F2, AL, AL8 | finite-cap comparison; conditional \(m=q=1\) assembly |
+| PC2FiniteDeficitBound | proved on paper; arithmetic core Lean-verified | CAPM1, definitions | structural context only |
+| PC2UnrestrictedDeficitBound | false, Lean-checked | definitions | none |
+| PC2Deficit1 | false, Lean-checked | definitions | none |
+| PC2Ferry | finite fact, Lean-checked | definitions | mandatory regression only |
+| PC2Deficit2 | false, Lean-checked | definitions | none |
+| PC2AbsoluteBound | open | definitions | none; not a prerequisite for PC2 |
+| PC2Cover | open | PC2Relief | conditional \(m=q=1\) assembly |
+
+The false nodes have no downstream theorem edges. PC2Cover does not
+depend on any proposed constant bound. Its live target is a simultaneous
+path-covering statement that couples each cut's deficit to usable
+entries. Exact statements and certificates are in
+`proofs/Msverify/K3/Q2/DeficitBounds.md`.
 
 ## proofs/Msverify/EstablishedBounds/Proof.md layer
 

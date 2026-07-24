@@ -1,4 +1,4 @@
-# ROADMAP — program state and live queue (through session 6; 2026-07-23)
+# ROADMAP — program state and live queue (session 6 + deficit audit; 2026-07-24)
 
 *This is the sole live research queue. Entry points:
 `STATUS.md`; the Q1 package under `../proofs/Msverify/K3/Q1/`;
@@ -67,7 +67,9 @@ No k=3 resolution follows: Q2 is still required.
 ### Q2 — PC2 (chain riding / covering induction)
 
 State: (ν,π)-reformulation exact; relief calculus proved; no-relief
-cuts impossible (proved); deficit ≤ km+1[t₃∈S]−1[s∈S] proved;
+cuts impossible (pending the explicit placement table recorded in
+`REVIEW.md`); for **finite-cap** cuts,
+deficit ≤ km+1[t₃∈S]−1[s∈S] is proved;
 bad-cut family near-laminar (4/48 crossing pairs).
 **Session-5 refutation (falsify-first gate fired): the deficit-1
 lemma is FALSE.** Exact flow realization `nu3-ferry` (demands
@@ -79,23 +81,32 @@ vs four mid exits, b(S)=0). Certificates:
 primitives, exhaustive cuts, control passed). The old "max deficit 1"
 empirics were a random-sweep artifact. PC2 itself is NOT refuted: the
 same weaving π relieves the cut up to 4 times (multi-relief).
-MANUSCRIPT §15 session-5 addendum has the full record.
+The complete corrected record is
+`proofs/Msverify/K3/Q2/DeficitBounds.md`.
+
+Closed auxiliary audit:
+
+1. The uniform deficit-one lemma is **refuted** by `nu3-ferry`.
+2. One of the historical floating-point deficit-three hits has been
+   rationalized and realized as a genuine 21-vertex DAG flow. Its
+   finite-cap cut has v₀=3, so the uniform deficit-two lemma is also
+   **refuted**.
+3. The stronger claim “no absolute constant bound exists” is
+   withdrawn. A single v₀=3 witness does not give an unbounded family;
+   the exact absolute-bound question is open and is not a prerequisite
+   for the next proof target.
+
 Remaining, precisely:
-1. ~~Deficit-1 lemma~~ **REFUTED** (above). Deficit-3 OM hunt
-   COMPLETE (`research/K3/Q2/verification/nu3b.py`, 4.76M LPs): 26 deficit-3
-   configurations exist at (9,9,5) with all terminals inside S
-   (b(S)=−2) — so "v₀ ≤ 2" is dead too; no constant bound. The
-   replacement target is the structural bound
-   "v₀(S) ≤ #(π-usable entries of S)" (= the relief-calculus RHS):
-   the deficit and the relief capacity must be bounded TOGETHER, per
-   cut. (OM hits are float LPs — rationalize before citing any
-   individual configuration.)
-2. **Covering induction, multi-relief form**: one s→t₃ path relieving
+
+1. **Covering induction, multi-relief form**: one s→t₃ path relieving
    every bad cut, where a weaving path may relieve a single cut
    multiple times (entering via lower-bound arcs, net of thin-exit
-   penalties), handling the non-laminar crossings AND deficit-2 cuts
-   (P2-family repair induction is the model; the nu3-ferry instance
-   is the mandatory test case).
+   penalties), handling non-laminar crossings and deficits beyond two
+   without assuming any unproved constant cap. The exact
+   `nu3-ferry` and deficit-three two-track instances are mandatory test
+   cases. A useful sufficient target is the per-cut structural bound
+   \(v_0(S)\le\#(\pi\text{-usable entries of }S)\), with all cuts
+   covered simultaneously by the same path.
 
 ### Then (in order, unchanged gates)
 - m=1,q=1 assembly + ground rule 5 (mass validation, FRESH literature

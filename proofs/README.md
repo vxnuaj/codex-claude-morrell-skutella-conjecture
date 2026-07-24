@@ -11,6 +11,7 @@ proof.
 | [`Msverify/EstablishedBounds/`](Msverify/EstablishedBounds/) | Theorems A–E proved on paper; corrected Theorem F′ proved | Theorem F′ fully Lean-verified; A–E generally not |
 | [`Msverify/K3/Core/`](Msverify/K3/Core/) | audited core lemmas; open obligations explicitly separated | selected foundational/scalar lemmas only |
 | [`Msverify/K3/Q1/`](Msverify/K3/Q1/) | proved on paper, internally audited, pending external specialist review | not Lean-verified |
+| [`Msverify/K3/Q2/`](Msverify/K3/Q2/) | Q2 open; finite-cap deficit audit complete | exact Q2-04x/Q2-05/Q2-06/Q2-07 certificates; Q2-04 arithmetic only |
 | [`Msverify/Shared/`](Msverify/Shared/) | shared definitions and lemmas | selected lemmas Lean-verified |
 
 The only global status authority is

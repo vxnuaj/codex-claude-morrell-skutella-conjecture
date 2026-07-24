@@ -1,6 +1,6 @@
 # Authoritative research status
 
-Date: 2026-07-23
+Date: 2026-07-24
 
 This is the sole live global status document. Proof-package READMEs give
 local theorem status; files under `archive/` record historical status
@@ -40,9 +40,13 @@ The authoritative corrected proof is
   audited, pending external specialist review.**
 - Q1 is not Lean-verified. Its exact finite gates are computational
   evidence, not its all-length proof.
-- **Q2 / PC2 (multi-relief covering induction): open.** The deficit-1
-  lemma is false by an exact certificate, and no constant deficit bound
-  can replace it.
+- **Q2 / PC2 (multi-relief covering induction): open.** Exact
+  graph-flow certificates refute both the deficit-one and deficit-two
+  auxiliary lemmas. The claim that no absolute constant can bound
+  finite-cap deficits was unsupported and is withdrawn; the precisely
+  quantified constant-bound question remains open. The general
+  covering theorem must couple deficit to relief available from one
+  possibly weaving path.
 - Therefore the `m=1,q=1` case, `k=3`, and the general conjecture are
   **not proved**.
 
@@ -50,6 +54,8 @@ The complete Q1 proofs are indexed at
 [`proofs/Msverify/K3/Q1/README.md`](../proofs/Msverify/K3/Q1/README.md).
 The remaining open program is indexed at
 [`research/K3/Q2/README.md`](../research/K3/Q2/README.md).
+The completed deficit auxiliary audit is
+[`proofs/Msverify/K3/Q2/DeficitBounds.md`](../proofs/Msverify/K3/Q2/DeficitBounds.md).
 
 ## Formal verification
 
@@ -57,8 +63,10 @@ The Lean project compiles with zero `sorry`. It fully verifies corrected
 Theorem F′ and its conditional constrained-rounding corollary. It also
 verifies selected foundational cut identities, scalar safety algebra,
 part of the units-of-`n` theorem, closing FINAL-CAP arithmetic, and the
-project reduction for `k=2`. It does not verify universal coupled
-feasibility, the full K3 manuscript, Q1, Q2, or the general conjecture.
+project reduction for `k=2`. It now also verifies the exact finite-graph
+Q2-04x/Q2-05/Q2-06/Q2-07 graph certificates. It does not verify
+universal coupled feasibility, the full K3 manuscript, Q1, general Q2,
+or the general conjecture.
 
 Exact paper-to-Lean scope is recorded in package-level
 `Formalization.md` files.

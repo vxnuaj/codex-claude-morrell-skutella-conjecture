@@ -26,7 +26,9 @@ through length 6, and 2,594,685 independent state-recurrence cases
 through length 6; zero failures.  These gates are evidence, not the
 all-length proofs.  Q2 (multi-relief covering induction) is now the
 only open object for m=1,q=1.  PC2's deficit-1 lemma remains exactly
-refuted (nu3-ferry), and no constant deficit bound exists.
+refuted (nu3-ferry).  This historical snapshot then asserted, without
+support, that no constant deficit bound exists; the 2026-07-24 audit
+withdrew that assertion and left the absolute-bound question open.
 Consequently m=1,q=1, k=3, and the general conjecture are NOT proved.
 `AGENTS.md` is a symlink to this file (for codex/GPT agents).
 

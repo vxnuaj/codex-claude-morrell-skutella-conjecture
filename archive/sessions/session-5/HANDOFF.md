@@ -79,8 +79,11 @@ multi-relief form (see below).
    primitives; controls passed. PC2 itself HOLDS on the instance
    (multi-relief: 3/4 paths clear all cuts). Old "max deficit 1"
    empirics = random-sweep artifact. Deficit-3 hunt (4.76M LPs): 26
-   OM configurations at (9,9,5) all-terminals-inside ⟹ NO constant
-   deficit bound; PC2's induction must bound deficit vs relief
+   OM configurations at (9,9,5) all-terminals-inside. **Later
+   correction (2026-07-24):** the displayed implication to “no
+   constant deficit bound” was invalid. One hit is now exact and
+   flow-realized, proving only that \(v_0\le2\) is false; the absolute
+   bound question is open. PC2's induction must bound deficit vs relief
    capacity per cut ("v₀(S) ≤ #(π-usable entries)"). Mandatory test
    case for any PC2 argument: nu3-ferry.
    Files: `results/nu2-deficit2-cert.jsonl`,

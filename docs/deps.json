@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-07-24 audit; Theorem F correction supplement",
-    "statuses": ["defined", "verified-algebraically", "lean-verified", "proved-on-paper", "proved-pending-review", "proof-sketch", "partially-proved", "computationally-supported", "open", "false", "obsolete", "external-axiom"]
+    "generated": "2026-07-24 audit; Theorem F and Q2 deficit supplements",
+    "statuses": ["defined", "verified-algebraically", "lean-verified", "lean-verified-partial", "proved-on-paper", "proved-pending-review", "proof-sketch", "partially-proved", "computationally-supported", "open", "false", "obsolete", "external-axiom"]
   },
   "nodes": {
     "GH": {"name": "Gale-Hoffman feasibility", "status": "external-axiom"},
@@ -32,6 +32,7 @@
     "SUB": {"name": "subtraction theorem", "status": "lean-verified", "note": "scalar core+consequences sub_core/sub_d3/sub_d2/sub_d2d3"},
     "SUBT": {"name": "tight-entry safety", "status": "proved-on-paper"},
     "FC": {"name": "FINAL-CAP", "status": "proved-pending-review", "note": "m=1 re-verified; m>=2 audit-new; falsified-first 1110 flows 0 fails"},
+    "CAPM1": {"name": "CAP-M1 absorbed-cap carrier at m=1", "status": "proved-on-paper", "note": "thin cap 1, mid cap q+1; paper-audited, not fully Lean-formalized"},
     "FCC": {"name": "thin co-location control", "status": "proved-on-paper"},
     "ASH": {"name": "acyclicity shield (all-terminals-outside)", "status": "proved-on-paper"},
     "DC": {"name": "distinct thin exits", "status": "proved-on-paper"},
@@ -56,7 +57,12 @@
     "PC1dCoverage": {"name": "PC1d two-state terminal-thread coverage theorem", "status": "proved-pending-review", "note": "session-6 proof; internally audited in REVIEW-Q1-SESSION6.md"},
     "LemmaOM": {"name": "Lemma OM for S2X-q1 and PC1d profiles (Q1)", "status": "proved-pending-review", "note": "paper-level Q1 closure; Q2 remains open"},
     "PC2Relief": {"name": "PC2 nu-pi reformulation and relief calculus", "status": "proved-on-paper"},
-    "PC2Deficit1": {"name": "PC2 uniform deficit-one lemma", "status": "false", "note": "nu3-ferry exact counterexample; no constant bound"},
+    "PC2FiniteDeficitBound": {"name": "finite-cap per-cut bound v0 <= km + 1[t3 in S] - 1[s in S]", "status": "proved-on-paper", "note": "Q2-04; final integer comparison Lean-verified, CAP-M1 dependency paper-only"},
+    "PC2UnrestrictedDeficitBound": {"name": "same per-cut bound without the finite-cap hypothesis", "status": "false", "note": "Q2-04x; exact Lean-checked nu3-ferry fat-exit counterexample"},
+    "PC2Deficit1": {"name": "PC2 uniform finite-cap deficit-one lemma", "status": "false", "note": "Q2-05; nu3-ferry exact Lean-checked counterexample"},
+    "PC2Ferry": {"name": "PC2 holds on the finite nu3-ferry instance", "status": "lean-verified", "note": "Q2-06; explicit path and integral nu certificate"},
+    "PC2Deficit2": {"name": "PC2 uniform finite-cap deficit-two lemma", "status": "false", "note": "Q2-07; exact Lean-checked 21-vertex DAG-flow counterexample with v0=3"},
+    "PC2AbsoluteBound": {"name": "existence of one absolute bound for every open-regime m=q=1 finite-cap deficit", "status": "open", "note": "Q2-08; the former no-constant assertion is withdrawn"},
     "PC2Cover": {"name": "PC2 multi-relief covering induction", "status": "open"},
     "JSM1Q1": {"name": "joint selection at m=1,q=1", "status": "open"},
     "JS": {"name": "joint selection (central open theorem)", "status": "open"},
@@ -104,6 +110,7 @@
     ["SUB", "AL"],
     ["SUBT", "UN"], ["SUBT", "SUB"],
     ["FC", "GH"], ["FC", "L1"], ["FC", "L1p"], ["FC", "U"], ["FC", "F1"], ["FC", "F2"], ["FC", "AL"], ["FC", "AL8"],
+    ["CAPM1", "GH"], ["CAPM1", "U"], ["CAPM1", "F1"], ["CAPM1", "F2"], ["CAPM1", "AL"], ["CAPM1", "AL8"],
     ["FCC", "FC"],
     ["ASH", "F1"], ["ASH", "F2"], ["ASH", "F3"],
     ["DC", "F2"],
@@ -123,8 +130,12 @@
     ["OMSnot", "OMCoverage"], ["OMSin", "OMCoverage"],
     ["PC1dCoverage", "OMRows"], ["PC1dCoverage", "RELPC1d"],
     ["LemmaOM", "OMSnot"], ["LemmaOM", "OMSin"], ["LemmaOM", "RELPC1d"], ["LemmaOM", "PC1dCoverage"],
+    ["PC2FiniteDeficitBound", "CAPM1"], ["PC2FiniteDeficitBound", "D0"],
+    ["PC2UnrestrictedDeficitBound", "D0"],
+    ["PC2Deficit1", "D0"], ["PC2Ferry", "D0"], ["PC2Deficit2", "D0"],
+    ["PC2AbsoluteBound", "D0"],
     ["PC2Cover", "PC2Relief"],
-    ["JSM1Q1", "LemmaOM"], ["JSM1Q1", "PC2Cover"], ["JSM1Q1", "FC"],
+    ["JSM1Q1", "LemmaOM"], ["JSM1Q1", "PC2Cover"], ["JSM1Q1", "CAPM1"],
     ["JS", "F2pi"], ["JS", "F4"], ["JS", "F5"], ["F2pi", "F3x"],
     ["TL2", "MS4"], ["TL2", "TL1"],
     ["TA", "TL2"], ["TB", "TL2"], ["TCadd", "TL2"], ["TCadd", "TL1"], ["TDp", "TL2"], ["TDp", "TL1"],

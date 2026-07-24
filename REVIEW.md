@@ -34,19 +34,21 @@ does **not** claim that the \(k=3\) case or Conjecture 1 is solved.
 - **Q2/PC2 is open.** It is the only open dependency in the present
   \(m=q=1\) conditional assembly, but it may contain the full difficulty.
 - The exact `nu3-ferry` witness refutes the proposed **deficit-one** lemma.
-  The later finite search found only floating-point ordered-model
-  deficit-three configurations. That does **not** prove the repository's
-  stronger sentence “no constant deficit bound exists.” The latter is
-  presently an unsupported/open claim.
+  A newly rationalized 21-vertex DAG-flow witness exactly refutes the
+  **deficit-two** replacement as well. Neither finite witness proves the
+  repository's stronger sentence “no constant deficit bound exists”; the
+  precisely quantified absolute-constant question remains open.
 - **\(k=3\) is open; the general conjecture is open.** Native no-gap and
   joint selection are sufficient routes only. Their converses are not known.
-- The Lean project compiles without `sorry` or custom axioms. It now fully
-  verifies corrected B10 and conditional B11, but remains deliberately
-  partial elsewhere. `OpenObligations.lean` proves only a registry marker
-  `True`; it does not formalize or prove the open propositions.
+- The Lean project compiles without `sorry` or custom axioms. It fully
+  verifies corrected B10, conditional B11, and the finite-graph
+  Q2-04x/Q2-05/Q2-06/Q2-07 certificates, but remains deliberately
+  partial for the global theorems. `OpenObligations.lean` proves only a
+  registry marker `True`; it does not formalize or prove the open
+  propositions.
 
-Ledger count: **177 distinct results** after deduplication—77 proven with
-sufficient confidence, 19 requiring fresh review, 21 open, 24 false, and
+Ledger count: **178 distinct results** after deduplication—77 proven with
+sufficient confidence, 19 requiring fresh review, 20 open, 26 false, and
 36 obsolete. These counts classify mathematical statements, not files;
 different write-ups of the same theorem are intentionally one result.
 
@@ -290,7 +292,7 @@ finite sums preserve the stated divergence and values.
 **Checklist:** [x] S · [x] D · [x] A · [x] M · [ ] L · [ ] C
 **Missing:** exact graph-level Lean theorem.
 
-#### F04. Crossing identity (F2)
+#### ✅ F04. Crossing identity (F2)
 
 **Status:** Proven with sufficient confidence and fully Lean-verified. For
 every vertex set, outflow minus inflow equals the summed divergence; the
@@ -2042,73 +2044,102 @@ those cases need an explicit table before the stronger status.
 **Missing:** write every \(s\)/terminal placement and exit-count case,
 adversarially review it, then formalize it.
 
-#### Q2-04. General per-cut deficit bound
+#### Q2-04. Finite-cap per-cut deficit bound
 
 **Status:** Proven with sufficient confidence:
 \[
  v_0(S)\le k_m+\mathbf1[t_3\in S]-\mathbf1[s\in S].
 \]
-It is a direct comparison with the feasible CAP-M1 system and is not a
-constant bound.
+The quantifier is over cuts with no fat exit. It follows by comparing
+the cut to the feasible CAP-M1 carrier, whose thin/mid capacities at
+\(q=1\) are \(1,2\). The finite-cap qualifier was implicit in the
+Hoffman context and is now explicit.
 
-**Sources/dependencies:** K37 and Core §15.
+**Sources/dependencies:** K37; Core §15; and
+[`proofs/Msverify/K3/Q2/DeficitBounds.md`](proofs/Msverify/K3/Q2/DeficitBounds.md)
+§3.
 
 **Checklist:** [x] S · [x] D · [x] A · [x] M · [ ] L · [ ] C
-**Missing:** Lean.
+**Missing:** the final integer comparison is Lean-verified, but full
+`L` still requires formalizing the all-instance CAP-M1 cut inequality.
 
-#### Q2-05. Uniform deficit-one lemma
+#### ✅ Q2-04x. Unrestricted per-cut deficit bound
 
-**Status:** False. The exact rational `nu3-ferry` flow and cut have
-\(v_0(S)=2\).
+**Status:** False. On the exact `nu3-ferry` cut \(S=\{o_0\}\), the
+entering lower count is \(3\), the sole exit is fat, and
+\(v_0(S)=3\) while the claimed right side is \(0\). Such a cut is not
+a finite-cap Hoffman constraint.
+
+**Sources/dependencies:**
+[`proofs/Msverify/K3/Q2/DeficitBounds.md`](proofs/Msverify/K3/Q2/DeficitBounds.md)
+§4.3, `unrestricted_deficit_bound_counterexample`, and
+`unrestricted_deficit_inequality_is_false` in the adjacent Lean file.
+
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
+**Missing:** none.
+
+#### ✅ Q2-05. Uniform deficit-one lemma
+
+**Status:** False. The exact rational `nu3-ferry` flow and finite-cap
+cut have \(v_0(S)=2\).
 
 **Sources/dependencies:** `nu2-deficit2-cert.jsonl`,
-`nu3-deficit2-flow.jsonl`, and Core §15's exact arithmetic.
+`nu3-deficit2-flow.jsonl`, Core §15, and
+[`proofs/Msverify/K3/Q2/DeficitBounds.md`](proofs/Msverify/K3/Q2/DeficitBounds.md)
+§4.2.
 
-**Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** a standalone Markdown note that reproduces the entire graph,
-flow, conservation, windows, cut calculation, and a Lean verification.
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
+**Missing:** none.
 
-#### Q2-06. PC2 holds on `nu3-ferry`
+#### ✅ Q2-06. PC2 holds on `nu3-ferry`
 
 **Status:** Proven with sufficient confidence as a finite-instance fact.
-Exact enumeration finds four \(s\)-to-\(t_3\) paths, three of which clear
-all cuts of the fixed-path \(\nu\)-system.
+The displayed \(s\)-to-\(t_3\) path and integral \(\nu\) directly
+satisfy every transformed PC2 lower bound, finite cap, and divergence
+equation. Exact enumeration independently finds four paths, three of
+which clear all fixed-path Hoffman cuts.
 
-**Sources/dependencies:** `research/K3/Q2/verification/nu3b.py`.
+**Sources/dependencies:**
+[`proofs/Msverify/K3/Q2/DeficitBounds.md`](proofs/Msverify/K3/Q2/DeficitBounds.md)
+§4.4, `ferry_pc2_certificate` and
+`ferry_pc2_decomposition_certificate` in Lean, and
+`research/K3/Q2/verification/deficit_cluster_exact.py`.
+
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
+**Missing:** none.
+
+#### ✅ Q2-07. Uniform deficit-two lemma
+
+**Status:** False. An exact rational flow on a 21-vertex acyclic
+two-track graph has a finite-cap cut with entering lower counts
+\((3,3,2,1)\), four mid exits, \(b(S)=-2\), and hence \(v_0(S)=3\).
+
+**Sources/dependencies:**
+[`proofs/Msverify/K3/Q2/DeficitBounds.md`](proofs/Msverify/K3/Q2/DeficitBounds.md)
+§5, `nu3-deficit3-flow.jsonl`,
+`deficit_cluster_exact.py`, and `deficit3_flow_counterexample` in Lean.
+
+**Checklist:** [x] S · [x] D · [x] A · [x] M · [x] L · [x] C
+**Missing:** none.
+
+#### Q2-08. Absolute finite-cap deficit bound
+
+**Status:** Open. The exact question is whether there exists
+\(C\in\mathbb N\), independent of the DAG, demand triple, fractional
+flow, and cut, such that \(v_0(S)\le C\) for every \(m=q=1\)
+open-regime instance and every finite-cap cut. Its negation requires
+witnesses with arbitrarily large deficit. The exact \(v_0=3\) example
+decides neither direction.
+
+**Sources/dependencies:**
+[`proofs/Msverify/K3/Q2/DeficitBounds.md`](proofs/Msverify/K3/Q2/DeficitBounds.md)
+§6. Historical overclaims in Core §15, the roadmap/status/literature
+files, session-5 handoff, and baseline policy archive are withdrawn or
+explicitly annotated as superseded.
 
 **Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** a self-contained Markdown enumeration/certificate and Lean.
-
-#### Q2-07. Uniform deficit-two lemma
-
-**Status:** Open, with floating-point ordered-model evidence against it.
-The 26 reported deficit-three configurations were found by float LP calls
-and were not rationalized or realized as graph flows. They therefore do not
-meet the project's exact-refutation standard.
-
-**Sources/dependencies:** `nu3b.py` and Core §15.
-
-**Checklist:** [x] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** exact rational ordered-model certificate, then a genuine
-flow-level realization if the claim is meant at flow level.
-
-#### Q2-08. “No constant deficit bound exists”
-
-**Status:** Open (unsupported); it must not be cited as proved. A finite
-deficit-three example would refute bounds \(1\) and \(2\), not every
-absolute constant. The repository also does not fix whether “constant”
-is independent of demands, graph size, cut complexity, or all of them.
-
-**Sources/dependencies:** the overclaim appears in Core §15,
-[`docs/ROADMAP.md`](docs/ROADMAP.md),
-[`docs/STATUS.md`](docs/STATUS.md), `docs/deps.json`,
-[`docs/LITERATURE.md`](docs/LITERATURE.md), the session-5 handoff, and the
-baseline policy archive.
-
-**Checklist:** [ ] S · [x] D · [x] A · [ ] M · [ ] L · [ ] C
-**Missing:** first state the quantifiers; then provide a parametric family
-with unbounded deficit or withdraw the sentence. The existing finite search
-cannot establish it.
+**Missing:** prove an absolute bound or construct a family whose
+finite-cap deficits are unbounded. A finite search cannot decide this.
 
 #### Q2-09. Multi-relief covering induction (Q2/PC2)
 
@@ -2211,9 +2242,11 @@ dependencies and does not optimize for an optimistic resolution.
 1. **Correct the record before proving anything new.**
    B10/B11 are now complete with the false original claims separately
    certified as B10x and universal feasibility isolated as B11a. The
-   remaining record repairs are to downgrade/withdraw Q2-08 everywhere it
-   is asserted, rationalize Q2-07 before calling deficit two false, and
-   rationalize H04 before calling the strict-local-minimum hypothesis false.
+   Q2 deficit cluster is now exact: Q2-04 has its missing finite-cap
+   hypothesis, Q2-04x/Q2-05/Q2-07 are formally refuted, Q2-06 is
+   formally certified, and Q2-08 is precisely open. The remaining
+   record repair is to rationalize H04 before calling the
+   strict-local-minimum hypothesis false.
 2. **Finish the foundational Lean layer.**
    Formalize F02, F03, F05, F06, then E01/E02 interfaces. These unlock the
    graph-level versions of K01--K03, K12--K13, and K20.
@@ -2231,8 +2264,8 @@ dependencies and does not optimize for an optimistic resolution.
 6. **Attack Q2-09 falsify-first.**
    The immediate exact target is a cut/path covering theorem coupling
    deficit with usable entries. Test any proposed induction against
-   `nu3-ferry`, crossing bad-cut families, and exact rationalizations of the
-   deficit-three ordered configurations.
+   `nu3-ferry`, the exact deficit-three two-track flow, and crossing
+   bad-cut families.
 7. **Re-audit the complete dependency chain.**
    Only a closed, externally reviewed, Lean-checked Q1 + Q2 + conditional
    assembly can promote Q2-11. Only then should K15/JS be used to assess
@@ -2243,8 +2276,9 @@ dependencies and does not optimize for an optimistic resolution.
 The pre-review tree contained 67 tracked Markdown files and 8 tracked Lean
 files (counting the tracked `AGENTS.md` symlink separately). `REVIEW.md`
 added one Markdown file; the B10/B11 completion pass added three Markdown
-files and one Lean file. The current census is therefore 71 Markdown files
-and 9 Lean files. Every one is accounted for below. Duplicate statements
+files and one Lean file; the Q2 deficit pass added three Markdown files
+and one Lean file. The current census is therefore 74 Markdown files
+and 10 Lean files. Every one is accounted for below. Duplicate statements
 were assigned one result ID above; historical labels were checked against
 their superseding audit rather than copied. Python and certificate artifacts
 were inspected where a result above relies on them; they are
@@ -2295,6 +2329,10 @@ proofs/Msverify/K3/Q1/README.md
 proofs/Msverify/K3/Q1/S2X.md
 proofs/Msverify/K3/Q1/reviews/InternalAudit.md
 proofs/Msverify/K3/Q1/verification/README.md
+proofs/Msverify/K3/Q2/DeficitBounds.lean
+proofs/Msverify/K3/Q2/DeficitBounds.md
+proofs/Msverify/K3/Q2/Formalization.md
+proofs/Msverify/K3/Q2/README.md
 proofs/Msverify/Shared/Basic.lean
 proofs/Msverify/Shared/DirectedCuts.lean
 proofs/Msverify/Shared/FiniteSumEquality.lean
@@ -2310,7 +2348,8 @@ Disposition:
   Lean limitations are recorded in those entries.
 - K3 Core is F01--F14, K01--K46, the historical Q1 template entries,
   Q2-01--Q2-08, and the status corrections called out in the executive
-  verdict.
+  verdict. The adjacent K3/Q2 proof package is the authoritative
+  Q2-04--Q2-08 deficit audit.
 - Q1 is Q1-01--Q1-24.
 - Shared Lean is F01, F04, and F07.
 - The `README` and `Formalization.md` files add correspondence/status
@@ -2377,10 +2416,11 @@ Disposition:
 - `LITERATURE.md` supplies E07--E12 and review history; reported absence or
   novelty searches are not mathematical theorems.
 - `DEPENDENCIES.md`/`deps.json` were checked against the dependency order
-  here. The `PC2Deficit1` node's note “no constant bound” is not supported
-  and is superseded by Q2-08.
+  here. The old `PC2Deficit1` note conflating a finite counterexample
+  with unboundedness has been replaced by separate deficit-one,
+  deficit-two, and absolute-bound nodes.
 - `ROADMAP.md` and `STATUS.md` contain no additional proved result. Their
-  “no constant deficit bound” wording is specifically downgraded by Q2-08.
+  former “no constant deficit bound” wording is withdrawn by Q2-08.
 
 ### Historical proof attempts, sessions, roadmaps, and report
 
@@ -2420,8 +2460,9 @@ Disposition:
   and archive readmes add no theorems.
 - `NEXT-OLD.md` and `TARGETS.md` are historical queues. Every actual target
   is either H/K/Q1/Q2 above; empirical objectives were not promoted.
-- `CLAUDE-baseline.md` is policy/status history. Its “no constant bound”
-  sentence is superseded by Q2-08.
+- `CLAUDE-baseline.md` is policy/status history. Its former “no constant
+  bound” sentence is annotated as an erroneous historical claim,
+  superseded by Q2-08.
 - `REPORT.md` duplicates B03--B17 and computational campaign summaries.
 - Both handoffs and `SOLUTION-README.md` are supersession/status records;
   their mathematical claims map to the same IDs and were not counted twice.
@@ -2462,6 +2503,12 @@ The B10/B11 pass adds:
 proofs/Msverify/EstablishedBounds/TheoremF.lean
 ```
 
+The Q2 deficit pass adds:
+
+```text
+proofs/Msverify/K3/Q2/DeficitBounds.lean
+```
+
 Exact conclusions:
 
 - Corrected B10 and conditional B11 are exact full matches over every
@@ -2478,6 +2525,10 @@ Exact conclusions:
 - No Lean proof of B03--B09 or B12--B17 as graph-level results,
   B11a, K01--K46 as complete graph/path theorems, Q1, Q2, JS, \(k=3\),
   or Conjecture 1.
+- Q2-04x, Q2-05, Q2-06, and Q2-07 have full exact finite-graph
+  certificates in Lean. Q2-04 has only its final integer comparison in
+  Lean because CAP-M1 remains a paper dependency. Q2-08 has no Lean
+  theorem because it is open.
 - `OpenObligations.lean` certifies no mathematical open proposition.
 
 ## Omission and consistency checks to rerun after edits

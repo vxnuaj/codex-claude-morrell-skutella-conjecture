@@ -253,7 +253,10 @@ public claim.
   (12,11,6),(5,4,2)). Seven review rounds, 7/7 caught something
   real. Same-session postscript: the deficit-3 OM hunt (4.76M LPs)
   found 26 deficit-3 configurations at (9,9,5) all-terminals-inside
-  — no constant deficit bound for PC2; replacement target is the
+  and incorrectly inferred that no constant deficit bound exists.
+  The 2026-07-24 deficit audit rationalized and flow-realized one hit,
+  exactly refuting only the uniform bound \(v_0\le2\). The absolute
+  constant question remains open; the live replacement target is the
   per-cut relief-capacity bound (docs/ROADMAP.md Q2).
 
 - 2026-07-23 round 8 (internal adversarial review requested by user;
