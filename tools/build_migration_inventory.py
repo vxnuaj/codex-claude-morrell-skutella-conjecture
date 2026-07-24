@@ -9,6 +9,7 @@ artifact level and rule-based only for homogeneous legacy code/results.
 from __future__ import annotations
 
 import ast
+import argparse
 import csv
 import hashlib
 import re
@@ -269,7 +270,9 @@ def policy(source: str, dest: str) -> tuple[str, str, str]:
     )
 
 
-def write_manifest(entries: list[tuple[str, str, str]]) -> None:
+def write_manifest(
+    entries: list[tuple[str, str, str]], status: str = "planned"
+) -> None:
     fields = [
         "source_path",
         "source_mode",
@@ -301,7 +304,7 @@ def write_manifest(entries: list[tuple[str, str, str]]) -> None:
                 "action": action,
                 "content_policy": content_policy,
                 "verification_gate": gate,
-                "status": "planned",
+                "status": status,
             }
         )
     output = ROOT / "migration-manifest.tsv"
@@ -409,6 +412,14 @@ def write_lean_imports(entries: list[tuple[str, str, str]]) -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--status",
+        choices=("planned", "verified"),
+        default="planned",
+        help="status written to every manifest row",
+    )
+    args = parser.parse_args()
     entries = baseline_entries()
     if len(entries) != 327:
         raise SystemExit(f"expected 327 baseline paths, found {len(entries)}")
@@ -416,7 +427,7 @@ def main() -> None:
     duplicates = sorted({path for path in destinations if destinations.count(path) > 1})
     if duplicates:
         raise SystemExit(f"duplicate destinations: {duplicates}")
-    write_manifest(entries)
+    write_manifest(entries, status=args.status)
     write_markdown_links(entries)
     write_python_imports(entries)
     write_lean_imports(entries)

@@ -107,25 +107,49 @@ def file_digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def validate_destinations(rows: list[dict[str, str]]) -> None:
+def index_mode(path: str) -> str | None:
+    output = git("ls-files", "-s", "--", path)
+    assert isinstance(output, str)
+    if not output:
+        return None
+    return output.split(maxsplit=1)[0]
+
+
+def validate_destinations(rows: list[dict[str, str]]) -> tuple[int, int]:
     missing = []
     hash_failures = []
+    mode_failures = []
+    exact = 0
+    edited = 0
     for row in rows:
         destination = ROOT / row["destination_path"]
         if not destination.is_file() and not destination.is_symlink():
             missing.append(row["destination_path"])
             continue
+        destination_mode = index_mode(row["destination_path"])
+        if destination_mode != row["source_mode"]:
+            mode_failures.append(
+                (
+                    row["destination_path"],
+                    row["source_mode"],
+                    destination_mode,
+                )
+            )
+        if destination.is_symlink():
+            digest = hashlib.sha256(
+                destination.readlink().as_posix().encode()
+            ).hexdigest()
+        else:
+            digest = file_digest(destination)
+        if digest == row["source_sha256"]:
+            exact += 1
+        else:
+            edited += 1
         if row["action"] in {
             "unchanged",
             "move-byte-identical",
             "archive-byte-identical",
         }:
-            if destination.is_symlink():
-                digest = hashlib.sha256(
-                    destination.readlink().as_posix().encode()
-                ).hexdigest()
-            else:
-                digest = file_digest(destination)
             if digest != row["source_sha256"]:
                 hash_failures.append(row["destination_path"])
     if missing:
@@ -135,6 +159,19 @@ def validate_destinations(rows: list[dict[str, str]]) -> None:
             f"byte-preservation failures ({len(hash_failures)}): "
             f"{hash_failures[:20]}"
         )
+    if mode_failures:
+        raise SystemExit(
+            f"mode-preservation failures ({len(mode_failures)}): "
+            f"{mode_failures[:20]}"
+        )
+    baseline_policy = ROOT / "archive/project-policy/CLAUDE-baseline.md"
+    claude_row = next(row for row in rows if row["source_path"] == "CLAUDE.md")
+    if (
+        not baseline_policy.is_file()
+        or file_digest(baseline_policy) != claude_row["source_sha256"]
+    ):
+        raise SystemExit("byte-identical archived CLAUDE baseline is missing")
+    return exact, edited
 
 
 def main() -> None:
@@ -144,15 +181,34 @@ def main() -> None:
         action="store_true",
         help="also require all planned destination paths",
     )
+    parser.add_argument(
+        "--require-verified",
+        action="store_true",
+        help="require every manifest row to have final status 'verified'",
+    )
     args = parser.parse_args()
     rows = load_rows()
     validate_baseline(rows)
-    if args.destinations:
-        validate_destinations(rows)
-    print(
-        f"manifest valid: {len(rows)} baseline paths, unique sources and destinations"
-        + ("; destinations present" if args.destinations else "")
+    if args.require_verified:
+        incomplete = [
+            row["source_path"] for row in rows if row["status"] != "verified"
+        ]
+        if incomplete:
+            raise SystemExit(
+                f"manifest has {len(incomplete)} non-verified rows: "
+                f"{incomplete[:20]}"
+            )
+    message = (
+        f"manifest valid: {len(rows)} baseline paths, unique sources and "
+        "destinations"
     )
+    if args.destinations:
+        exact, edited = validate_destinations(rows)
+        message += (
+            f"; destinations present; modes preserved; {exact} byte-identical, "
+            f"{edited} path/import/status edits"
+        )
+    print(message)
 
 
 if __name__ == "__main__":
