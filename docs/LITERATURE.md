@@ -9,6 +9,11 @@ sweep outputs are "reported" until verified.
 
 ### Verified directly (initial fetch 2026-07-23; items 4--5 updated 2026-07-24)
 
+#### Verified directly (arXiv fetch, 2026-07-23)
+
+The nested historical heading is retained for the zero-loss migration
+record; the parent heading records the later direct-source updates.
+
 1. **Liu–Reis, arXiv:2511.18546** (ITCS 2026). Weighted chairman
    assignment / prefix discrepancy; confirms MS Conjecture 1 on the
    parallel-prefix graph family with bound (1 - 1/(2m-2))d_max.
@@ -60,6 +65,11 @@ public claim.
 ## Sweep 2026-07-23b (external search agent: GPT 5.5) — reconciled
 
 ### Verified directly (2026-07-23; item 8 added 2026-07-24)
+
+#### Verified directly (2026-07-23)
+
+The nested historical heading is retained for the zero-loss migration
+record; the parent heading records the 2026-07-24 addition.
 
 6. **Traub–Vargas Koch–Zenklusen, "Single-source unsplittable flows in
    planar and bounded-genus graphs", Math. Programming, DOI
@@ -115,6 +125,11 @@ public claim.
 
 ### Inter-sweep discrepancies and resolutions
 
+#### Inter-sweep discrepancies (both agents fallible)
+
+This historical heading is retained; the items below now include their
+direct-source resolutions.
+
 1. Transshipments lower bound: **resolved by direct PDF inspection on
    2026-07-24.** Theorem 6 does give a separate lower routing
    \(y^-_a>x_a-d_{\max}\), while Theorem 3 gives an upper routing
@@ -123,6 +138,11 @@ public claim.
 2. Liu–Reis citations: 0 vs 1 — see above.
 
 ### Impact after the reconciled sweeps
+
+#### Impact after both sweeps (position unchanged, confidence higher)
+
+This historical heading is retained; the updated text below records the
+later corrections without erasing the earlier audit checkpoint.
 
 - Conjecture 1 open in general and for every fixed k ≥ 2 as of
   2026-07-22 (journal-dated evidence).
@@ -159,8 +179,9 @@ public claim.
   future session trusts pre-round-2 versions of thin-cap/L2.
 - 2026-07-23 round 3 (external, via user): review of archive/failed-proof-attempts/PROOF-K3.md's
   closing sections. Five findings, ALL VERIFIED AND ACCEPTED:
-  pi-escape count broken (terminal-placement assumption); excursion
-  bound underived; forced-full corollary FALSE (counterexample
+  pi-escape count broken (terminal-placement assumption); historical
+  excursion bound underived and now retired as unformulated K46;
+  forced-full corollary FALSE (counterexample
   s->u->t2, S={s,t2}); T4 unwritten; FINAL-CAP m>=2 sketch-grade.
   Integrated: archive/failed-proof-attempts/PROOF-K3.md round-3 section (OVERRIDES its closing
   appendices), HANDOFF SS27 + SS0, CLAUDE.md. k=3 status: candidate
@@ -318,3 +339,12 @@ public claim.
   state recurrence through length 6, 2,594,685 cases, both with zero
   failures.  These are computational evidence, not proof.  Q2 remains
   open; no \(m=1,q=1\), \(k=3\), or conjecture resolution follows.
+
+- 2026-07-25 exact Lean correspondence audit. The arbitrary-length
+  S2X-q1 and PC1(d) proofs were translated through literal Hoffman
+  witnesses, ordered retention/compression, terminal placement closure,
+  cut sufficiency, and integral carrier existence. The public theorem
+  `K3.Q1.lemmaOM` proves their exact conjunction with zero `sorry`.
+  No substantive gap was found; external specialist review remains
+  pending. The finite campaigns retain evidence-only status, and Q2,
+  \(k=3\), and the general conjecture remain open.

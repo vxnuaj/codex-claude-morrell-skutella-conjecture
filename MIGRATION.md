@@ -134,6 +134,12 @@ math-llm/
 │       │   └── Proof.md
 │       │
 │       └── K3/
+│           ├── Live/
+│           │   ├── README.md
+│           │   ├── Proof.md
+│           │   ├── Formalization.md
+│           │   └── DependencyAssembly.lean
+│           │
 │           ├── Core/
 │           │   ├── README.md
 │           │   ├── Proof.md
@@ -157,7 +163,6 @@ math-llm/
 │       ├── JointSelection.md
 │       └── Q2/
 │           ├── README.md
-│           ├── OpenTheorem.md
 │           ├── OpenObligations.lean
 │           ├── notes/
 │           ├── verification/
@@ -165,6 +170,11 @@ math-llm/
 │
 ├── audits/
 │   ├── README.md
+│   ├── all-results/
+│   │   ├── README.md
+│   │   ├── REVIEW-ALL.md
+│   │   ├── deps-all-results.json
+│   │   └── classification indexes
 │   ├── global/
 │   └── 2026-07-23/
 │       ├── inventory/
@@ -192,6 +202,13 @@ Directory names under the Lean library use Lean-compatible
 capitalization. There will be one Lake project under `proofs/`, not a
 separate Mathlib installation for each theorem.
 
+The root `REVIEW.md` and `docs/deps.json` are target-rooted: every node is
+in the selected transitive dependency closure of the \(k=3\) theorem.
+The former comprehensive result ledger and graph remain byte-identically
+available under `audits/all-results/`; narrowing the live index never
+authorizes deletion of a theorem, proof, formalization, counterexample, or
+historical route.
+
 ## 4. Standard proof-package contract
 
 Each mathematical proof package uses the following roles:
@@ -210,10 +227,12 @@ Each mathematical proof package uses the following roles:
 
 The package README does **not** absorb or replace the paper proof.
 
-In particular, Q1 currently has full Markdown proofs and exact Python
-gates but no Q1 Lean proof. Its `Formalization.md` must state that
-absence explicitly. No placeholder Lean theorem may be used to imply
-formal verification that does not exist.
+At the migration baseline, Q1 had full Markdown proofs and exact Python
+gates but no Q1 Lean proof; the original migration therefore required
+`Formalization.md` to state that absence explicitly. As of 2026-07-25,
+the exact graph-level Q1 theorem has subsequently been formalized
+without placeholders. Its current certificate is
+`proofs/Msverify/K3/Q1/Formalization.md`.
 
 ## 5. Initial source-to-destination map
 
@@ -244,7 +263,7 @@ classification.
 | `K2.lean` | `proofs/Msverify/K2/` |
 | `SafetyAlgebra.lean`, `UnitsOfN.lean` | `proofs/Msverify/K3/Core/` |
 | `LEAN-CORRESPONDENCE.md` | split into package-level `Formalization.md` files; unchanged original also archived until explicit deduplication approval |
-| `OPEN-THEOREM.md` | `research/K3/JointSelection.md` or `research/K3/Q2/OpenTheorem.md`, according to the section-level manifest; unchanged original retained if split |
+| `OPEN-THEOREM.md` | `research/K3/JointSelection.md`; Q2-specific navigation is in `research/K3/Q2/README.md`; unchanged original retained if materially split |
 | `OpenObligations.lean` | `research/K3/Q2/OpenObligations.lean` |
 | active Q2 code and exact certificates | `research/K3/Q2/verification/` and `research/K3/Q2/certificates/` |
 | global inventories and current gap reports | `audits/global/` |

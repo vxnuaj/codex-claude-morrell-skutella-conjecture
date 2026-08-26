@@ -25,7 +25,7 @@ def live_markdown() -> list[Path]:
         path
         for directory in LIVE_ROOTS
         for path in (ROOT / directory).rglob("*.md")
-        if ".lake" not in path.parts
+        if ".lake" not in path.parts and "all-results" not in path.parts
     )
     return sorted(set(documents))
 

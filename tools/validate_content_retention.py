@@ -37,6 +37,12 @@ ARCHIVED_BASELINE_COPIES = {
         "7c7edff:proofs/Msverify/EstablishedBounds/Proof.md",
     ),
 }
+ARCHIVED_RETENTION_COPIES = {
+    "solution/NEXT.md":
+        "archive/old-roadmaps/ROADMAP-before-live-closure-2026-07-25.md",
+    "solution/audit/DEPENDENCIES.md":
+        "audits/all-results/DEPENDENCIES-ALL.md",
+}
 
 
 def git_blob(blob: str) -> bytes:
@@ -100,6 +106,10 @@ def main() -> None:
 
         source = row["source_path"]
         retained_after = after
+        if source in ARCHIVED_RETENTION_COPIES:
+            retained_after = (
+                ROOT / ARCHIVED_RETENTION_COPIES[source]
+            ).read_bytes()
         if source in ARCHIVED_BASELINE_COPIES:
             archive_path, pre_repair_revision = ARCHIVED_BASELINE_COPIES[source]
             archived = (ROOT / archive_path).read_bytes()

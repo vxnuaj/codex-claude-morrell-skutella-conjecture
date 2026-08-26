@@ -35,3 +35,14 @@ uv run python proofs/Msverify/K3/Historical/verification/stage4_exact.py
 It independently checks H04, H06, H07, H16, H18/H21, and H28. It
 certifies those finite witnesses only; it proves no all-instance K3
 statement.
+
+The live dependency/checklist split has a structural gate:
+
+```sh
+uv run python tools/validate_live_dependency_graph.py
+```
+
+It checks root reachability, acyclicity, exact edge/group agreement,
+absence of historical/false nodes, source-file existence, and the
+byte-identical hashes of the preserved comprehensive ledger, graph,
+dependency narrative, status, and prior roadmap.

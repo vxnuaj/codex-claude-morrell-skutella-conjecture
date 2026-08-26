@@ -14,6 +14,15 @@ ROOT = Path(__file__).resolve().parents[1]
 INLINE_LINK = re.compile(r"!?\[[^\]]*]\(([^)\n]+)\)")
 REFERENCE_LINK = re.compile(r"^\s*\[[^\]]+]:\s*(\S+)", re.MULTILINE)
 IGNORED_PREFIXES = ("http://", "https://", "mailto:", "data:", "#")
+BYTE_PRESERVED_SNAPSHOTS = {
+    "audits/all-results/REVIEW-ALL.md",
+    "audits/all-results/REVIEW-ALL-source.md",
+    "audits/all-results/DEPENDENCIES-ALL.md",
+    "audits/all-results/DEPENDENCIES-ALL-source.md",
+    "audits/all-results/STATUS-before-live-closure-2026-07-25.md",
+    "archive/old-roadmaps/ROADMAP-before-live-closure-2026-07-25.md",
+    "archive/old-roadmaps/ROADMAP-before-live-closure-source-2026-07-25.md",
+}
 
 
 def tracked_markdown() -> list[Path]:
@@ -22,7 +31,11 @@ def tracked_markdown() -> list[Path]:
         cwd=ROOT,
         text=True,
     )
-    return [ROOT / line for line in output.splitlines() if line]
+    return [
+        ROOT / line
+        for line in output.splitlines()
+        if line and line not in BYTE_PRESERVED_SNAPSHOTS
+    ]
 
 
 def normalize(raw: str) -> str | None:

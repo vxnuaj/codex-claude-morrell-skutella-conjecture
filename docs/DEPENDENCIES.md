@@ -1,169 +1,138 @@
-# Deliverable D — Dependency graph (audited, recomputed from scratch)
+# Live \(k=3\) dependency graph
 
-Machine-readable form: `docs/deps.json` (same nodes/edges). Rules enforced
-(Part V): no result depends on a later result, a conjectural statement, a
-computational observation, or an obsolete version. Computational evidence
-appears ONLY as annotation, never as a dependency. Every node lists
-"downstream affected if false" (transitive users).
+Machine-readable form: [`deps.json`](deps.json).
 
-## External theorem boundary
+Checklist with the same node set: [`../REVIEW.md`](../REVIEW.md).
 
-| node | statement | status |
-|---|---|---|
-| GH | Gale–Hoffman integral feasibility (Theorem H) | self-contained project paper proof; exact Lean interface and necessity only |
-| MFMC | integral max-flow–min-cut | self-contained project paper proof; exact Lean interface and necessity/reduction only |
-| MS4 | Morell–Skutella Theorem 4 (divisible chains) | published external theorem; statement source-verified; Lean statement interface only |
+Comprehensive former graph:
+[`../audits/all-results/deps-all-results.json`](../audits/all-results/deps-all-results.json).
 
-The canonical exact statements, proofs/interfaces, citations, and
-non-implications are in
-[`proofs/Msverify/ExternalInputs/`](../proofs/Msverify/ExternalInputs/).
-No node is installed as a custom Lean axiom. E04--E12 are contextual
-boundary results with no dependency edge into the project's proofs. MS4
-is used only by the `proofs/Msverify/EstablishedBounds/Proof.md` layer
-(T-A--T-D′ and the MS4-tree invariants used by T-F′); the K3 core
-(§§1--10 of `proofs/Msverify/K3/Core/Proof.md`) does not use MS4.
+## Semantics
 
-## Node table (k=3 core; proofs/Msverify/K3/Core/Proof.md names)
+The root is Q2-14, Conjecture 1 for \(k=3\). An edge
+\([X,Y]\) means that discharging \(X\) in the selected proof route
+requires \(Y\). Every dependency group currently has `kind: "all"`.
 
-| node | depends on | unproved deps | downstream affected if false |
-|---|---|---|---|
-| D0 (definitions) | — | — | everything |
-| Lemma R (regime reduction) | T-B | — | scope of every k=3 statement |
-| F1 (arc-load/decomposition) | DAG | — | U, L1′, TP, UN, ASH, W |
-| F2 (crossing identity) | — | — | L1, L1′, M, B, UN, FC, ASH, DC, ZS |
-| F3 (path crossings) | F2 | — | L1, M, ASH |
-| U (unreachability) | F1 | — | L1, L1′, FC |
-| AL (window algebra) | F1 | — | L1, L1′, M, TC, SC, LS, CI, SUB, FC, AL8 |
-| AL8 (ultrathin) | AL | — | FC (pointwise cap consistency) |
-| L1 | GH, U, F1–F3, AL | — | M, FC(m≥2), construction |
-| L1′ | GH, U, F1–F3, AL | — | FC(m=1), construction |
-| M (†) | GH, L1, U, F2, F3, AL | — | TC, SC |
-| TC (thin-cap m≥2) | M, AL | — | (narrative; superseded by FC for assembly) |
-| SC (split-cap) | M, AL | — | split-step narrative |
-| B (bridge mass) | F2, F3 | — | ZS; conditional safety notes |
-| DA (damage characterization) | — | — | SUF, CI, RED, JS-statement |
-| UN (units-of-n) | F1, F2 | — | LS, SUF, RED, SUB-T |
-| LS (lower-side) | UN, AL | — | SUF, RED |
-| SUF (sufficiency) | DA, LS | — | RED, JS-statement |
-| CI (consistency) | AL | — | assembly map |
-| TP (two-path selection) | MFMC, F1, F2 | — | assembly map, JS routes |
-| W (fractional witness) | F1, AL | — | RED |
-| RED (no-gap ⟹ k=3) | W, LS, UN, SUF, DA | — | the no-gap route |
-| SUB | AL | — | SUB-T |
-| SUB-T (tight-entry safety) | UN, SUB | — | assembly map |
-| FC (FINAL-CAP) | GH, L1, L1′, U, F1, F2, AL, AL8 | — (audit proof pending external review, m≥2 part) | FC-C, assembly map |
-| FC-C | FC | — | assembly map |
-| ASH (acyclicity shield) | F1, F2, F3 | — | (safe uses only: all-terminals-outside) |
-| DC (distinct thin exits) | F2 | — | JS necessary conditions |
-| CH (chain core) | DAG | — | (unused downstream) |
-| ZS (Z single-crossing, s∈S) | B, F2, AL | — | (unused downstream) |
-| **JS (joint selection)** | — | **OPEN** | Conjecture 1 at k=3 via this program |
+Alternative sufficient routes are deliberately not unioned into this
+graph: doing so would incorrectly make every alternative look necessary.
+They are indexed in
+[`../audits/all-results/ALTERNATIVE-ROUTES.md`](../audits/all-results/ALTERNATIVE-ROUTES.md).
 
-Open faces of JS: F2π (π-thin avoidance), F4 (forced-full), F5 (T4),
-F3x (excursion bound). None has a proof; none is a dependency of any
-node above (verified: the audited chain never cites them).
+The graph contains 64 nodes and 139 distinct edges. Every node is reachable
+from the root, the graph is acyclic, and its maximum dependency depth is
+15. “Fifteenth-order” here is an observed graph depth, not a cutoff:
+future dependencies are included regardless of depth.
 
-## Session-5 / round-8 OM supplement
-
-`docs/deps.json` now includes the later ordered-model program.  The live
-chain is:
+## Top-level architecture
 
 ```text
-proved ordered rows
-  ├─ T0 ─ corrected T1
-  └─ single-window family ─ P4, repaired S4
-T0 + ordered rows ─ explicit master span ─ boundary implication
-                                      └─ multi-thread split law
-P4 + S4 + boundary + multi-thread + windows
-  ─ OPEN all-length Coverage Theorem
-  ─ PARTIALLY PROVED s∉S branch
-  ─ PARTIALLY PROVED Lemma OM
-Lemma OM + OPEN PC2 covering induction + CAP-M1
-  ─ OPEN joint selection at m=1,q=1
+Q2-14  Conjecture 1 for k=3
+├── A01  divisible/nondivisible partition
+├── B05  chain-tail/open-regime reduction
+│   └── B04 ─ B02 ─ {B01, E03}
+├── A02  JS witness implies final-good routing
+│   └── K10 ─ {K08, K09 ─ K13}
+└── Q2-12  general open-regime JS
+    ├── A03  four-regime logical assembly
+    ├── Q2-11   JS(m=1,q=1)
+    │   ├── Q2-10  conditional assembly
+    │   ├── K37    CAP-M1
+    │   ├── Q1-24  Q1
+    │   └── Q2-09  Q2/PC2 carrier/labeling selection
+    │       ├── Q2-09a  ENTRY-COUNT + shifted residual     LEAN-VERIFIED
+    │       └── Q2-09b  fixed-carrier path rounding        LEAN-VERIFIED
+    ├── Q2-11b  JS(m=1,q≥2)       OPEN, no assembly
+    ├── Q2-11c  JS(m≥2,q=1)       OPEN, no assembly
+    └── Q2-11d  JS(m≥2,q≥2)       OPEN, no assembly
 ```
 
-Round-8 invalidations are explicit false nodes, with no surviving
-dependency:
+The three rightmost open leaves are not consequences of Q2-11. Closing Q2
+would close only the first scoped branch.
 
-- old T1 iff without C3;
-- S4 via the all-$d_2$ T2′ assignment;
-- old split-cost iff.
+## Conditional-theorem convention
 
-The repaired P4/S4/master/boundary/multi-thread nodes are
-`proved-pending-review`; the Coverage node remains `open`.  No proved
-pre-session-5 theorem depends on any of these nodes.
+Q2-10 is the proved-on-paper implication
+\[
+\mathrm{CAP\!-\!M1}\land\mathrm{Q1}\land\mathrm{Q2}
+\Longrightarrow\mathrm{JS}(m=q=1).
+\]
 
-## Session-6 Q1 supersession
+Its proof dependencies are K11, K12, K19, and K21. The node Q2-11 depends
+on Q2-10 plus the three antecedents K37, Q1-24, and Q2-09. This separation
+prevents a proved conditional implication from being mislabeled as
+depending for its own proof on an open theorem.
 
-The preceding round-8 endpoint is historical.  The live chain is now:
+The same principle applies to A02 and A03:
 
-```text
-ordered rows + enhanced run frames + grouped conservation
-  ─ placement-complete S2X Coverage (proved-pending-review)
-  ├─ s∉S S2X branch (proved-pending-review)
-  └─ s∈S S2X branch (proved-pending-review)
+- A02 proves the implication from a JS witness to final-goodness; Q2-14
+  separately requires the truth of general JS.
+- A03 proves the four-regime logical assembly; Q2-12 separately requires
+  all four scoped JS statements.
 
-separate REL-PC1d + designated z=0 exit + terminal thread
-  ─ PC1d Coverage (proved-pending-review)
+## Exact open frontier
 
-S2X branches + REL-PC1d + PC1d Coverage
-  ─ Lemma OM / Q1 (proved-pending-review)
+The selected route has four mathematical leaves:
 
-Lemma OM + OPEN PC2 covering induction + CAP-M1
-  ─ OPEN joint selection at m=1,q=1
-```
+1. Q2-09: multi-relief covering at \(m=q=1\);
+2. Q2-11b: JS at \(m=1,q\ge2\);
+3. Q2-11c: JS at \(m\ge2,q=1\);
+4. Q2-11d: JS at \(m\ge2,q\ge2\).
 
-The full proofs are `proofs/Msverify/K3/Q1/S2X.md` and `proofs/Msverify/K3/Q1/PC1D.md`; the audit is
-`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`.  `docs/deps.json` carries the updated machine-readable
-statuses.  Q2 remains an open dependency, so no downstream joint-selection
-node is promoted.
+Q1 is not an open mathematical leaf: its paper proof is internally
+audited and its exact graph-level all-length statements now close the
+`L` and `C` gates in Lean. External specialist review remains pending
+and is not claimed. Q2-01--Q2-04 and Q2-09a are certified:
+their fixed-path equivalence quantifies every finite-cap cut, and Q2-03's
+sixteen source/terminal placements are graph-level Lean-verified.
+Q2-09a supplies an integral path-independent residual flow after
+reserving one lower unit on every positive-lower arc. Q2-09b is
+adversarially audited and Lean-verified: a fixed integral carrier with a
+nonempty fractional \(t_3\)-labeling fiber already admits one integral
+path. The remaining Q2-09 gap is existence of such an
+integral carrier. The exact asymmetric and symmetric lower-deficit
+blue-overlap inequalities, blue mass/support consequences, and pairwise
+directed comparability of deficient arcs are also paper-proved and
+Lean-verified inside the Q2-09 research package. The witnessing blue
+commodity/path may depend on the arc pair. These are internal
+auxiliaries, not new dependency nodes, because they do not discharge
+fractional labelled feasibility or integral projection. The latter now
+has an exact projected cut description whose only genuine rows exclude
+a sole load-two mid exit across a special terminal cut, but boxed
+integrality remains unproved and the combined cut function is not
+submodular.
+Exact positive controls also refute arbitrary
+Q2-09a-residual completion and forced-arc cardinality as a complete
+tie-breaking rule. A positive-support control refutes the stronger
+claim that every minimum-doubled-mid carrier is labelable; existence of
+some labelable minimizer and the lexicographic red-box-overlap tie-break
+remain open. Another positive-support control refutes universal
+labelability when the full red-box distance is minimized globally
+without first minimizing doubled-mid count.
+Another exact control refutes minimizing distance to the normalized
+aggregate \(p_1+p_2+p_3\), even in the existential form.
+An exact Q2-feasible control also refutes any construction that freezes
+even one original normalized marginal. Relaxed CAP/Farkas controls
+further refute deriving fractional
+labelability from only the base lower/class rows, the first three
+progressive local rows, or the older discounted support row. Bounded
+UNSAT support for the base rows plus the stronger blue-excess row, even
+without separately requiring CAP on the canonical topologies through
+seven vertices, is computational evidence only and adds no dependency
+edge.
+See the exact continuation packet
+[`../research/K3/Q2/HANDOFF.md`](../research/K3/Q2/HANDOFF.md).
 
-## 2026-07-24 Q2 deficit supplement
+## Machine invariants
 
-The deficit auxiliaries are now separated so no false finite bound or
-unsupported unboundedness claim can enter a live dependency:
+[`../tools/validate_live_dependency_graph.py`](../tools/validate_live_dependency_graph.py)
+checks:
 
-| node | status | depends on | downstream use |
-|---|---|---|---|
-| CAPM1 | proved on paper | GH, U, F1, F2, AL, AL8 | finite-cap comparison; conditional \(m=q=1\) assembly |
-| PC2FiniteDeficitBound | proved on paper; arithmetic core Lean-verified | CAPM1, definitions | structural context only |
-| PC2UnrestrictedDeficitBound | false, Lean-checked | definitions | none |
-| PC2Deficit1 | false, Lean-checked | definitions | none |
-| PC2Ferry | finite fact, Lean-checked | definitions | mandatory regression only |
-| PC2Deficit2 | false, Lean-checked | definitions | none |
-| PC2AbsoluteBound | open | definitions | none; not a prerequisite for PC2 |
-| PC2Cover | open | PC2Relief | conditional \(m=q=1\) assembly |
-
-The false nodes have no downstream theorem edges. PC2Cover does not
-depend on any proposed constant bound. Its live target is a simultaneous
-path-covering statement that couples each cut's deficit to usable
-entries. Exact statements and certificates are in
-`proofs/Msverify/K3/Q2/DeficitBounds.md`.
-
-## proofs/Msverify/EstablishedBounds/Proof.md layer
-
-| node | depends on | downstream |
-|---|---|---|
-| T-L1 (chain props) | — | T-L2, T-A–T-D′, D0 |
-| T-L2 (residual riding) | MS4, T-L1 | T-A, T-B, T-C, T-D′ |
-| T-A (k=2) | T-L2 | — |
-| T-B (chain tail) | T-L2 | Lemma R (k=3 scope) |
-| T-C, T-D′ | T-L2, T-L1 | — |
-| T-E (splice equivalence) | F1 | — |
-| T-F′ (corrected per-arc dichotomy) | T-L2 identities, MS4-tree scalar invariants | T-F′-CR |
-| T-F-old (original printed statement) | — | FALSE; no live downstream use |
-| T-F′-CR (conditional reduction) | T-F′ | good leaf, conditional on T-F-CF |
-| T-F-CF (universal coupled feasibility) | T-F′ | OPEN; would activate T-F′-CR for every flow |
-| T-PE, T-PF | F1 | — |
-
-## Invalidations performed by this audit (Part V: recomputed, not patched)
-
-- Every pre-audit edge into "forced-full corollary" or "π-escape" was
-  removed; both nodes are deleted from the proved graph (FALSE).
-- LS's incoming edge from "(i)+(ii) as stated" replaced by UN(3).
-- The bidirectional edge "k=3 ⟺ no-gap" replaced by the single edge
-  RED: no-gap → k=3.
-- TC's m=1 clause narrowed (G3); no downstream edge existed from the
-  removed clause in the audited chain.
-- Appendix-C EDF nodes (P1–P3, budgets, deadlines, light-mass) marked
-  Obsolete: superseded by UN; no surviving edges.
+- valid JSON and declared root;
+- every edge endpoint exists;
+- dependency groups and edges encode exactly the same pairs;
+- no duplicate edges or duplicate group targets;
+- acyclicity;
+- every node is reachable from Q2-14;
+- every live graph ID appears in `REVIEW.md`;
+- no archived H-node, false node, or obsolete node enters the graph;
+- all referenced Markdown/Lean paths exist.

@@ -1,148 +1,946 @@
 {
   "meta": {
-    "generated": "2026-07-24 audit; Stage 0, Theorem F, and Q2 deficit supplements",
-    "statuses": ["defined", "verified-algebraically", "lean-verified", "lean-verified-partial", "proved-on-paper", "proved-pending-review", "proof-sketch", "partially-proved", "computationally-supported", "open", "false", "obsolete", "external-theorem"]
+    "generated": "2026-07-25 target-rooted rebuild",
+    "purpose": "Selected live dependency closure for Conjecture 1 at k=3",
+    "root": "Q2-14",
+    "edge_semantics": "[X,Y] means that discharging X in the selected route requires Y",
+    "group_semantics": "Every dependency group in this graph has kind=all; alternative sufficient routes are indexed outside the live graph",
+    "archived_comprehensive_graph": "../audits/all-results/deps-all-results.json",
+    "review": "../REVIEW.md",
+    "statuses": [
+      "lean-verified",
+      "external-theorem",
+      "proved-on-paper",
+      "proved-pending-review",
+      "requires-fresh-review",
+      "open"
+    ]
   },
   "nodes": {
-    "GH": {"name": "Gale-Hoffman feasibility", "status": "proved-on-paper", "source": "Schrijver (2003), Theorem 11.2 and Corollary 11.2f", "note": "self-contained project proof; exact finite Lean interface and necessity, but no Lean sufficiency proof"},
-    "MFMC": {"name": "integral max-flow-min-cut", "status": "proved-on-paper", "source": "Ford-Fulkerson (1962); Schrijver (2003), Chapter 10", "note": "self-contained project proof; exact finite Lean interface and necessity/reduction, but no unconditional Lean sufficiency proof"},
-    "MS4": {"name": "Morell-Skutella Theorem 4", "status": "external-theorem", "source": "Morell-Skutella (2022), Theorem 4", "note": "statement verified directly from the published PDF; published proof not reproduced; Lean statement interface only"},
-    "D0": {"name": "definitions", "status": "defined"},
-    "LemmaR": {"name": "open-regime reduction", "status": "proved-on-paper"},
-    "F1": {"name": "arc-load bound / path decomposition", "status": "proved-on-paper"},
-    "F2": {"name": "crossing identity", "status": "lean-verified"},
-    "F3": {"name": "path crossing bounds", "status": "proved-on-paper"},
-    "U": {"name": "unreachability lemma", "status": "proved-on-paper"},
-    "AL": {"name": "window algebra AL.1-7", "status": "lean-verified-partial", "note": "AL.2,AL.4,AL.5,AL.6-pointwise,AL.7b Lean-verified as scalars; AL.1,AL.3 paper (AL.3 trivial ring, also in Lean as x_sub_xP)"},
-    "AL8": {"name": "ultrathin identity", "status": "lean-verified-partial", "note": "part (a) both directions Lean-verified as scalars; (b),(c) paper"},
-    "L1": {"name": "lower system feasible m>=2", "status": "proved-on-paper"},
-    "L1p": {"name": "absorbed system m=1", "status": "proved-on-paper"},
-    "M": {"name": "master inequality (dagger)", "status": "proved-on-paper"},
-    "TC": {"name": "thin-cap m>=2 (+m=1 s-in-S)", "status": "partially-proved", "note": "m=1 s-notin-S clause OPEN (G3)"},
-    "SC": {"name": "split-cap impossibility", "status": "proved-on-paper"},
-    "B": {"name": "single-exit bridge mass", "status": "proved-on-paper", "note": "safety clause conditional on no-excursion"},
-    "DA": {"name": "damage characterization", "status": "verified-algebraically"},
-    "UN": {"name": "units-of-n", "status": "proved-on-paper", "note": "UN(1) core Lean-verified (units_of_n_tight)"},
-    "LS": {"name": "lower-side theorem (amended)", "status": "proved-on-paper"},
-    "SUF": {"name": "sufficiency theorem", "status": "proved-on-paper"},
-    "CI": {"name": "consistency identities", "status": "proved-on-paper"},
-    "TP": {"name": "two-path selection", "status": "proved-on-paper"},
-    "W": {"name": "fractional witness", "status": "proved-on-paper"},
-    "RED": {"name": "no-gap implies k=3 (one-way)", "status": "proved-on-paper"},
-    "SUB": {"name": "subtraction theorem", "status": "lean-verified", "note": "scalar core+consequences sub_core/sub_d3/sub_d2/sub_d2d3"},
-    "SUBT": {"name": "tight-entry safety", "status": "proved-on-paper"},
-    "FC": {"name": "FINAL-CAP", "status": "proved-pending-review", "note": "m=1 re-verified; m>=2 audit-new; falsified-first 1110 flows 0 fails"},
-    "CAPM1": {"name": "CAP-M1 absorbed-cap carrier at m=1", "status": "proved-on-paper", "note": "thin cap 1, mid cap q+1; paper-audited, not fully Lean-formalized"},
-    "FCC": {"name": "thin co-location control", "status": "proved-on-paper"},
-    "ASH": {"name": "acyclicity shield (all-terminals-outside)", "status": "proved-on-paper"},
-    "DC": {"name": "distinct thin exits", "status": "proved-on-paper"},
-    "CH": {"name": "chain lemma core", "status": "proved-on-paper", "note": "application clause proof-sketch (G14)"},
-    "ZS": {"name": "Z single-crossing s-in-S", "status": "partially-proved", "note": "s-notin-S OPEN (G5)"},
-    "OMRows": {"name": "two-ledger ordered-row relaxation", "status": "proved-on-paper", "note": "each row is a proved consequence of D16.1/PRE; round-7 reviewed"},
-    "OMT0": {"name": "OM certificate T0", "status": "proved-pending-review"},
-    "OMT1Old": {"name": "Proposition T1 with only C1/C2/(star)", "status": "false", "note": "round-8 exact counterexample: E3A X2 X2 E2B E3A"},
-    "OMT1": {"name": "corrected Proposition T1 with C1/C2/C3/(star)", "status": "proved-pending-review"},
-    "OMWindow": {"name": "box-compensated single-window family and RHS", "status": "proved-pending-review"},
-    "OMP4": {"name": "prefix position lemma P4", "status": "proved-pending-review"},
-    "OMS4Old": {"name": "S4 via all-d2 T2-prime", "status": "false", "note": "round-8 exact RHS +736 counterexample"},
-    "OMS4": {"name": "S4 via best-mode d2 suffix window", "status": "proved-pending-review"},
-    "OMMaster": {"name": "explicit all-ferry master-span criterion M", "status": "proved-pending-review"},
-    "OMBoundary": {"name": "M-hardness to CORE-prime boundary implication", "status": "proved-pending-review"},
-    "OMSplitOld": {"name": "old split-cost iff rho2*g > 3c+rho1+2rho2", "status": "false"},
-    "OMMulti": {"name": "disjoint incremental-thread columns and split law", "status": "proved-pending-review"},
-    "OMCoverage": {"name": "placement-complete all-length S2X-q1 enhanced-run coverage theorem", "status": "proved-pending-review", "note": "session-6 run-potential proof; internally audited in REVIEW-Q1-SESSION6.md"},
-    "OMSnot": {"name": "Lemma OM S2X s-notin-S branch", "status": "proved-pending-review"},
-    "OMSin": {"name": "Lemma OM S2X s-in-S placements", "status": "proved-pending-review"},
-    "RELPC1d": {"name": "PC1d ordered-model correspondence/extension", "status": "proved-pending-review", "note": "separate designated-exit model; not D16.1"},
-    "PC1dCoverage": {"name": "PC1d two-state terminal-thread coverage theorem", "status": "proved-pending-review", "note": "session-6 proof; internally audited in REVIEW-Q1-SESSION6.md"},
-    "LemmaOM": {"name": "Lemma OM for S2X-q1 and PC1d profiles (Q1)", "status": "proved-pending-review", "note": "paper-level Q1 closure; Q2 remains open"},
-    "PC2Relief": {"name": "PC2 nu-pi reformulation and relief calculus", "status": "proved-on-paper"},
-    "PC2FiniteDeficitBound": {"name": "finite-cap per-cut bound v0 <= km + 1[t3 in S] - 1[s in S]", "status": "proved-on-paper", "note": "Q2-04; final integer comparison Lean-verified, CAP-M1 dependency paper-only"},
-    "PC2UnrestrictedDeficitBound": {"name": "same per-cut bound without the finite-cap hypothesis", "status": "false", "note": "Q2-04x; exact Lean-checked nu3-ferry fat-exit counterexample"},
-    "PC2Deficit1": {"name": "PC2 uniform finite-cap deficit-one lemma", "status": "false", "note": "Q2-05; nu3-ferry exact Lean-checked counterexample"},
-    "PC2Ferry": {"name": "PC2 holds on the finite nu3-ferry instance", "status": "lean-verified", "note": "Q2-06; explicit path and integral nu certificate"},
-    "PC2Deficit2": {"name": "PC2 uniform finite-cap deficit-two lemma", "status": "false", "note": "Q2-07; exact Lean-checked 21-vertex DAG-flow counterexample with v0=3"},
-    "PC2AbsoluteBound": {"name": "existence of one absolute bound for every open-regime m=q=1 finite-cap deficit", "status": "open", "note": "Q2-08; the former no-constant assertion is withdrawn"},
-    "PC2Cover": {"name": "PC2 multi-relief covering induction", "status": "open"},
-    "JSM1Q1": {"name": "joint selection at m=1,q=1", "status": "open"},
-    "JS": {"name": "joint selection (central open theorem)", "status": "open"},
-    "F2pi": {"name": "pi-thin avoidance m>=2", "status": "open"},
-    "F3x": {"name": "excursion/backward-mass bound", "status": "open"},
-    "F4": {"name": "forced-full arcs x>=d2", "status": "open", "note": "old proof FALSE"},
-    "F5": {"name": "T4 discretionary avoidance", "status": "open"},
-    "G6conv": {"name": "k=3 implies T3-IP feasible", "status": "open"},
-    "ForcedFullCor": {"name": "forced-full corollary as argued", "status": "false"},
-    "PiEscapeCount": {"name": "pi-escape count as written", "status": "false"},
-    "BlockingCut": {"name": "blocking-cut structure thm", "status": "proof-sketch"},
-    "PerCutTriple": {"name": "per-cut triple-capacity", "status": "partially-proved"},
-    "LightMass": {"name": "light-mass inequality", "status": "obsolete"},
-    "TL1": {"name": "THEOREM.md Lemma 1", "status": "proved-on-paper"},
-    "TL2": {"name": "THEOREM.md Lemma 2", "status": "proved-on-paper"},
-    "TA": {"name": "Theorem A (k=2)", "status": "proved-on-paper"},
-    "TB": {"name": "Theorem B (chain tail)", "status": "proved-on-paper"},
-    "TCadd": {"name": "Theorem C (additive)", "status": "proved-on-paper"},
-    "TDp": {"name": "Corollary D' (dmin/3)", "status": "proved-on-paper"},
-    "TE": {"name": "Theorem E (splice)", "status": "proved-on-paper"},
-    "TF": {"name": "Corrected Theorem F' (per-arc dichotomy)", "status": "lean-verified", "note": "original parts (3)-(4) corrected; conditional reduction only; universal coupled feasibility open"},
-    "TFOld": {"name": "Original Theorem F as printed", "status": "false", "note": "four exact arithmetic/fixed-peel defects; retained as labeled history"},
-    "TFCR": {"name": "Theorem F' conditional constrained-rounding corollary", "status": "lean-verified"},
-    "TFCF": {"name": "universal sharing-aware coupled feasibility premise", "status": "open", "note": "stronger window-only variants false"},
-    "TPE": {"name": "Prop E", "status": "proved-on-paper"},
-    "TPF": {"name": "Prop F", "status": "proved-on-paper"}
+    "Q2-14": {
+      "name": "Conjecture 1 for k=3",
+      "status": "open",
+      "scope": "all three-commodity instances",
+      "role": "root",
+      "markdown": "proofs/Msverify/K3/Live/Proof.md"
+    },
+    "A01": {
+      "name": "divisible/nondivisible regime partition",
+      "status": "proved-on-paper",
+      "scope": "all ordered positive demand triples",
+      "role": "assembly",
+      "markdown": "proofs/Msverify/K3/Live/Proof.md",
+      "lean": "proofs/Msverify/K3/Live/DependencyAssembly.lean",
+      "lean_scope": "generic binary case split only"
+    },
+    "A02": {
+      "name": "joint-selection witness implies final-good routing",
+      "status": "proved-on-paper",
+      "scope": "one open-regime instance and fixed decomposition",
+      "role": "assembly",
+      "markdown": "research/K3/JointSelection.md",
+      "lean_scope": "component theorems K08-K10 and K13 are exact; no single JS wrapper"
+    },
+    "A03": {
+      "name": "four positive (m,q) regimes imply general open-regime JS",
+      "status": "proved-on-paper",
+      "scope": "positive integer m and q",
+      "role": "assembly",
+      "markdown": "proofs/Msverify/K3/Live/Proof.md",
+      "lean": "proofs/Msverify/K3/Live/DependencyAssembly.lean",
+      "lean_scope": "full generic four-regime logical assembly"
+    },
+    "E01": {
+      "name": "integral max-flow/min-cut",
+      "status": "lean-verified",
+      "scope": "finite integer-capacity networks",
+      "role": "external-foundation",
+      "markdown": "proofs/Msverify/ExternalInputs/Proof.md",
+      "lean": "proofs/Msverify/Shared/IntegralMaxFlow.lean"
+    },
+    "E02": {
+      "name": "Gale-Hoffman bounded integral transshipment",
+      "status": "lean-verified",
+      "scope": "finite integral lower/upper bounds, including optional infinity",
+      "role": "external-foundation",
+      "markdown": "proofs/Msverify/ExternalInputs/Proof.md",
+      "lean": "proofs/Msverify/Shared/IntegralTransshipment.lean"
+    },
+    "E03": {
+      "name": "Morell-Skutella Theorem 4",
+      "status": "external-theorem",
+      "scope": "real divisibility-chain demands",
+      "role": "external-foundation",
+      "markdown": "proofs/Msverify/ExternalInputs/Proof.md",
+      "lean_scope": "statement interface only; published proof not reproduced"
+    },
+    "F01": {
+      "name": "finite flow model, fixed decomposition, windows, and ranges",
+      "status": "lean-verified",
+      "scope": "project definitions",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Foundations/Definitions.lean"
+    },
+    "F02": {
+      "name": "finite-DAG path decomposition and arc-load bound",
+      "status": "external-theorem",
+      "scope": "single-source/single-terminal DAG flow",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean_scope": "explicit theorem witness passed to downstream declarations"
+    },
+    "F04": {
+      "name": "crossing identity",
+      "status": "lean-verified",
+      "scope": "finite directed cuts",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Shared/DirectedCuts.lean"
+    },
+    "F05": {
+      "name": "path crossing bounds",
+      "status": "lean-verified",
+      "scope": "finite directed paths and successor-closed cuts",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Foundations/FlowBasics.lean"
+    },
+    "F06": {
+      "name": "successor-closed unreachability",
+      "status": "lean-verified",
+      "scope": "finite ranked DAG",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Foundations/SuccessorClosed.lean"
+    },
+    "F07": {
+      "name": "pointwise equality from domination and equality of sums",
+      "status": "lean-verified",
+      "scope": "finite ordered additive families",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Shared/FiniteSumEquality.lean"
+    },
+    "F08": {
+      "name": "scalar window algebra",
+      "status": "lean-verified",
+      "scope": "all arcs of a fixed K3 flow",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Foundations/WindowAlgebra.lean"
+    },
+    "F09": {
+      "name": "ultrathin identity and thin lower-count zero",
+      "status": "lean-verified",
+      "scope": "all arcs of a fixed K3 flow",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Foundations/WindowAlgebra.lean"
+    },
+    "F10": {
+      "name": "prefix crossing inequalities",
+      "status": "lean-verified",
+      "scope": "topologically ordered arcs",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Foundations/PrefixCrossing.lean"
+    },
+    "F11": {
+      "name": "t3-unreachable region",
+      "status": "lean-verified",
+      "scope": "finite ranked DAG",
+      "role": "foundation",
+      "markdown": "proofs/Msverify/Foundations/Proof.md",
+      "lean": "proofs/Msverify/Foundations/FlowBasics.lean"
+    },
+    "B01": {
+      "name": "bottom-up floor-chain properties",
+      "status": "lean-verified",
+      "scope": "finite positive demand vectors",
+      "role": "chain-branch",
+      "markdown": "proofs/Msverify/EstablishedBounds/Proof.md",
+      "lean": "proofs/Msverify/EstablishedBounds/General.lean"
+    },
+    "B02": {
+      "name": "residual-riding bound",
+      "status": "lean-verified",
+      "scope": "finite demand vectors with an explicit MS4 witness",
+      "role": "chain-branch",
+      "markdown": "proofs/Msverify/EstablishedBounds/Proof.md",
+      "lean": "proofs/Msverify/EstablishedBounds/General.lean"
+    },
+    "B04": {
+      "name": "chain-tail theorem",
+      "status": "lean-verified",
+      "scope": "the k-1 smallest demands form a divisibility chain",
+      "role": "chain-branch",
+      "markdown": "proofs/Msverify/EstablishedBounds/Proof.md",
+      "lean": "proofs/Msverify/EstablishedBounds/General.lean"
+    },
+    "B05": {
+      "name": "reduction to the nondivisible open regime",
+      "status": "lean-verified",
+      "scope": "three ordered positive demands",
+      "role": "chain-branch",
+      "markdown": "proofs/Msverify/EstablishedBounds/Proof.md",
+      "lean": "proofs/Msverify/EstablishedBounds/General.lean"
+    },
+    "K01": {
+      "name": "lower-system feasibility for m>=2",
+      "status": "lean-verified",
+      "scope": "open-regime ordinary carrier",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/CarrierFeasibility.lean"
+    },
+    "K02": {
+      "name": "absorbed lower-system feasibility for m=1",
+      "status": "lean-verified",
+      "scope": "open-regime absorbed carrier",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/CarrierFeasibility.lean"
+    },
+    "K07": {
+      "name": "single-exit bridge mass",
+      "status": "lean-verified",
+      "scope": "one-exit directed cuts",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/BridgeSafety.lean"
+    },
+    "K08": {
+      "name": "exact upper-damage characterization",
+      "status": "lean-verified",
+      "scope": "three selected paths on one arc",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/DamageAndLowerSide.lean"
+    },
+    "K09": {
+      "name": "repaired lower-side theorem",
+      "status": "lean-verified",
+      "scope": "dominated selected paths and units-of-n certificate",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/DamageAndLowerSide.lean"
+    },
+    "K10": {
+      "name": "raw sufficiency theorem",
+      "status": "lean-verified",
+      "scope": "one fixed K3 instance and selected paths",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/DamageAndLowerSide.lean"
+    },
+    "K11": {
+      "name": "upper-window consistency identities",
+      "status": "lean-verified",
+      "scope": "one carrier and selected paths",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/DamageAndLowerSide.lean"
+    },
+    "K12": {
+      "name": "labelled two-path selection",
+      "status": "lean-verified",
+      "scope": "integral carrier with protected unit-capacity arcs",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/TwoPathSelection.lean"
+    },
+    "K13": {
+      "name": "units-of-n theorem",
+      "status": "lean-verified",
+      "scope": "integral carrier and dominated labelled paths",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/UnitsOfNFull.lean"
+    },
+    "K18": {
+      "name": "subtraction theorem",
+      "status": "lean-verified",
+      "scope": "ordinary and absorbed carrier windows",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/SubtractionAndTightSafety.lean"
+    },
+    "K19": {
+      "name": "tight-entry safety",
+      "status": "lean-verified",
+      "scope": "ordinary and absorbed carrier systems",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/SubtractionAndTightSafety.lean"
+    },
+    "K20": {
+      "name": "FINAL-CAP in both carrier regimes",
+      "status": "lean-verified",
+      "scope": "all open-regime K3 flows",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/FinalCap.lean"
+    },
+    "K21": {
+      "name": "thin co-location control",
+      "status": "lean-verified",
+      "scope": "ordinary and absorbed FINAL-CAP carriers",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/ThinCoLocation.lean"
+    },
+    "K37": {
+      "name": "CAP-M1 absorbed thin/mid caps",
+      "status": "lean-verified",
+      "scope": "m=1 open-regime flows",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/SimultaneousCaps.lean"
+    },
+    "K40": {
+      "name": "PC1 preliminary witness classes",
+      "status": "lean-verified",
+      "scope": "three nonresidual PC1 cut classes",
+      "role": "core",
+      "markdown": "proofs/Msverify/K3/Core/Proof.md",
+      "lean": "proofs/Msverify/K3/Core/PC1Preliminary.lean"
+    },
+    "Q1-01": {
+      "name": "S2X graph-to-ordered-model correspondence",
+      "status": "lean-verified",
+      "scope": "m=q=1 S2X witnesses",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/S2X.md",
+      "lean": "proofs/Msverify/K3/Q1/S2XCorrespondence.lean"
+    },
+    "Q1-02": {
+      "name": "full model to grouped two-ledger relaxation",
+      "status": "lean-verified",
+      "scope": "m=q=1 ordered model",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/S2X.md",
+      "lean": "proofs/Msverify/K3/Q1/BlockFrameSemantics.lean"
+    },
+    "Q1-14": {
+      "name": "all-terminals-inside coverage theorem",
+      "status": "lean-verified",
+      "scope": "one terminal placement family",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/CoverageAppendix.md",
+      "lean": "proofs/Msverify/K3/Q1/S2XCombinatorics.lean"
+    },
+    "Q1-15": {
+      "name": "enhanced run-score certificate",
+      "status": "lean-verified",
+      "scope": "all ordered-model runs",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/S2X.md",
+      "lean": "proofs/Msverify/K3/Q1/CertificateAlgebra.lean"
+    },
+    "Q1-16": {
+      "name": "local run bounds",
+      "status": "lean-verified",
+      "scope": "all noncertifying runs",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/CoverageAppendix.md",
+      "lean": "proofs/Msverify/K3/Q1/RunAlgebra.lean"
+    },
+    "Q1-17": {
+      "name": "four-level potential transition",
+      "status": "lean-verified",
+      "scope": "all nonreset transitions",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/CoverageAppendix.md",
+      "lean": "proofs/Msverify/K3/Q1/S2XCombinatorics.lean"
+    },
+    "Q1-18": {
+      "name": "boundary frames and terminal-placement closure",
+      "status": "lean-verified",
+      "scope": "both source placements and all terminal placements",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/S2X.md",
+      "lean": "proofs/Msverify/K3/Q1/OrderedModel.lean"
+    },
+    "Q1-19": {
+      "name": "full S2X-OM theorem",
+      "status": "lean-verified",
+      "scope": "m=q=1 S2X",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/S2X.md",
+      "lean": "proofs/Msverify/K3/Q1/S2XCorrespondence.lean"
+    },
+    "Q1-20": {
+      "name": "REL-PC1D correspondence",
+      "status": "lean-verified",
+      "scope": "residual PC1 designated-exit witnesses",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/PC1D.md",
+      "lean": "proofs/Msverify/K3/Q1/PC1Correspondence.lean"
+    },
+    "Q1-21": {
+      "name": "PC1D ordinary run score",
+      "status": "lean-verified",
+      "scope": "ordinary PC1D state",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/PC1D.md",
+      "lean": "proofs/Msverify/K3/Q1/PC1FrameSemantics.lean"
+    },
+    "Q1-21a": {
+      "name": "PC1D terminal group-3 thread",
+      "status": "lean-verified",
+      "scope": "terminal PC1D state",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/PC1D.md",
+      "lean": "proofs/Msverify/K3/Q1/PC1FrameSemantics.lean"
+    },
+    "Q1-22": {
+      "name": "PC1D two-state invariant",
+      "status": "lean-verified",
+      "scope": "all PC1D gap transitions",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/PC1D.md",
+      "lean": "proofs/Msverify/K3/Q1/PC1DCombinatorics.lean"
+    },
+    "Q1-23": {
+      "name": "PC1D terminal contradiction",
+      "status": "lean-verified",
+      "scope": "all PC1D terminal placements",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/PC1D.md",
+      "lean": "proofs/Msverify/K3/Q1/PC1OrderedModel.lean"
+    },
+    "Q1-23a": {
+      "name": "PC1 composition theorem",
+      "status": "lean-verified",
+      "scope": "all PC1 witness classes at m=q=1",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/PC1D.md",
+      "lean": "proofs/Msverify/K3/Q1/PC1Correspondence.lean"
+    },
+    "Q1-24": {
+      "name": "Lemma OM / complete Q1 statement",
+      "status": "lean-verified",
+      "scope": "m=q=1",
+      "role": "q1",
+      "markdown": "proofs/Msverify/K3/Q1/Proof.md",
+      "lean": "proofs/Msverify/K3/Q1/LemmaOM.lean"
+    },
+    "Q2-01": {
+      "name": "exact nu-pi reformulation",
+      "status": "lean-verified",
+      "scope": "fixed m=q=1 path and carrier",
+      "role": "q2",
+      "markdown": "proofs/Msverify/K3/Q2/Proof.md",
+      "lean": "proofs/Msverify/K3/Q2/Foundation.lean"
+    },
+    "Q2-02": {
+      "name": "fixed-path relief calculus",
+      "status": "lean-verified",
+      "scope": "every finite-cap cut at m=q=1",
+      "role": "q2",
+      "markdown": "proofs/Msverify/K3/Q2/Proof.md",
+      "lean": "proofs/Msverify/K3/Q2/Foundation.lean"
+    },
+    "Q2-03": {
+      "name": "positive-baseline cuts have a lower-positive entry",
+      "status": "lean-verified",
+      "scope": "both source placements and all eight terminal placements",
+      "role": "q2",
+      "markdown": "proofs/Msverify/K3/Q2/Proof.md",
+      "lean": "proofs/Msverify/K3/Q2/Foundation.lean"
+    },
+    "Q2-04": {
+      "name": "finite-cap per-cut deficit bound",
+      "status": "lean-verified",
+      "scope": "finite-cap cuts at m=q=1",
+      "role": "q2",
+      "markdown": "proofs/Msverify/K3/Q2/Proof.md",
+      "lean": "proofs/Msverify/K3/Q2/Foundation.lean",
+      "lean_scope": "full graph-level theorem through CAP-M1"
+    },
+    "Q2-09a": {
+      "name": "ENTRY-COUNT and path-independent shifted residual feasibility",
+      "status": "lean-verified",
+      "scope": "all finite-cap cuts at m=q=1; no common t3 path selected",
+      "role": "q2",
+      "markdown": "proofs/Msverify/K3/Q2/EntryCount.md",
+      "lean": "proofs/Msverify/K3/Q2/EntryCount.lean"
+    },
+    "Q2-09b": {
+      "name": "fixed-carrier fractional t3-labelability rounds to one path",
+      "status": "lean-verified",
+      "scope": "one integral absorbed carrier with thin cap 1 and mid cap 2; Q2 application at m=q=1",
+      "role": "q2",
+      "markdown": "proofs/Msverify/K3/Q2/FixedCarrier.md",
+      "lean": "proofs/Msverify/K3/Q2/FixedCarrier.lean",
+      "lean_scope": "exact fixed-carrier fractional/path-labelability equivalence"
+    },
+    "Q2-09": {
+      "name": "one-path all-finite-cuts relief theorem / Q2",
+      "status": "open",
+      "scope": "existence of an integral carrier with a nonempty fractional t3-labeling fiber at m=q=1",
+      "role": "open-leaf",
+      "markdown": "research/K3/Q2/HANDOFF.md"
+    },
+    "Q2-10": {
+      "name": "CAP-M1 and Q1 and Q2 imply JS at m=q=1",
+      "status": "requires-fresh-review",
+      "scope": "m=q=1",
+      "role": "assembly",
+      "markdown": "research/K3/JointSelection.md"
+    },
+    "Q2-11": {
+      "name": "joint selection at m=q=1",
+      "status": "open",
+      "scope": "m=q=1",
+      "role": "open-leaf",
+      "markdown": "research/K3/JointSelection.md"
+    },
+    "Q2-11b": {
+      "name": "joint selection at m=1 and q>=2",
+      "status": "open",
+      "scope": "m=1, q>=2",
+      "role": "open-leaf",
+      "markdown": "proofs/Msverify/K3/Live/Proof.md"
+    },
+    "Q2-11c": {
+      "name": "joint selection at m>=2 and q=1",
+      "status": "open",
+      "scope": "m>=2, q=1",
+      "role": "open-leaf",
+      "markdown": "proofs/Msverify/K3/Live/Proof.md"
+    },
+    "Q2-11d": {
+      "name": "joint selection at m>=2 and q>=2",
+      "status": "open",
+      "scope": "m>=2, q>=2",
+      "role": "open-leaf",
+      "markdown": "proofs/Msverify/K3/Live/Proof.md"
+    },
+    "Q2-12": {
+      "name": "general open-regime joint selection",
+      "status": "open",
+      "scope": "all positive m,q in the nondivisible regime",
+      "role": "open-assembly",
+      "markdown": "research/K3/JointSelection.md"
+    }
   },
-  "edges": [
-    ["LemmaR", "TB"],
-    ["F3", "F2"], ["U", "F1"],
-    ["AL", "F1"], ["AL8", "AL"],
-    ["L1", "GH"], ["L1", "U"], ["L1", "F1"], ["L1", "F2"], ["L1", "F3"], ["L1", "AL"],
-    ["L1p", "GH"], ["L1p", "U"], ["L1p", "F1"], ["L1p", "F2"], ["L1p", "F3"], ["L1p", "AL"],
-    ["M", "GH"], ["M", "L1"], ["M", "U"], ["M", "F2"], ["M", "F3"], ["M", "AL"],
-    ["TC", "M"], ["TC", "AL"],
-    ["SC", "M"], ["SC", "AL"],
-    ["B", "F2"], ["B", "F3"],
-    ["UN", "F1"], ["UN", "F2"],
-    ["LS", "UN"], ["LS", "AL"],
-    ["SUF", "DA"], ["SUF", "LS"],
-    ["CI", "AL"],
-    ["TP", "MFMC"], ["TP", "F1"], ["TP", "F2"],
-    ["W", "F1"], ["W", "AL"],
-    ["RED", "W"], ["RED", "LS"], ["RED", "UN"], ["RED", "SUF"], ["RED", "DA"],
-    ["SUB", "AL"],
-    ["SUBT", "UN"], ["SUBT", "SUB"],
-    ["FC", "GH"], ["FC", "L1"], ["FC", "L1p"], ["FC", "U"], ["FC", "F1"], ["FC", "F2"], ["FC", "AL"], ["FC", "AL8"],
-    ["CAPM1", "GH"], ["CAPM1", "U"], ["CAPM1", "F1"], ["CAPM1", "F2"], ["CAPM1", "AL"], ["CAPM1", "AL8"],
-    ["FCC", "FC"],
-    ["ASH", "F1"], ["ASH", "F2"], ["ASH", "F3"],
-    ["DC", "F2"],
-    ["ZS", "B"], ["ZS", "F2"], ["ZS", "AL"],
-    ["OMRows", "F1"], ["OMRows", "F2"],
-    ["OMT0", "OMRows"],
-    ["OMT1", "OMT0"], ["OMT1", "OMRows"],
-    ["OMWindow", "OMRows"],
-    ["OMP4", "OMWindow"],
-    ["OMS4", "OMWindow"],
-    ["OMMaster", "OMT0"], ["OMMaster", "OMRows"],
-    ["OMBoundary", "OMMaster"],
-    ["OMMulti", "OMMaster"],
-    ["OMCoverage", "OMP4"], ["OMCoverage", "OMS4"],
-    ["OMCoverage", "OMBoundary"], ["OMCoverage", "OMMulti"],
-    ["OMCoverage", "OMWindow"],
-    ["OMSnot", "OMCoverage"], ["OMSin", "OMCoverage"],
-    ["PC1dCoverage", "OMRows"], ["PC1dCoverage", "RELPC1d"],
-    ["LemmaOM", "OMSnot"], ["LemmaOM", "OMSin"], ["LemmaOM", "RELPC1d"], ["LemmaOM", "PC1dCoverage"],
-    ["PC2FiniteDeficitBound", "CAPM1"], ["PC2FiniteDeficitBound", "D0"],
-    ["PC2UnrestrictedDeficitBound", "D0"],
-    ["PC2Deficit1", "D0"], ["PC2Ferry", "D0"], ["PC2Deficit2", "D0"],
-    ["PC2AbsoluteBound", "D0"],
-    ["PC2Cover", "PC2Relief"],
-    ["JSM1Q1", "LemmaOM"], ["JSM1Q1", "PC2Cover"], ["JSM1Q1", "CAPM1"],
-    ["JS", "F2pi"], ["JS", "F4"], ["JS", "F5"], ["F2pi", "F3x"],
-    ["TL2", "MS4"], ["TL2", "TL1"],
-    ["TA", "TL2"], ["TB", "TL2"], ["TCadd", "TL2"], ["TCadd", "TL1"], ["TDp", "TL2"], ["TDp", "TL1"],
-    ["TE", "F1"],
-    ["TF", "TL2"], ["TF", "MS4"],
-    ["TFCR", "TF"], ["TFCF", "TF"],
-    ["TPE", "F1"], ["TPF", "F1"]
+  "dependency_groups": [
+    {
+      "target": "Q2-14",
+      "kind": "all",
+      "requires": ["A01", "B05", "A02", "Q2-12"],
+      "note": "divisible and nondivisible cases must both be covered"
+    },
+    {
+      "target": "A01",
+      "kind": "all",
+      "requires": ["F01"]
+    },
+    {
+      "target": "A02",
+      "kind": "all",
+      "requires": ["K10"]
+    },
+    {
+      "target": "Q2-12",
+      "kind": "all",
+      "requires": ["A03", "Q2-11", "Q2-11b", "Q2-11c", "Q2-11d"],
+      "note": "selected proof is an exhaustive four-regime case split"
+    },
+    {
+      "target": "Q2-11",
+      "kind": "all",
+      "requires": ["Q2-10", "K37", "Q1-24", "Q2-09"],
+      "note": "conditional theorem plus its three discharged antecedents"
+    },
+    {
+      "target": "Q2-10",
+      "kind": "all",
+      "requires": ["K11", "K12", "K19", "K21"],
+      "note": "proof dependencies of the conditional assembly"
+    },
+    {
+      "target": "B05",
+      "kind": "all",
+      "requires": ["B04"]
+    },
+    {
+      "target": "B04",
+      "kind": "all",
+      "requires": ["B02", "E03"]
+    },
+    {
+      "target": "B02",
+      "kind": "all",
+      "requires": ["B01", "E03"]
+    },
+    {
+      "target": "K10",
+      "kind": "all",
+      "requires": ["K08", "K09"]
+    },
+    {
+      "target": "K09",
+      "kind": "all",
+      "requires": ["F08", "K13"]
+    },
+    {
+      "target": "K13",
+      "kind": "all",
+      "requires": ["F02", "F04", "F07"]
+    },
+    {
+      "target": "K37",
+      "kind": "all",
+      "requires": ["F08", "K02", "K20"]
+    },
+    {
+      "target": "K20",
+      "kind": "all",
+      "requires": ["E02", "K01", "K02", "F02", "F04", "F05", "F06", "F08", "F09"]
+    },
+    {
+      "target": "K01",
+      "kind": "all",
+      "requires": ["E02", "F02", "F04", "F05", "F06", "F08"]
+    },
+    {
+      "target": "K02",
+      "kind": "all",
+      "requires": ["E02", "F02", "F04", "F05", "F06", "F08"]
+    },
+    {
+      "target": "K07",
+      "kind": "all",
+      "requires": ["F04", "F05"]
+    },
+    {
+      "target": "K08",
+      "kind": "all",
+      "requires": ["F01"]
+    },
+    {
+      "target": "K11",
+      "kind": "all",
+      "requires": ["F08"]
+    },
+    {
+      "target": "K12",
+      "kind": "all",
+      "requires": ["E01", "E02", "F02", "F04"]
+    },
+    {
+      "target": "K18",
+      "kind": "all",
+      "requires": ["F08"]
+    },
+    {
+      "target": "K19",
+      "kind": "all",
+      "requires": ["K13", "K18"]
+    },
+    {
+      "target": "K21",
+      "kind": "all",
+      "requires": ["K20", "K12"]
+    },
+    {
+      "target": "K40",
+      "kind": "all",
+      "requires": ["F02", "F04", "F08", "F11", "K37"]
+    },
+    {
+      "target": "Q1-24",
+      "kind": "all",
+      "requires": ["Q1-19", "Q1-23a"]
+    },
+    {
+      "target": "Q1-19",
+      "kind": "all",
+      "requires": ["Q1-01", "Q1-02", "Q1-14", "Q1-18"]
+    },
+    {
+      "target": "Q1-01",
+      "kind": "all",
+      "requires": ["F10"]
+    },
+    {
+      "target": "Q1-02",
+      "kind": "all",
+      "requires": ["Q1-01"]
+    },
+    {
+      "target": "Q1-15",
+      "kind": "all",
+      "requires": ["Q1-02"]
+    },
+    {
+      "target": "Q1-16",
+      "kind": "all",
+      "requires": ["Q1-15"]
+    },
+    {
+      "target": "Q1-17",
+      "kind": "all",
+      "requires": ["Q1-15", "Q1-16"]
+    },
+    {
+      "target": "Q1-14",
+      "kind": "all",
+      "requires": ["Q1-15", "Q1-16", "Q1-17"]
+    },
+    {
+      "target": "Q1-18",
+      "kind": "all",
+      "requires": ["Q1-15", "Q1-16", "Q1-17"]
+    },
+    {
+      "target": "Q1-20",
+      "kind": "all",
+      "requires": ["F10", "F11", "K37", "K40"]
+    },
+    {
+      "target": "Q1-21",
+      "kind": "all",
+      "requires": ["Q1-20"]
+    },
+    {
+      "target": "Q1-21a",
+      "kind": "all",
+      "requires": ["Q1-20"]
+    },
+    {
+      "target": "Q1-22",
+      "kind": "all",
+      "requires": ["Q1-21", "Q1-21a"]
+    },
+    {
+      "target": "Q1-23",
+      "kind": "all",
+      "requires": ["Q1-21", "Q1-21a", "Q1-22"]
+    },
+    {
+      "target": "Q1-23a",
+      "kind": "all",
+      "requires": ["K40", "Q1-20", "Q1-23"]
+    },
+    {
+      "target": "Q2-09",
+      "kind": "all",
+      "requires": ["Q2-01", "Q2-02", "Q2-03", "Q2-04", "Q2-09a", "Q2-09b"]
+    },
+    {
+      "target": "Q2-09a",
+      "kind": "all",
+      "requires": ["E02", "F02", "F08", "Q2-01"]
+    },
+    {
+      "target": "Q2-09b",
+      "kind": "all",
+      "requires": ["E02", "F02", "Q2-01"]
+    },
+    {
+      "target": "Q2-01",
+      "kind": "all",
+      "requires": ["F01"]
+    },
+    {
+      "target": "Q2-02",
+      "kind": "all",
+      "requires": ["E02", "F02", "F08", "Q2-01"]
+    },
+    {
+      "target": "Q2-03",
+      "kind": "all",
+      "requires": ["F01", "K07"]
+    },
+    {
+      "target": "Q2-04",
+      "kind": "all",
+      "requires": ["K37"]
+    },
+    {
+      "target": "F02",
+      "kind": "all",
+      "requires": ["F01"]
+    },
+    {
+      "target": "F04",
+      "kind": "all",
+      "requires": ["F01"]
+    },
+    {
+      "target": "F05",
+      "kind": "all",
+      "requires": ["F01", "F04"]
+    },
+    {
+      "target": "F06",
+      "kind": "all",
+      "requires": ["F01", "F02"]
+    },
+    {
+      "target": "F08",
+      "kind": "all",
+      "requires": ["F01", "F02"]
+    },
+    {
+      "target": "F09",
+      "kind": "all",
+      "requires": ["F08"]
+    },
+    {
+      "target": "F10",
+      "kind": "all",
+      "requires": ["F02", "F04"]
+    },
+    {
+      "target": "F11",
+      "kind": "all",
+      "requires": ["F01", "F02"]
+    }
   ],
-  "edge_semantics": "X depends on Y for [X, Y]"
+  "edges": [
+    ["Q2-14", "A01"],
+    ["Q2-14", "B05"],
+    ["Q2-14", "A02"],
+    ["Q2-14", "Q2-12"],
+    ["A01", "F01"],
+    ["A02", "K10"],
+    ["Q2-12", "A03"],
+    ["Q2-12", "Q2-11"],
+    ["Q2-12", "Q2-11b"],
+    ["Q2-12", "Q2-11c"],
+    ["Q2-12", "Q2-11d"],
+    ["Q2-11", "Q2-10"],
+    ["Q2-11", "K37"],
+    ["Q2-11", "Q1-24"],
+    ["Q2-11", "Q2-09"],
+    ["Q2-10", "K11"],
+    ["Q2-10", "K12"],
+    ["Q2-10", "K19"],
+    ["Q2-10", "K21"],
+    ["B05", "B04"],
+    ["B04", "B02"],
+    ["B04", "E03"],
+    ["B02", "B01"],
+    ["B02", "E03"],
+    ["K10", "K08"],
+    ["K10", "K09"],
+    ["K09", "F08"],
+    ["K09", "K13"],
+    ["K13", "F02"],
+    ["K13", "F04"],
+    ["K13", "F07"],
+    ["K37", "F08"],
+    ["K37", "K02"],
+    ["K37", "K20"],
+    ["K20", "E02"],
+    ["K20", "K01"],
+    ["K20", "K02"],
+    ["K20", "F02"],
+    ["K20", "F04"],
+    ["K20", "F05"],
+    ["K20", "F06"],
+    ["K20", "F08"],
+    ["K20", "F09"],
+    ["K01", "E02"],
+    ["K01", "F02"],
+    ["K01", "F04"],
+    ["K01", "F05"],
+    ["K01", "F06"],
+    ["K01", "F08"],
+    ["K02", "E02"],
+    ["K02", "F02"],
+    ["K02", "F04"],
+    ["K02", "F05"],
+    ["K02", "F06"],
+    ["K02", "F08"],
+    ["K07", "F04"],
+    ["K07", "F05"],
+    ["K08", "F01"],
+    ["K11", "F08"],
+    ["K12", "E01"],
+    ["K12", "E02"],
+    ["K12", "F02"],
+    ["K12", "F04"],
+    ["K18", "F08"],
+    ["K19", "K13"],
+    ["K19", "K18"],
+    ["K21", "K20"],
+    ["K21", "K12"],
+    ["K40", "F02"],
+    ["K40", "F04"],
+    ["K40", "F08"],
+    ["K40", "F11"],
+    ["K40", "K37"],
+    ["Q1-24", "Q1-19"],
+    ["Q1-24", "Q1-23a"],
+    ["Q1-19", "Q1-01"],
+    ["Q1-19", "Q1-02"],
+    ["Q1-19", "Q1-14"],
+    ["Q1-19", "Q1-18"],
+    ["Q1-01", "F10"],
+    ["Q1-02", "Q1-01"],
+    ["Q1-15", "Q1-02"],
+    ["Q1-16", "Q1-15"],
+    ["Q1-17", "Q1-15"],
+    ["Q1-17", "Q1-16"],
+    ["Q1-14", "Q1-15"],
+    ["Q1-14", "Q1-16"],
+    ["Q1-14", "Q1-17"],
+    ["Q1-18", "Q1-15"],
+    ["Q1-18", "Q1-16"],
+    ["Q1-18", "Q1-17"],
+    ["Q1-20", "F10"],
+    ["Q1-20", "F11"],
+    ["Q1-20", "K37"],
+    ["Q1-20", "K40"],
+    ["Q1-21", "Q1-20"],
+    ["Q1-21a", "Q1-20"],
+    ["Q1-22", "Q1-21"],
+    ["Q1-22", "Q1-21a"],
+    ["Q1-23", "Q1-21"],
+    ["Q1-23", "Q1-21a"],
+    ["Q1-23", "Q1-22"],
+    ["Q1-23a", "K40"],
+    ["Q1-23a", "Q1-20"],
+    ["Q1-23a", "Q1-23"],
+    ["Q2-09", "Q2-01"],
+    ["Q2-09", "Q2-02"],
+    ["Q2-09", "Q2-03"],
+    ["Q2-09", "Q2-04"],
+    ["Q2-09", "Q2-09a"],
+    ["Q2-09", "Q2-09b"],
+    ["Q2-09a", "E02"],
+    ["Q2-09a", "F02"],
+    ["Q2-09a", "F08"],
+    ["Q2-09a", "Q2-01"],
+    ["Q2-09b", "E02"],
+    ["Q2-09b", "F02"],
+    ["Q2-09b", "Q2-01"],
+    ["Q2-01", "F01"],
+    ["Q2-02", "E02"],
+    ["Q2-02", "F02"],
+    ["Q2-02", "F08"],
+    ["Q2-02", "Q2-01"],
+    ["Q2-03", "F01"],
+    ["Q2-03", "K07"],
+    ["Q2-04", "K37"],
+    ["F02", "F01"],
+    ["F04", "F01"],
+    ["F05", "F01"],
+    ["F05", "F04"],
+    ["F06", "F01"],
+    ["F06", "F02"],
+    ["F08", "F01"],
+    ["F08", "F02"],
+    ["F09", "F08"],
+    ["F10", "F02"],
+    ["F10", "F04"],
+    ["F11", "F01"],
+    ["F11", "F02"]
+  ]
 }
