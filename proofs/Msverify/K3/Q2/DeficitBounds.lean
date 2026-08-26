@@ -3,8 +3,10 @@
 
 This module verifies four sharply separated facts.
 
-* Q2-04: the arithmetic comparison from a finite-cap CAP-M1 cut
-  inequality to the stated baseline-deficit bound.
+* Q2-04: an independent arithmetic comparison from a finite-cap CAP-M1
+  cut inequality to the stated baseline-deficit bound.  The full
+  graph-level theorem is `finiteCap_deficit_bound_graph` in
+  `Q2/Foundation.lean`.
 * Q2-04x/Q2-05: the `nu3-ferry` tables are valid commodity flows; its
   designated cut has deficit two, while a cut with a fat exit shows why
   Q2-04 must explicitly be restricted to finite-cap cuts.
@@ -15,9 +17,11 @@ This module verifies four sharply separated facts.
 * Q2-07: a second exact rational flow on a 21-vertex acyclic two-track
   graph has a finite-cap cut of deficit three.
 
-The module contains no axiom and no `sorry`.  It does not formalize
-CAP-M1 itself, the all-instance Hoffman theorem, general Q2/PC2, or the open
-question whether baseline deficits admit some absolute constant bound.
+The module contains no axiom and no `sorry`.  It does not itself
+formalize CAP-M1 or the all-instance Hoffman theorem; those are connected
+to Q2-04 in `Q2/Foundation.lean`.  It does not formalize general Q2/PC2
+or the open question whether baseline deficits admit some absolute
+constant bound.
 -/
 import Mathlib
 import Msverify.Shared.Basic

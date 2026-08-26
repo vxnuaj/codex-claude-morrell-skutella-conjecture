@@ -8,7 +8,7 @@ statements.
 
 | ID | Exact statement | Verdict |
 |---|---|---|
-| Q2-04 | Every **finite-cap** cut satisfies \(v_0(S)\le k_m+\mathbf 1[t_3\in S]-\mathbf 1[s\in S]\). | Proved on paper; the final integer comparison is Lean-verified, conditional on the paper-level CAP-M1 cut inequality. |
+| Q2-04 | Every **finite-cap** cut satisfies \(v_0(S)\le k_m+\mathbf 1[t_3\in S]-\mathbf 1[s\in S]\). | Fully graph-level Lean-verified in `Foundation.lean`; this note retains an independent arithmetic derivation. |
 | Q2-04x | The same inequality for arbitrary cuts, with no finite-cap hypothesis. | False by the exact `nu3-ferry` cut \(\{o_0\}\). |
 | Q2-05 | Every finite-cap cut has \(v_0(S)\le1\). | False by the exact `nu3-ferry` cut with \(v_0=2\). |
 | Q2-06 | PC2 holds on the finite `nu3-ferry` instance. | True by one explicit path and one explicit integral \(\nu\). |
@@ -116,9 +116,11 @@ v_0(S)
 \]
 
 This proves Q2-04 with the finite-cap hypothesis. The Lean theorem
-`finiteCap_deficit_bound` verifies the complete integer comparison
-(3.1)--(3.3). It deliberately does not replace the paper proof of
-CAP-M1.
+`finiteCap_deficit_bound` verifies the integer comparison (3.1)--(3.3).
+The graph-level theorem `finiteCap_deficit_bound_graph` in
+[`Foundation.lean`](Foundation.lean) now supplies (3.1) from the fully
+formalized CAP-M1 cut theorem and proves the complete all-instance
+statement.
 
 ## 4. The `nu3-ferry` instance
 
