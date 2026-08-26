@@ -25,3 +25,13 @@ uv run python research/K3/Q2/verification/deficit_cluster_exact.py
 It checks the finite deficit-two and deficit-three graph certificates
 and the explicit `nu3-ferry` PC2 decomposition. It does not prove
 general Q2.
+
+The closed Stage 4 historical audit has its own exact rational replay:
+
+```sh
+uv run python proofs/Msverify/K3/Historical/verification/stage4_exact.py
+```
+
+It independently checks H04, H06, H07, H16, H18/H21, and H28. It
+certifies those finite witnesses only; it proves no all-instance K3
+statement.
