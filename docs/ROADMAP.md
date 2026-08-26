@@ -1,135 +1,207 @@
-# ROADMAP — program state and live queue (session 6 + deficit audit; 2026-07-24)
+# ROADMAP — selected \(k=3\) proof route
 
-*This is the sole live research queue. Entry points:
-`STATUS.md`; the Q1 package under `../proofs/Msverify/K3/Q1/`;
-the K3 core proof under `../proofs/Msverify/K3/Core/`; the active Q2
-package under `../research/K3/Q2/`; and the K2 package under
-`../proofs/Msverify/K2/`. Historical handoffs and prior queues are
-under `../archive/`. Governed by the Mathematical Research Policy in
-the root `CLAUDE.md`.*
+Date: 2026-07-25.
 
-## Program state (honest labels)
+This is the sole live work queue. It is generated conceptually from the
+unchecked nodes in [`../REVIEW.md`](../REVIEW.md) and the target-rooted
+graph [`deps.json`](deps.json). The previous repository-wide queue is
+preserved unchanged at
+[`../archive/old-roadmaps/ROADMAP-before-live-closure-2026-07-25.md`](../archive/old-roadmaps/ROADMAP-before-live-closure-2026-07-25.md).
 
-- ✅ **Stage 0 boundary audit: complete.** E01--E12 now have exact
-  statements, citations, scope audits, and an explicit paper/Lean boundary
-  in `../proofs/Msverify/ExternalInputs/`. This is audit completion, not
-  full Lean certification: E01/E02 have project paper proofs; E03--E12
-  remain source-verified published inputs/context.
-- ✅ **k=2: Proved** (paper + formal document + Lean-verified
-  reduction with MS4 as explicit hypothesis). Ready for specialist
-  priority check at the user's call.
-- ✅ **Carrier layer, both regimes: Proved + externally reviewed** —
-  FC (m≥2), V1Q2 (q≥2), CAP-M1 (m=1); NEG-V1 refutation certificates
-  independently verified (caps-at-q dead at q=1, m≥2).
-- 🔶 **m=1, q=1 (the smallest open case of Conjecture 1): Q1 is
-  proved on paper; Q2 alone remains open.**  The new Q1 proof is
-  internally audited and pending external specialist review.
-- ⬜ **m=1, q≥2**: triples face needs selection (S2X refuted there —
-  exact certificates); queued after m=1, q=1.
-- ⬜ **m≥2 selection faces** (V3, F2, F3): open; deferred until m=1
-  resolves (the OM machinery is the leading candidate to transfer).
-- **General conjecture**: open; no counterexample ever (≈5,000
-  whole-instance certifications + ~10M adversarial LPs/cuts across
-  the programs; every refutation to date hit proof routes, never
-  target statements).
+## Target and selected route
 
-## The queue (one open object; Q1 is closed at paper level)
+The target is Conjecture 1 for \(k=3\), node Q2-14.
 
-### Q1 — Lemma OM assembly: CLOSED AT PAPER LEVEL
+1. The divisible case \(d_3\mid d_2\) is closed by Theorem B.
+2. In the nondivisible regime, universal joint selection (JS) is a proved
+   sufficient condition for a final-good routing.
+3. The selected route to general JS is the exhaustive split:
+   - \(m=q=1\);
+   - \(m=1,\ q\ge2\);
+   - \(m\ge2,\ q=1\);
+   - \(m\ge2,\ q\ge2\).
 
-Session 6 replaces the open Coverage statement by an enhanced-run
-score and a four-level potential.  Grouped conservation supplies four
-exact frame boundaries (prefix/internal/suffix/global), which proves
-S2X-q1 simultaneously for both source placements and all terminal
-placements.  The former engineered length-10 obstruction is an exact
-positive control for the new run upgrade, not a counterexample.
+Only the first branch currently has a conditional assembly. The other
+three are explicit open leaves with no complete assembly.
 
-PC1(d) has its own model, as round 7 required: ordinary mid exits have
-mass \(<d_2\), the designated exit has count cap one, mass \(<d_2\),
-and \(X^3=0\).  A terminal-closing group-3 thread repairs the unique
-\(\rho_2\)-potential defect at that exit.  Its two-state transition
-table covers all gap types and all terminal placements.
+## Open mathematical leaves
 
-Status and gates:
+### L1. Q2/PC2 at \(m=q=1\)
 
-- S2X-q1: **Proved on paper (internally audited; pending external
-  specialist review)**.
-- PC1(d)/REL-PC1d: **Proved on paper (internally audited; pending
-  external specialist review)**.
-- Exact S2X placement-complete gate through length 5:
-  1,893,888 cases, zero RHS/column failures; formula through length 6:
-  15,774,060 cases, zero uncovered.
-- Exact PC1d gate through length 5: 455,350 cases, zero failures;
-  formula through length 6: 5,100,250 cases, zero failures;
-  independent state recurrence through length 6: 2,594,685 cases,
-  zero invariant failures.
-- Full proof and audit:
-  `proofs/Msverify/K3/Q1/S2X.md`, `proofs/Msverify/K3/Q1/PC1D.md`,
-  `proofs/Msverify/K3/Q1/reviews/InternalAudit.md`, MANUSCRIPT §§17.5–18.
+**Exact target:** Q2-09, one possibly weaving \(s\)-to-\(t_3\) path whose
+lower-positive entries meet the exact relief inequality for **every**
+finite-cap cut simultaneously, after charging the thin exits used by
+that same path.
 
-No k=3 resolution follows: Q2 is still required.
+Known facts:
 
-### Q2 — PC2 (chain riding / covering induction)
+- Q2-01--Q2-04—the exact \((\nu,\pi)\) reformulation, all-cut relief
+  calculus, complete terminal-placement theorem, and finite-cap deficit
+  comparison—are fully graph-level Lean-verified;
+- Q2-09a is graph-level Lean-verified: every finite-cap deficit is at
+  most the number of lower-positive entries, and an integral
+  path-independent residual exists with lower \((L-1)^+\) and cap one
+  on every thin or mid arc;
+- Q2-09b is adversarially audited and graph-level Lean-verified: for a
+  fixed integral carrier, any fractional \(t_3\)-labeling in the exact
+  integer box rounds to one \(s\)-to-\(t_3\) path;
+- every positive-baseline finite-cap cut has a lower-positive entry, but
+  this does not prove that one common path can use the required entries;
+- the exact remaining issue is joint carrier selection: find an integral
+  CAP-M1 carrier whose fractional \(t_3\)-labeling fiber is nonempty;
+- the exact lower-window implications
+  \(cL-x'<\rho _2p_2-\rho _1(1-p_1)
+  \le\rho _1(p_1+p_2-1)\) on every lower-deficient arc are
+  paper-proved and graph-level Lean-verified. Deficient arcs have blue
+  mass greater than one, positive support in both blue commodities, and
+  are pairwise comparable by directed precedence. The witnessing
+  commodity/path may depend on the arc pair; no common path or carrier
+  selection follows;
+- a direct exact Farkas gate separates fractional labelled feasibility
+  from integral projection. Relaxed SAT controls refute CAP combined
+  only with the base lower/class rows, the first three progressive local
+  rows, or the older discounted support row. The base lower/class rows
+  plus the blue-excess row have bounded UNSAT support through seven
+  vertices even without separately requiring CAP, but eight-vertex runs
+  timed out and the all-DAG implication is open;
+- the abstract integral projection has an exact cut form: its only
+  genuine extra rows exclude a sole load-two mid exit across a cut with
+  \(s,t_3\) inside and \(t_1,t_2\) outside. This identifies the
+  doubled-mid bridge obstruction but does not prove boxed integrality;
+- the combined projected cut function is not submodular even on an
+  integral labelled carrier, so naive combined uncrossing is invalid;
+- the joint constraint matrix has a determinant-\(2\) minor, so naive
+  total unimodularity is not a valid proof;
+- an exact six-vertex Q2-feasible control forces all three labelled
+  marginals to move from an original \(9/10\)-branch allocation, so no
+  construction may freeze even one normalized commodity;
+- a positive-support exact instance refutes the stronger claim that
+  every carrier minimizing the number of doubled mid arcs is labelable:
+  seven carriers minimize, six label, and one does not;
+- another positive-support exact instance refutes globally minimizing
+  the full red-box distance as an every-minimizer selector: 20 carriers
+  tie, 18 label, and two do not, while all \(\Phi\)-minimum carriers in
+  that instance label;
+- a third positive-support instance refutes nearest-normalized-aggregate
+  selection even existentially: the unique carrier nearest to
+  \(p_1+p_2+p_3\) is nonlabelable, while all 27 \(\Phi\)-minimum
+  carriers label;
+- the surviving carrier leads are existence of some labelable
+  doubled-mid minimizer and, more sharply, maximizing red-box overlap
+  among those minimizers; both remain unproved;
+- bounded abstract fractional/integral-gap searches through all terminal
+  placements on seven vertices found no gap, but are evidence only;
+- the deficit-one and deficit-two shortcuts are false;
+- no constant deficit bound is assumed;
+- `nu3-ferry` and the deficit-three two-track instance are mandatory
+  positive controls.
 
-State: (ν,π)-reformulation exact; relief calculus proved; no-relief
-cuts impossible (pending the explicit placement table recorded in
-`REVIEW.md`); for **finite-cap** cuts,
-deficit ≤ km+1[t₃∈S]−1[s∈S] is proved;
-bad-cut family near-laminar (4/48 crossing pairs).
-**Session-5 refutation (falsify-first gate fired): the deficit-1
-lemma is FALSE.** Exact flow realization `nu3-ferry` (demands
-(9,8,5), m=q=1) has a cut with v₀(S)=2 — a weaving commodity-3 path
-re-enters S four times (trunk ñ_lo=3 + three ferry re-entries ñ_lo=1
-vs four mid exits, b(S)=0). Certificates:
-`research/K3/Q2/certificates/nu2-deficit2-cert.jsonl` (ordered model, exact),
-`research/K3/Q2/certificates/nu3-deficit2-flow.jsonl` (flow level, exact, audited
-primitives, exhaustive cuts, control passed). The old "max deficit 1"
-empirics were a random-sweep artifact. PC2 itself is NOT refuted: the
-same weaving π relieves the cut up to 4 times (multi-relief).
-The complete corrected record is
-`proofs/Msverify/K3/Q2/DeficitBounds.md`.
+Closing L1, after certifying its dependencies, closes only JS at
+\(m=q=1\).
 
-Closed auxiliary audit:
+### L2. JS at \(m=1,\ q\ge2\)
 
-1. The uniform deficit-one lemma is **refuted** by `nu3-ferry`.
-2. One of the historical floating-point deficit-three hits has been
-   rationalized and realized as a genuine 21-vertex DAG flow. Its
-   finite-cap cut has v₀=3, so the uniform deficit-two lemma is also
-   **refuted**.
-3. The stronger claim “no absolute constant bound exists” is
-   withdrawn. A single v₀=3 witness does not give an unbounded family;
-   the exact absolute-bound question is open and is not a prerequisite
-   for the next proof target.
+**Exact target:** Q2-11b.
 
-Remaining, precisely:
+The old S2X simultaneous-cap statement is false. No replacement
+conditional assembly is currently recorded. The first task is not to
+reuse the \(q=1\) proof automatically; it is to state and falsify a
+candidate bridge from certified carrier/path tools to the exact scoped JS
+statement.
 
-1. **Covering induction, multi-relief form**: one s→t₃ path relieving
-   every bad cut, where a weaving path may relieve a single cut
-   multiple times (entering via lower-bound arcs, net of thin-exit
-   penalties), handling non-laminar crossings and deficits beyond two
-   without assuming any unproved constant cap. The exact
-   `nu3-ferry` and deficit-three two-track instances are mandatory test
-   cases. A useful sufficient target is the per-cut structural bound
-   \(v_0(S)\le\#(\pi\text{-usable entries of }S)\), with all cuts
-   covered simultaneously by the same path.
+### L3. JS at \(m\ge2,\ q=1\)
 
-### Then (in order, unchanged gates)
-- m=1,q=1 assembly + ground rule 5 (mass validation, FRESH literature
-  sweep — Skutella group active — external review of the whole).
-- m=1, q≥2 selection; then m≥2 (V3/F2/F3), attempting OM-transfer.
+**Exact target:** Q2-11c.
 
-## Standing constraints (do not delete)
+The NEG-V1 simultaneous-cap extension is false. K43--K45 are possible
+research targets, not established prerequisites. Any chosen architecture
+must first prove an exact conditional assembly.
 
-- Policy rules 1/3/11/13/14 govern; statuses only from the approved
-  vocabulary; every new chain goes through review before assembly
-  (this session: 6/6 review rounds caught or validated something
-  real — the loop works; keep using all three channels).
-- Falsifier hygiene: maximized-margin or exact-rational certificates,
-  not fixed ε (rounds 5–6 adoption).
-- Write-up traps on file: keep the z-cancellation symbolic (F11);
-  t1-A is a coefficient fact, not a deletion rule; corner-kill via
-  F6+F7, not the unaudited demand-outflow step.
-- JS is a sufficient route to k=3, not known necessary (G6);
-  refutations of route-statements do not touch the conjecture.
-- k=3 is itself partial: the conjecture is for all k. No general-k
-  work before m=1 settles.
+### L4. JS at \(m\ge2,\ q\ge2\)
+
+**Exact target:** Q2-11d.
+
+V1Q2 is a certified carrier-cap theorem, but no audited implication from
+V1Q2 to full scoped JS is present. The missing labelled joint-selection
+content must be stated rather than inferred from capacity.
+
+## Certification gaps on the selected route
+
+These are not new mathematical conjectures, but the proof cannot be
+declared fully certified while they remain:
+
+1. **Q1:** obtain external specialist review. The full exact Lean
+   formalization of Q1-01, Q1-02, and Q1-14--Q1-24 is complete; the
+   unsent review packet is
+   [`../proofs/Msverify/K3/Q1/reviews/ExternalReviewPacket.md`](../proofs/Msverify/K3/Q1/reviews/ExternalReviewPacket.md).
+2. **Q2-10:** re-audit the conditional \(m=q=1\) assembly with its proof
+   dependencies separated from its three antecedents; formalize it after
+   Q1 and Q2 have exact interfaces.
+3. **A01--A03:** add end-to-end graph-level Lean wrappers. The generic
+   binary and four-regime logical splits already compile, but do not by
+   themselves formalize JS or the conjecture.
+
+## Sequential work order
+
+1. **Resolve Q2-09 falsify-first.** First prove or refute fractional
+   labelled feasibility from CAP-M1 and the literal lower window, using
+   the certified lower-deficit blue-overlap row without promoting its
+   bounded SMT support. Independently prove or refute integral
+   projection of the abstract fractional labelled system. Proofs of both
+   implications would suffice for Q2-09. A counterexample to either
+   abstract implication refutes only that route unless it is reconstructed
+   as a valid Q2 real-flow instance with the full literal window. The exact
+   equivalent target is existence
+   of an integral CAP-M1 carrier with a nonempty fractional
+   \(t_3\)-labeling fiber. Do not infer projection integrality from fixed-fiber
+   integrality or bounded UNSAT searches. The current tested lead is
+   existence of some carrier minimizing doubled-mid count
+   \(\Phi(N)=\sum_{a\ {\rm mid}}\max\{N(a)-1,0\}\), with the sharper
+   tie-break maximizing normalized third-flow mass on carrier support
+   and again on doubled mid arcs. The universal every-minimizer version
+   is exactly false, as is universal labelability after globally
+   minimizing the full red-box distance without the primary
+   \(\Phi\)-objective. The surviving lexicographic versions have finite
+   exact support but no all-DAG proof.
+2. **Close and audit Q2-10/Q2-11.** This establishes the smallest scoped
+   JS theorem only.
+3. **Resolve Q2-11b.**
+4. **Resolve Q2-11c.**
+5. **Resolve Q2-11d.**
+6. **Apply A03 to obtain general JS, then A02/B05 to obtain \(k=3\).**
+7. **Run the final end-to-end paper, Lean, adversarial, exact-computation,
+   literature, and external-specialist gates.**
+
+The order between steps 3--5 may change only after a new proved dependency
+or reduction justifies the change. Finishing one branch never promotes
+another.
+
+The current continuation packet is
+[`../research/K3/Q2/HANDOFF.md`](../research/K3/Q2/HANDOFF.md).
+
+## Archive boundary
+
+Do not work through the comprehensive audit sequentially. Independent
+results, alternative routes, exact refutations, and historical programs
+are indexed at [`../audits/all-results/`](../audits/all-results/).
+
+An archived statement returns to this queue only if:
+
+1. a precise live theorem cites it;
+2. its full dependency closure is reintroduced into `deps.json`; and
+3. its statement, Markdown proof, Lean scope, and adversarial status are
+   rechecked under the current hypotheses.
+
+## Required verification discipline
+
+- Mathematical proof, exact finite certificate, and computational evidence
+  remain separate statuses.
+- Every changed hypothesis invalidates downstream dependencies until
+  rechecked.
+- Every cut proof enumerates both source placements and every terminal
+  placement.
+- Every counting inference distinguishes exits, reachable exits, usable
+  exits, label-compatible exits, and capacity.
+- UV runs Python gates; Lean runs from `proofs/`.
+- No claim of \(m=q=1\), \(k=3\), or general resolution is allowed until
+  its complete root closure has all applicable checklist gates closed.

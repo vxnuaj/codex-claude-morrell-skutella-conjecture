@@ -1,5 +1,14 @@
 # Deliverable A (continued) — inventory C11–C30 and proofs/Msverify/EstablishedBounds/Proof.md items
 
+**Current-status notice (2026-07-25).** This is the retained 2026-07-23
+inventory, not the live checklist. Q2-01--Q2-04 and Q2-09a are now
+Lean-verified; fixed-carrier Q2-09b is also Lean-verified; Q2-09 remains
+open. Exact positive controls refute residual-first arbitrary selection
+and forced-arc cardinality with arbitrary tie-breaking, but not Q2.
+Continue from
+[`../../research/K3/Q2/HANDOFF.md`](../../research/K3/Q2/HANDOFF.md)
+and use [`../../REVIEW.md`](../../REVIEW.md) for live statuses.
+
 ## C11. Ultrathin identity
 
 - **Statement.** For the undiscounted bounds ($\beta=x'$):
@@ -43,12 +52,19 @@
 
 ## C14. Blocking-cut structure theorem
 
-- **Audited status: Proof sketch** (downgraded from "proved"). The derivation
+**2026-07-24 supersession:** this historical heading is retained verbatim
+for zero-loss traceability; the current classification is
+**obsolete/unformulated K31**, not a theorem.
+
+The derivation
   line mixes undefined quantities ($\mathrm{bwd}$; "used by $Q$ or $R$" prior
   to any selection; "reachability cut" unspecified) and the claimed inequality
   $\mathrm{bwd}>k(1-\rho_2/c)+e_3/c$ was never derived at the standard of
-  Part III. Related to open item F3. Downstream: narrative localization only;
-  nothing in the surviving chain cites it.
+  Part III. Because the joint selection and conclusion are also not fixed,
+  there is no proposition to retain as an open theorem; this is K31. Its
+  undefined backward-mass component is separately retired as K46.
+  Downstream: narrative localization only; nothing in the surviving chain
+  cites it.
 
 ## C15. Chain lemma
 
@@ -214,7 +230,18 @@
 
 ## C28. T4 discretionary avoidance — **Open (F5)** (no written statement exists; the audit supplies the precise required statement in research/K3/JointSelection.md).
 
+**2026-07-24 supersession:** the exact joint-reselection closure statement
+is now fixed as open K45 in
+`proofs/Msverify/K3/Core/OpenFaces.md`; no proof or exact counterexample
+is known. The historical heading is retained verbatim.
+
 ## C29. Excursion/backward-mass bound — **Open (F3)** (asserted only).
+
+**2026-07-24 supersession:** this heading is retained verbatim for
+traceability. The asserted display is preserved, but its carrier, cut
+selection, `bwd`, quantifiers, and conclusion were never defined; K46 is
+therefore classified **obsolete/unformulated**, not as a live theorem
+node.
 
 ## C30. Patch (b) three-path thin-cap flow — **Proof sketch**; its min-cut
   count is C17 (proved) but capacity-vs-usable-exit and the coverage coupling

@@ -5,9 +5,32 @@ Reference papers are in `references/`.
 
 The only authoritative global research status is
 [`docs/STATUS.md`](docs/STATUS.md), and the only live research queue is
-[`docs/ROADMAP.md`](docs/ROADMAP.md). Historical status reports and
-roadmaps are records, not instructions. `AGENTS.md` is a symlink to this
-file.
+[`docs/ROADMAP.md`](docs/ROADMAP.md). The exact selected proof closure is
+[`REVIEW.md`](REVIEW.md) together with [`docs/deps.json`](docs/deps.json).
+The comprehensive all-results audit under `audits/all-results/` and
+historical status reports/roadmaps are records, not live proof
+dependencies or instructions. `AGENTS.md` is a symlink to this file.
+
+## Current continuation checkpoint (2026-07-25)
+
+For active Q2-09 work, read
+[`research/K3/Q2/HANDOFF.md`](research/K3/Q2/HANDOFF.md) first.
+Q2-01--Q2-04 and Q2-09a are graph-level Lean-verified. Q2-09b, the
+fixed-carrier fractional-to-integral path reduction, is adversarially
+audited and graph-level Lean-verified. Q2-09 remains open:
+one must prove or refute existence of an integral CAP-M1 carrier whose
+fractional \(t_3\)-labeling fiber is nonempty. Q2-10, Q2-11,
+\(m=q=1\), \(k=3\), and Conjecture 1 are not proved.
+Exact positive controls already refute completing an arbitrary Q2-09a
+residual and using minimum forced-arc cardinality with arbitrary
+tie-breaking. A positive-support control also refutes the claim that
+every minimum-doubled-mid carrier is labelable. Existence of some
+labelable minimum carrier and the lexicographic red-box-overlap
+tie-break remain open. A second positive-support control shows why the
+order is essential: globally minimizing the full red-box distance has
+bad tied minimizers. A third positive-support control has a unique
+nonlabelable carrier nearest to \(p_1+p_2+p_3\), while all of its
+minimum-doubled-mid carriers label. None of these controls refutes Q2.
 
 ## Mathematical Research Policy (mandatory; governs every session)
 

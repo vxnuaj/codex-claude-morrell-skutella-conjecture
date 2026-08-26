@@ -1,5 +1,11 @@
 # Deliverable A — Audited theorem inventory (k=3 program)
 
+**Current-status notice (2026-07-25).** This is the retained 2026-07-23
+inventory, not the live checklist. Use
+[`../../REVIEW.md`](../../REVIEW.md) for current certification status
+and [`../../research/K3/Q2/HANDOFF.md`](../../research/K3/Q2/HANDOFF.md)
+for the active Q2-09 continuation.
+
 *Audit session 2026-07-23. Auditor: adversarial re-derivation of every claim in
 `archive/failed-proof-attempts/PROOF-K3.md` (primary) and its dependencies in `proofs/Msverify/EstablishedBounds/Proof.md`. Every status label
 below was independently re-checked; the manuscript's own labels were NOT

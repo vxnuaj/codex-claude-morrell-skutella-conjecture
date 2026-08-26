@@ -6,12 +6,20 @@ the original deliverable structure while pointing to each artifact's
 new canonical location. Current global status is
 [`../docs/STATUS.md`](../docs/STATUS.md).
 
+The canonical live proof audit is now [`../REVIEW.md`](../REVIEW.md), with
+the same 64-node target closure in [`../docs/deps.json`](../docs/deps.json).
+The current Q2-09 research checkpoint is
+[`../research/K3/Q2/HANDOFF.md`](../research/K3/Q2/HANDOFF.md).
+The former comprehensive theorem inventory and graph are preserved
+byte-for-byte in [`all-results/`](all-results/); completion of an archived
+audit stage does not imply membership in the live \(k=3\) proof.
+
 | deliverable | file(s) | contents |
 |---|---|---|
 | A — theorem inventory | `audits/global/INVENTORY.md`, `audits/global/INVENTORY-2.md` | every claim classified + audited (C1–C30, proofs/Msverify/EstablishedBounds/Proof.md items, refuted ledger) |
 | B — clean manuscript | `proofs/Msverify/K3/Core/Proof.md` | precise definitions, audited theorems, atomic proofs, open obligations only — no historical/false material |
 | C — gap report | `audits/global/GAPS.md` | 16 gaps: location, missing implication, counterexamples, downstream, local/conceptual |
-| D — dependency graph | `docs/DEPENDENCIES.md`, `docs/deps.json` | recomputed from scratch; no proved node depends on an open one |
+| D — dependency graph | `docs/DEPENDENCIES.md`, `docs/deps.json`; comprehensive predecessor under `audits/all-results/` | selected \(k=3\) route is target-rooted; independent/history nodes are isolated |
 | E — Lean project | `proofs/` | compiles clean, zero `sorry`, standard axioms only (`lake build`) |
 | F — correspondence | `archive/formalization/LEAN-CORRESPONDENCE.md` | exactly what is and is not machine-checked |
 | G — central open theorem | `research/K3/JointSelection.md` | Conjecture JS + negation + necessary/sufficient conditions + smallest open case |
@@ -36,10 +44,12 @@ new canonical location. Current global status is
    "$k=3\iff$ native no-gap" is proved only as no-gap $\Rightarrow$
    $k=3$; the reformulation-invariance claims are withdrawn (G6).
 4. **Confirmed false/open** (round 3 upheld): forced-full corollary
-   (F4), $\pi$-escape count (F2), excursion bound (F3), T4 write-out
-   (F5); plus newly found open gaps G3 (thin-cap $m=1$, $s\notin S$,
-   $\rho_2>c/2$) and G5, and a downgrade of the blocking-cut structure
-   theorem to sketch.
+   (F4), $\pi$-escape count (F2), and T4 write-out (F5); historical
+   excursion mechanism F3 is now classified more precisely as
+   obsolete/unformulated K46. Also newly found were open gaps G3
+   (thin-cap $m=1$, $s\notin S$,
+   $\rho_2>c/2$) and G5. The historical blocking-cut assertion is now
+   classified as obsolete/unformulated K31 rather than a proof sketch.
 5. **The subtraction theorem collapsed to one line** (AL.5); its
    consequences and the whole scalar window algebra are Lean-verified.
 6. **$k=3$ remains NOT proved.** All residual uncertainty is the joint
@@ -86,9 +96,22 @@ extension are closed at paper level:
 - `proofs/Msverify/K3/Q1/reviews/InternalAudit.md` is the fresh adversarial audit.
 - `proofs/Msverify/K3/Core/Proof.md` §§17.5–18 are the proof-status-clean incorporation.
 
-Status: Q1/Lemma OM is **proved on paper (internally audited; pending
-external specialist review)**.  Q2 remains open, so no m=1,q=1 or
-k=3 resolution is claimed.
+Status: Q1/Lemma OM is **proved on paper, internally audited, and exactly
+graph-level Lean-verified; pending external specialist review**.  Q2
+remains open, so no m=1,q=1 or k=3 resolution is claimed.
+
+## Stage 4 historical-program supplement (2026-07-24)
+
+The sequential H01--H29 audit is closed in
+[`proofs/Msverify/K3/Historical/`](../proofs/Msverify/K3/Historical/).
+It separates eight valid local lemmas/implications, seven exact
+counterexample groups, and fourteen retired or under-specified routes.
+The audit newly replaces H04's numerical evidence by a rational
+strict-local-minimum certificate and demotes H13/H14 from unsupported
+“false” labels to obsolete/unformulated. Lean also proves H03's relative
+generic-density step and full graph-flow versions of the H04, H06, H07,
+H16, H18, and H21 certificates. No historical route is restored to the
+live dependency graph, and no conclusion about JS or \(k=3\) changes.
 
 ## Reproduction
 
@@ -97,3 +120,6 @@ k=3 resolution is claimed.
   (exact arithmetic; ~2 min).
 - Lean: `cd proofs && lake build` (Mathlib cache downloads on
   first run).
+- Stage 4 exact certificates:
+  `uv run python
+  proofs/Msverify/K3/Historical/verification/stage4_exact.py`.

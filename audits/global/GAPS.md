@@ -9,6 +9,13 @@ unresolved dependency of that restricted assembly.  The broader gaps
 listed here remain relevant outside that restricted Q1 scope unless
 explicitly marked otherwise.
 
+**2026-07-25 Q2 update.** Q2-01--Q2-04, Q2-09a, and fixed-carrier
+Q2-09b are now graph-level Lean-verified. Q2-09 remains open at the joint
+carrier/projection step. Exact positive controls additionally refute
+arbitrary shifted-residual completion and forced-arc cardinality as a
+complete selector, without refuting Q2. The authoritative continuation packet is
+[`../../research/K3/Q2/HANDOFF.md`](../../research/K3/Q2/HANDOFF.md).
+
 Each entry: exact location; exact missing implication; why current
 assumptions do not imply it; smallest known counterexample (if any);
 downstream consequences; local vs conceptual. "REPAIRED" means the audit
@@ -45,22 +52,22 @@ incomplete.
   audit strengthened UN(3) to arbitrary dominated pairs via the automatic
   decomposition extension). proofs/Msverify/K3/Core/Proof.md Theorem LS. Local.
 
-**#G3 — Thin-cap lemma, $m=1$ absorbed, $s\notin S$ witnesses.** OPEN.
+**#G3 — Historical \(m=1\) unit-cap bundle.** SPLIT AND RESOLVED.
 - *Location:* archive/failed-proof-attempts/PROOF-K3.md "Corrected thin-cap lemma", clause "in the
   $m=1$ absorbed system ... at most one unit".
-- *Missing implication:* $\kappa_{\min}(a)\le1$ for thin $a$ when the
-  infeasibility witness has $s\notin S$.
-- *Why not implied:* $(\dagger)$ gives only
+- *Local-proof defect:* The single-cap argument gives only
   $\kappa_{\min}c<c+\rho_2(p_2(a)+\mathbf 1[t_2\in S])\le c+2\rho_2$; for
-  $\rho_2>c/2$ this permits $\kappa_{\min}=2$. This is the project's known
-  killing regime ($m=1$, $\rho_2=e_3-1$), where prior counting lemmas
-  died — heightened suspicion warranted.
-- *Counterexample:* none known (no witness cut of this shape has been
-  produced); the claim may be true with a new argument.
-- *Downstream:* the clause "no thin arc is ever forced to carry a
-  $\{P_1,P_2\}$ pairing" for $m=1$. Impact reduced by FC ($m=1$): the
-  global thin-capped system is feasible, which supersedes the per-arc cap
-  for the assembly. Local-looking, but in the hard regime.
+  $\rho_2>c/2$ it does not itself prove the \(s\notin S\) class.
+- *Thin-arc conclusion:* CAP-M1 later proves a carrier with simultaneous
+  unit caps on all thin arcs by a different Hoffman argument. Thus the
+  thin-cap conclusion is not open and is not refuted.
+- *Separate false statement:* The stronger extra unit cap on a designated
+  **mid** arc is false. The exact \((12,11,6)\) certificate has capped-arc
+  load \(8\), with \(6=d_3\le8<11=d_2\); see
+  `proofs/Msverify/K3/Core/Counterexamples.md` and the Lean theorem
+  `mid_unit_cap_infeasible`.
+- *Downstream:* forced pairing at a mid arc must be controlled by selection
+  or \(\pi\)-coverage; thin-arc caps remain available through CAP-M1.
 
 **#G4 — $(\dagger)$ strictness.** REPAIRED (restated).
 - *Location:* archive/failed-proof-attempts/PROOF-K3.md "Master inequality".
@@ -104,11 +111,15 @@ incomplete.
   support; the open joint-selection theorem does not cite it. Local to
   its own claim.
 
-**#G8 — Blocking-cut structure theorem: underived bound.** OPEN.
+**#G8 — Historical blocking-cut structure assertion.**
+OBSOLETE / UNFORMULATED.
 - *Location:* archive/failed-proof-attempts/PROOF-K3.md "Blocking-cut structure theorem — PROVED".
 - *Missing implication:* $\mathrm{bwd}>k(1-\rho_2/c)+e_3/c$ and the
   precise definitions of $\mathrm{bwd}$, "used by $Q$ or $R$",
-  "reachability cut". Downgraded to Proof sketch. Related to F3.
+  "reachability cut", the joint selection, and the exact conclusion.
+  Because no proposition was fixed, K31 retires the assertion rather than
+  retaining it as an open theorem. Its undefined backward-mass component
+  is the historical mechanism separately recorded as K46.
 
 **#G9 — $\pi$-escape count (F2).** FALSE AS ARGUED; open.
 - *Location:* archive/failed-proof-attempts/PROOF-K3.md closing appendix "$m\ge2$: the $\pi$-escape
@@ -129,17 +140,20 @@ incomplete.
   replacement structural property is found; note the audit's Lemma ASH
   gives the conclusion when all terminals are outside $S$.
 
-**#G11 — T4 discretionary avoidance (F5).** OPEN (never written).
+**#G11 — T4 discretionary avoidance (F5).** OPEN.
 - *Location:* referenced in archive/failed-proof-attempts/PROOF-K3.md assembly chains as "T4 via ...
-  discretionary avoidance".
-- *Missing implication:* the entire selection statement (see
-  research/K3/JointSelection.md for the required form). Conceptual.
+  discretionary avoidance"; exact closure statement now fixed as K45 in
+  `proofs/Msverify/K3/Core/OpenFaces.md`.
+- *Missing implication:* a proof or exact counterexample for K45.
 
-**#G12 — Excursion/backward-mass bound (F3).** OPEN (asserted only).
+**#G12 — Excursion/backward-mass mechanism (historical F3).**
+OBSOLETE / UNFORMULATED.
 - *Location:* archive/failed-proof-attempts/PROOF-K3.md closing appendix ("bounded by the outside
   lower-bound mass, which the FINAL-CAP bound caps below $k/m$").
-- *Missing implication:* any derivation; the quantities are undefined at
-  proof level. Conceptual; feeds every known route to F2.
+- *Disposition:* the carrier/cut selection, `bwd`, terminal quantifiers,
+  and exact conclusion were never defined, so there is no proposition to
+  prove or refute. The display is preserved as K46 history, with no live
+  dependency edge into exact K43/F2.
 
 **#G13 — FINAL-CAP $m\ge2$ (F1).** CLOSED BY AUDIT (pending external
 review).
@@ -173,10 +187,11 @@ central joint-selection theorem (Deliverable G), listed there.
 ## Summary counts
 
 REPAIRED by audit: G1, G2, G4 (+ G13 closed pending review).
-OPEN after audit: G3, G5, G6 (converse), G7, G8, G9 (F2), G10 (F4),
-G11 (F5), G12 (F3), G14, G16 — of which the k=3-critical set is
-**{G9/F2, G10/F4, G11/F5, G12/F3, G16}**, all faces of the single
-joint-selection theorem in research/K3/JointSelection.md.
+OPEN after audit: G3, G5, G6 (converse), G7, G9 (F2), G10 (F4),
+G11 (F5), G14, G16 — of which the k=3-critical proposition set is
+**{G9/F2, G10/F4, G11/F5, G16}**. Historical G12/F3 is preserved but
+retired as unformulated rather than counted as a theorem; G8/K31 is
+retired for the same reason.
 FALSE claims removed from the record: forced-full corollary, π-escape
 count, the "equivalence" phrasing of the final reduction.
 
@@ -202,18 +217,17 @@ count, the "equivalence" phrasing of the final reduction.
   simultaneous caps feasible) and CAP-M1 (m=1: caps 1/thin, q+1/mid
   feasible) — proofs/Msverify/K3/Core/Proof.md §12; both falsify-first tested; pending
   external review.
-- **G3 grows in stature:** the ρ2 > c/2, s∉S, t2∈S corner is now known
-  to be the SAME obstruction blocking (i) the m=1 thin-cap unit bound,
-  (ii) per-arc forced-pairing exclusion at m=1 mids, (iii) the
-  fat-capped triple count. For ρ2 ≤ c/2 all three close (Verified
-  algebraically). G3 is hereby promoted from "local-looking" to the
-  designated hard core of m=1; the smallest open band is
+- **Historical G3 corner:** the ρ2 > c/2, s∉S, t2∈S algebra is shared by
+  the failed local thin-cap proof, per-mid-arc forced-pairing exclusion,
+  and the fat-capped triple count. CAP-M1 closes the thin-arc conclusion;
+  the mid-arc unit cap is false; the remaining selection obstruction lies
+  in
   d2 ∈ (3/2·d3, 2d3).
 
-- **G3 RESOLVED AS FALSE (as a cap bound), session 3 late:** the
+- **The mid-arc unit cap is false, session 3 late:** the
   downstream adversary realized forced ñ=2 mid arcs via s∉S witnesses
   in the killing regime ((12,11,6); certs experiments/legacy/results/t1dzig-cert.jsonl).
-  The per-arc unit-cap claim is not provable — it is false. The safety
+  This does not refute thin caps. The mid-arc safety
   burden moves entirely to π-coverage/reachability (docs/ROADMAP.md O2.3).
   Also: S2X refuted for m=1 q≥2 (same certificates file); S2X's
   viable scope is q=1 only.
