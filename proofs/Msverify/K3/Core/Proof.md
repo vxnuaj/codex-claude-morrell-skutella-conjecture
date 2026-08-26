@@ -276,10 +276,15 @@ the ceiling definition. $\square$
 **Setup.** Fix $P_3$ and a single arc $a^\ast$ with a cap
 $\kappa\in\mathbb Z_{\ge0}$: the system
 $\mathcal C(\kappa):=\{n\ge n_{\mathrm{lo}},\ n_{a^\ast}\le\kappa,\
-\operatorname{div}(n)=b\}$.
+\operatorname{div}(n)=b\}$. Call this cap **compatible** when
+$n_{\mathrm{lo}}(a^\ast)\le\kappa$. Compatibility is mandatory whenever
+infeasibility is converted into a Hoffman cut: without it, the lower/upper
+box is invalid at $a^\ast$, and infeasibility may be only the local
+contradiction $n_{\mathrm{lo}}(a^\ast)>\kappa$.
 
 **Lemma M (master inequality $(\dagger)$).** Suppose $m\ge2$ (so L1 holds)
-and $\mathcal C(\kappa)$ is infeasible. Then some $S\subseteq V$ has
+the cap is compatible, and $\mathcal C(\kappa)$ is infeasible. Then some
+$S\subseteq V$ has
 $\delta^+(S)=\{a^\ast\}$ and $b(S)+n_{\mathrm{lo}}(\delta^-(S))\ge\kappa+1$,
 and every such $S$ satisfies
 $$\beta_{a^\ast}\ \ge\ (\kappa+1)c\ -\ \varepsilon e_3\ -\
@@ -289,7 +294,10 @@ where $\varepsilon:=|P_3\cap\delta^-(S)|$ obeys
 $\varepsilon\le\mathbf 1[a^\ast\in P_3]$ if $s\in S$ and
 $\varepsilon\le\mathbf 1[a^\ast\in P_3]+\mathbf 1[t_3\in S]$ if $s\notin S$;
 the inequality is strict when $n_{\mathrm{lo}}(\delta^-(S))>0$.
-*Proof.* Infeasibility with Theorem H produces $S$ with
+*Proof.* Compatibility makes the finite upper bound at $a^\ast$ at least
+the lower bound there; all other upper bounds are $+\infty$, and the lower
+bounds are nonnegative. Theorem H therefore applies. Infeasibility produces
+$S$ with
 $b(S)>u(\delta^+(S))-n_{\mathrm{lo}}(\delta^-(S))$; finiteness of
 $u(\delta^+(S))$ forces $\delta^+(S)\subseteq\{a^\ast\}$; if
 $\delta^+(S)=\emptyset$ the condition is L1's (which holds), so
@@ -327,7 +335,10 @@ feasible; i.e. a thin arc is never forced above $1+\mathbf 1[a^\ast\in P_3]$
 units.
 *Proof.* Suppose $\mathcal C(\kappa)$ infeasible, $\kappa=1+j$,
 $j:=\mathbf 1[a^\ast\in P_3]$. Thinness gives
-$\beta_{a^\ast}\le x'_{a^\ast}\le x_{a^\ast}<e_3$ (AL.5).
+$\beta_{a^\ast}\le x'_{a^\ast}\le x_{a^\ast}<e_3$ (AL.5), and AL8 gives
+$n^0_{\mathrm{lo}}(a^\ast)=0$. Since
+$0\le n_{\mathrm{lo}}(a^\ast)\le n^0_{\mathrm{lo}}(a^\ast)$, this cap is
+compatible.
 By Lemma M with the $\varepsilon$-bounds:
 *Case $s\in S$:* $\varepsilon\le j$ and
 $p_2(a^\ast)+\mathbf 1[t_2\in S]-1\le1$, so $(\dagger)$ gives
@@ -340,38 +351,70 @@ $p_2(a^\ast)+\mathbf 1[t_2\in S]\le2$, so
 $e_3>(2+j)c-(j{+}1)e_3-2\rho_2\ge4e_3+2je_3-je_3-e_3-2e_3=e_3+je_3\ge e_3$
 — contradiction. $\square$
 **Dependencies:** M, AL. **Unproved claims used:** none.
-**Scope note (audit).** The corresponding $m=1$ absorbed claim
-"$\kappa_{\min}\le1$" is **Open** for witnesses with $s\notin S$ and
-$\rho_2>c/2$ — see audits/global/GAPS.md #G3. Only the $m\ge2$ statement above and the
-$m=1$, $s\in S$ case (same computation with $\varepsilon=0$, $e_3=c$) are
-proved.
+**Scope note (superseded local route).** This single-cap computation proves
+the $m=1$, $s\in S$ witness class but not the $s\notin S$ class. The later
+CAP-M1 theorem proves simultaneous unit caps on all thin arcs by a different
+absorbed-system Hoffman argument. The `t1dzig` counterexample concerns an
+extra unit cap on a **mid** arc and does not refute the thin-cap statement;
+see `Counterexamples.md` K05.
 
-**Theorem SC (split-cap impossibility).** Let $m\ge2$, and let $a^\ast$
-satisfy $n^{\phantom{0}}_{\mathrm{hi}}(a^\ast)\le q$ (an "overflow-capped"
-arc; $n_{\mathrm{hi}}:=\lfloor(\beta+c-w)/c\rfloor^+$). If
-$\mathcal C(q)$ is infeasible with witness $S\ni s$, then a contradiction
-follows; i.e. every infeasibility witness for a $q$-cap at such an arc has
-$s\notin S$. For $m=1$ the same holds when additionally
-$a^\ast\notin P_3$.
-*Proof.* $\beta_{a^\ast}<c\,n_{\mathrm{hi}}(a^\ast)+w(a^\ast)\le qc+w(a^\ast)$
-— from $\lfloor z\rfloor>z-1$ applied to $n_{\mathrm{hi}}$ when the floor is
-active; when the $(\cdot)^+$ clips, $\beta<w-c<w\le qc+w$. Lemma M with
-$\kappa=q$, $s\in S$, $\varepsilon\le j=\mathbf 1[a^\ast\in P_3]$:
-$\beta_{a^\ast}\ge(q{+}1)c-je_3-\rho_2\bigl(p_2(a^\ast)+\mathbf 1[t_2\in S]
--1\bigr)\ge(q{+}1)c-je_3-\rho_2p_2(a^\ast)$ (the bracket is
-$\le p_2(a^\ast)$ when $t_2\notin S$; when $t_2\in S$ it is
-$p_2(a^\ast)$ exactly... both cases: bracket $\le p_2(a^\ast)+1-1$ or
-$\le p_2(a^\ast)-0-(-0)$ — explicitly: $t_2\in S$: bracket
-$=p_2(a^\ast)$; $t_2\notin S$: bracket $=p_2(a^\ast)-1<p_2(a^\ast)$).
-Combining: $qc+w(a^\ast)>(q{+}1)c-je_3-\rho_2p_2(a^\ast)$, i.e.
-$c<w(a^\ast)+\rho_2p_2(a^\ast)+je_3\le\rho_2(1-p_2)+\rho_2p_2+je_3
-=\rho_2+je_3$ (AL.2). For $j=0$: $c<\rho_2<e_3\le c$ — contradiction. For
-$j=1$, $m\ge2$: $c<\rho_2+e_3<2e_3\le c$ — contradiction. $\square$
+**Theorem SC (split-cap impossibility, $m\ge2$).** Define the discounted
+upper count
+$$n^{P_3}_{\mathrm{hi}}(a):=
+\max\!\left\{\left\lfloor
+\frac{\beta_a+c-w(a)}c\right\rfloor,0\right\}.$$
+Let $m\ge2$, and let $a^\ast$ satisfy
+$n^{P_3}_{\mathrm{hi}}(a^\ast)\le q$ (an "overflow-capped" arc). If
+$\mathcal C(q)$ has a Hoffman witness $S\ni s$, then a contradiction
+follows; hence every such witness has $s\notin S$.
+*Proof.* In both the positive-floor and zero-truncation branches,
+$$\beta_{a^\ast}<
+c\,n^{P_3}_{\mathrm{hi}}(a^\ast)+w(a^\ast)
+\le qc+w(a^\ast).$$
+For the positive-floor branch this is
+$z<\lfloor z\rfloor+1$ with
+$z=(\beta+c-w)/c$; when the maximum truncates to zero,
+$\lfloor z\rfloor\le0$ gives $z<1$ and hence $\beta<w$.
+
+Apply Lemma M with $\kappa=q$, $s\in S$, and
+$\varepsilon\le j:=\mathbf 1[a^\ast\in P_3]$. The bracket in
+$(\dagger)$ is at most $p_2(a^\ast)$: it equals $p_2(a^\ast)$ when
+$t_2\in S$ and equals $p_2(a^\ast)-1$ otherwise. Therefore
+$$
+\beta_{a^\ast}\ge
+(q+1)c-je_3-\rho_2p_2(a^\ast).
+$$
+Combining the strict upper and weak lower bounds gives
+$$
+c<w(a^\ast)+\rho_2p_2(a^\ast)+je_3
+\le \rho_2(1-p_2(a^\ast))+\rho_2p_2(a^\ast)+je_3
+=\rho_2+je_3.
+$$
+Since $0\le j\le1$, $\rho_2<e_3$, and $2e_3\le c$, the right-hand side is
+strictly below $2e_3\le c$, a contradiction. $\square$
 **Dependencies:** M, AL. **Unproved claims used:** none.
-**Interpretation.** Cap failures at overflow arcs force $s\notin S$
-witnesses (or $m=1\wedge a^\ast\in P_3$); the residual danger at such
-configurations is part of the open joint-selection problem, not silently
-discharged here.
+**Scope correction.** No $m=1$ conclusion is asserted here. The historical
+$m=1$, $a^\ast\notin P_3$ add-on invoked Lemma M outside its $m\ge2$
+hypothesis and therefore had no valid proof. Any later $m=1$ use must cite
+the absorbed cap theorem rather than SC.
+**Interpretation.** In the $m\ge2$ regime, cap failures at discounted
+overflow arcs force $s\notin S$ witnesses. The residual danger is part of
+the open joint-selection problem, not silently discharged here.
+
+**Corollary SC-A (arithmetic split lemma).** Let $n\in\mathbb Z^A$,
+let $O'\subseteq A$ satisfy $n_a\le q$ for every $a\in O'$, and let
+$R$ be an $s$--$t_2$ path. Put
+$h_a:=c(n_a-\mathbf 1_R(a))$. For every $a\in O'\cap R$,
+$h_a<e_1$. Consequently a rule of the form
+$h_a=e_1\Rightarrow a\in Q$ cannot force $Q$ through an arc of
+$O'\cap R$.
+*Proof.* For $a\in O'\cap R$, $\mathbf 1_R(a)=1$ and $n_a\le q$, so
+$$h_a=c(n_a-1)\le c(q-1)<cq=e_1,$$
+where the strict inequality uses $c>0$. The final sentence is the
+contrapositive of the displayed strict inequality. $\square$
+**Dependencies:** D0.5 only. **Unproved claims used:** none.
+**Scope.** This lemma assumes the cap $n_a\le q$ on $O'$; it does not prove
+that a construction obtains those caps.
 
 **Lemma B (single-exit bridge mass).** If $\delta^+(S)=\{a\}$ and $s\in S$
 then $x_a\ge\sum_{t_i\notin S}d_i+x(\delta^-(S))\ge\sum_{t_i\notin S}d_i$;
@@ -746,20 +789,51 @@ $$n^0_{\mathrm{lo}}(\delta^-(S))
 $k+1<-B_3+B_3+ (k+2)/m=(k{+}2)/m\le(k{+}2)/2\le k+1$ for every $k\ge0$
 — contradiction (the last comparison: $k+2\le2k+2$). $\square$
 
+**Formal verification.** `FinalCap.lean` defines the optional upper bound
+$u_a=1$ on thin arcs and $u_a=+\infty$ otherwise, proves bound
+compatibility, and verifies the extended Hoffman condition for every
+finite vertex set.  It formalizes separately: an infinite-cap exit; no
+exit (L1/L1′); nonempty all-thin exit sets; zero/nonzero incoming lower
+support; $s\in S$/$s\notin S$; and all terminal indicators.  The resulting
+declarations `finalCap_m_ge_two` and `finalCap_m_eq_one` compile without
+`sorry`.  The formal argument in fact never uses the open-regime
+inequality $\rho_2>0$ (only $\rho_2<d_3$), so it proves the explicitly
+recorded slightly stronger scope.
+
 **Dependencies:** H, L1, L1′, U, F1, F2, AL, AL8. **Assumptions:** open
 regime; DAG; fixed decomposition. **Unproved claims used:** none.
 **Downstream if false:** thin-cap construction, §10's assembly state; NOT
 the $k=2$ layer.
 
 **Corollary FC-C (thin co-location control).**
-($m=1$) Choose $\tilde n$ as in FC and $\pi$ a $t_3$-unit of $\tilde n$,
-$n=\tilde n-\mathbf 1_\pi$, and any $(Q,R)$ with
-$\mathbf 1_Q+\mathbf 1_R\le n$. Then $\mathbf 1_Q+\mathbf 1_R+\mathbf 1_\pi
-\le\tilde n\le1$ on thin arcs: NO two of $\{Q,R,\pi\}$ ever share a thin
-arc. ($m\ge2$) Choose $n$ as in FC and $(Q,R)$ dominated by $n$: $Q,R$
-never share a thin arc (but $\pi$, which is not dominated by $n$, is NOT
-controlled — this is exactly open item F2). *Proof.* Pointwise arithmetic
-from the caps. $\square$
+($m=1$) Choose $\tilde n$ as in FC.  Regard $\tilde n$ as the nonnegative
+integral multiflow with $q$ units ending at $t_1$, one at $t_2$, and one at
+$t_3$.  Integral path extraction in the DAG gives a $t_3$-path $\pi$ whose
+arcs all have positive $\tilde n$-flow.  Hence
+$n:=\tilde n-\mathbf 1_\pi\ge0$, and divergence subtraction gives
+$\operatorname{div}(n)=b$.  Apply TP to this exact residual carrier to
+obtain labelled $Q,R$ with
+$\mathbf 1_Q+\mathbf 1_R\le n$.  Therefore, arcwise,
+$$
+\mathbf 1_Q+\mathbf 1_R+\mathbf 1_\pi
+\le n+\mathbf 1_\pi=\tilde n.
+$$
+On a thin arc FC gives $\tilde n_a\le1$, so the total multiplicity of
+$Q,R,\pi$ is at most one.  In particular no pair among them shares a thin
+arc.
+
+($m\ge2$) Choose the ordinary carrier $n$ from FC and apply TP to obtain
+labelled $Q,R$ dominated by it.  On every thin arc,
+$\mathbf 1_Q+\mathbf 1_R\le n_a\le1$, so $Q,R$ cannot share that arc.
+The separately chosen $\pi$ is not dominated by this ordinary carrier and
+is therefore not controlled in this regime; that is the distinct open
+$\pi$-avoidance obligation. $\square$
+
+**Formal verification.** `FinalCap.lean` proves the full optional-upper
+Hoffman cut condition and constructs both capped carriers.
+`ThinCoLocation.lean` performs the labelled selection above, including the
+$m=1$ unit extraction and residual-divergence calculation, and proves the
+three pairwise non-sharing conclusions without `sorry`.
 
 ---
 
@@ -778,10 +852,16 @@ $x\equiv0$ on $\delta^-(S)$, and the window/bound quantities vanish as in
 Lemma U ($P_3$ likewise cannot re-enter: it would need $a$ twice by F3(a)).
 Finally $x_a=x(\delta^+(S))=\sum_id_i+x(\delta^-(S))=\sum_id_i$ by F2.
 $\square$
+`AcyclicityShield.lean` formalizes the pathwise crossing-count argument,
+its transfer through the explicit F02 decompositions, every asserted
+derived zero, and the exact exit load.
 **Dependencies:** F1, F2, F3. **Unproved claims used:** none.
 **Warning (Part XVIII.3).** With any terminal INSIDE $S$ the conclusion is
 FALSE (counterexample $s\to u\to t_2$, $S=\{s,t_2\}$); no argument below may
-cite this lemma without checking all three terminals are outside.
+cite this lemma without checking all three terminals are outside. The
+ranked graph, simple path, cut equalities, and positive re-entry are encoded
+exactly in `AcyclicityShield.lean` and written out in
+`Counterexamples.md` (K23).
 
 **Lemma DC (distinct thin exits).** Let $S\ni s$ have all exit arcs thin.
 If $t_1,t_2,t_3\notin S$ then $|\delta^+(S)|\ge4$. If exactly two terminals
@@ -792,6 +872,9 @@ outside, $|\delta^+(S)|\ge2$ when that terminal is $t_1$ or $t_2$
 ($d_1\ge d_2>d_3$).
 *Proof.* F2: $x(\delta^+(S))\ge\sum_{t_i\notin S}d_i$; thinness:
 $x(\delta^+(S))<|\delta^+(S)|\,d_3$; compare. $\square$
+`DistinctThinExits.lean` formalizes the general mass inequality and all
+three stated placement clauses.  In particular, the open-regime premise is
+used explicitly to derive $d_2>d_3$ rather than being hidden in “compare.”
 
 **Lemma CH (chain lemma, core).** Let $F=\mathbf 1_{W_1}+\mathbf 1_{W_2}+
 \mathbf 1_{W_3}$ be a sum of three directed paths in $D$. Then
@@ -800,16 +883,31 @@ $a\prec b:\iff\operatorname{head}(a)$ reaches $\operatorname{tail}(b)$ or
 $\operatorname{head}(a)=\operatorname{tail}(b)$ (equivalently: some
 directed walk traverses $a$ then $b$).
 *Proof.* (Comparability) $a,b\in Y$: the paths through $a$ (two of three)
-and through $b$ (two of three) intersect (pigeonhole $2+2>3$); a common
-path traverses both, in some order. (Antisymmetry) $a\prec b$ and
-$b\prec a$ concatenate to a closed directed walk through $a$ — impossible
-in a DAG. (Transitivity) $a\prec b\prec c$: concatenate
+and through $b$ (two of three) intersect. More explicitly, if their two
+index sets were disjoint, their union would contain four distinct elements
+of $\{1,2,3\}$, which is impossible. Thus a common simple directed path
+contains both distinct arcs; its list order puts one before the other and
+the intervening subpath proves the corresponding reachability.
+(Irreflexivity) $a\prec a$ would join the head of $a$ back to its tail;
+appending $a$ gives a directed closed walk, contradicting the topological
+rank of the DAG. Consequently $a\prec b$ and $b\prec a$ cannot both hold,
+because transitivity would give $a\prec a$. (Transitivity)
+$a\prec b\prec c$: concatenate
 $\operatorname{head}(a)\rightsquigarrow\operatorname{tail}(b)$, the arc
 $b$, and $\operatorname{head}(b)\rightsquigarrow\operatorname{tail}(c)$.
 $\square$
+`ChainLemma.lean` verifies the path-list comparability argument, the exact
+three-path support pigeonhole statement by exhaustive zero/one path-flow
+cases, rank-based irreflexivity, transitivity, and the resulting strict
+total order on the load-two arcs.
 **Note.** Only this core is proved. The pre-audit application ("$\pi$ rides
 the whole chain compatibly with all other constraints") is not a theorem
-and is not used below.
+and is not used below. CH does supply support-internal segments between
+successive load-two arcs. It does not supply a support-internal final
+segment from the last such arc to $t_3$, nor does it show that the spliced
+path can be designated as the $t_3$ unit while preserving the carrier caps
+and every labelled sharing restriction. That exact application is K26/G14
+and remains open; its later covering formulation is Q2-09.
 
 **Lemma ZS (Z-forcing, single-crossing, $s\in S$ scope).** Let
 $Z^0\subseteq A$ consist of thin arcs, and let $S$ satisfy
@@ -818,13 +916,48 @@ $b(S)+n_{\mathrm{lo}}(\delta^-(S))\le0<1$: $S$ does not certify
 infeasibility of capping $n\equiv0$ on $Z^0$.
 *Proof.* If some $t_i\notin S$: Lemma B gives $x_a\ge d_i\ge d_3$ at the
 single exit arc $a$ — contradicting thinness of $a\in Z^0$. So all
-terminals lie in $S$, whence $b(S)=0$, and a violation would need
-$n_{\mathrm{lo}}(\delta^-(S))\ge1$, i.e. some entering arc with
-$\beta+\ell>c$, hence (AL.5, $\beta\le x'$) with $x_{a'}>c$ on an entering
-arc $a'$. But F2 with all crossing demands zero gives
-$x(\delta^-(S))=x(\delta^+(S))=x_a<d_3\le c$ — contradiction. $\square$
+terminals lie in $S$, whence $b(S)=0$. If an entering arc $a'$ had
+$n^0_{\mathrm{lo},a'}\ne0$, nonnegativity and integrality would give
+$n^0_{\mathrm{lo},a'}\ge1$. AL.6 gives
+$c\,n^0_{\mathrm{lo},a'}<x_{a'}$, hence $x_{a'}>c$. On the other hand F2,
+with the source and every terminal inside, gives
+\[
+ \sum_{\delta^-(S)}x=\sum_{\delta^+(S)}x=x_a<d_3\le c.
+\]
+Every entering load is nonnegative, so $x_{a'}\le
+\sum_{\delta^-(S)}x\le c$, a contradiction. Thus every entering lower
+count is zero and the displayed Hoffman left side is exactly zero.
+$\square$
+`ZForcing.lean` verifies the demand-placement step, unique-exit mass
+identity, pointwise vanishing of every entering lower count, exact supply
+sum, and the resulting equality and strict non-violation forms.
 **Dependencies:** B, F2, AL.6. **Scope.** $s\in S$ ONLY; the
 $s\notin S$ case is **Open** (audits/global/GAPS.md #G5). Not on the critical path.
+
+**Lemma X3M (third-commodity exit mass; narrow unblockability form).**
+Let $s\in S$ and $t_3\notin S$, and suppose every arc of
+$\delta^+(S)$ is thin. Then at least two distinct arcs of
+$\delta^+(S)$ carry positive $x^3$-flow.
+*Proof.* Apply F2 to commodity three alone:
+\[
+ \sum_{a\in\delta^+(S)}x^3_a-
+ \sum_{a\in\delta^-(S)}x^3_a=d_3.
+\]
+The entering sum is nonnegative, so the outgoing $x^3$-mass is at least
+$d_3$. Delete the zero $x^3$-summands. If no positive exit remained, the
+sum would be zero. If exactly one positive exit $a$ remained, then
+\[
+ \sum_{\delta^+(S)}x^3=x^3_a\le x_a<d_3,
+\]
+where the weak inequality uses nonnegativity of the other commodity loads
+and the strict inequality is thinness. Both alternatives contradict the
+lower bound $d_3$. $\square$
+`UnblockabilityMass.lean` verifies the single-commodity cut identity, the
+zero-support reduction, and the exact cardinality bound on positive
+third-commodity exits.
+**Scope warning.** This lemma counts positive $x^3$ exits only. It says
+nothing about which exits are occupied by selected paths, whether a slot is
+label-compatible, or whether one path can cover several cuts.
 
 ---
 
@@ -849,11 +982,13 @@ statement and audits/global/GAPS.md for details).**
   unproved (the old cycle argument is FALSE, Lemma ASH's warning).
 - **(F5/T4)** discretionary triples: arcs with $n_a\ge2$,
   $n_{\mathrm{lo}}(a)\le1$ (resp. $\tilde n_a\ge3$,
-  $\tilde n_{\mathrm{lo}}(a)\le2$), $x_a<d_2+d_3$: no selection statement
-  excluding $Q\cap R\cap\pi$ there has been written or proved.
-- **(F3/excursion)** any bound on backward ($\delta^-$-directed) usage of
-  thin exits by the selected paths: asserted historically, never derived;
-  needed by every known route to F2.
+  $\tilde n_{\mathrm{lo}}(a)\le2$), $x_a<d_2+d_3$: the exact
+  joint-reselection closure is now K45 in `OpenFaces.md`; it remains open.
+- **(historical F3/excursion mechanism)** a bound on backward
+  ($\delta^-$-directed) usage of thin exits was asserted but never given
+  definitions or quantifiers. K46 retires it as unformulated rather than
+  treating it as a theorem. A future precise bound would be a new item and
+  only one possible route toward exact K43/F2.
 - The **joint** nature of the above: a simultaneous choice of
   $(n,Q,R,\pi)$ meeting all constraints at once (Part X: flow feasibility
   does not deliver labelled simultaneous paths). This is Deliverable G's
@@ -888,50 +1023,110 @@ additional gate before publication-grade claims.
 and $q\ge2$ the system
 $$\{n\in\mathbb Z^A:\ n\ge n^0_{\mathrm{lo}},\ n_a\le1\text{ on thin},\
 n_a\le q\text{ on mid},\ \operatorname{div}(n)=b\}$$
-is feasible. *Proof.* Pointwise: mid arcs have $x'+\ell\le x<d_2<2c$ so
-$n^0_{\mathrm{lo}}\le1\le q$; thin as AL8(b). Violating $S$: exits thin
-($u=1$, count $k_t$) or mid ($u=q$, count $k_m$); violation reads
-$b(S)+n^0_{\mathrm{lo}}(\delta^-(S))\ge k_t+qk_m+1$; exit mass
-$x(\delta^+(S))<k_td_3+k_md_2$.
-*Case $s\in S$* (indicators $o_i$, $B_2=qo_1+o_2$): the FC chain
-verbatim gives, in the zero-lower-bound sub-case,
-$cB_2\le x(\delta^+)<k_td_3+k_md_2$ against $B_2\ge k_t+qk_m+1$, i.e.
-$c(k_t+qk_m+1)<k_tc/m\,m\cdot\ldots$ — explicitly:
-$c(k_t{+}qk_m{+}1)<k_td_3+k_md_2\le k_tc+k_m(c{+}\rho_2)$ gives
-$q k_m+1<k_m\rho_2/c+k_t(d_3/c-1)+\ldots\le k_m\rho_2/c<k_m$, forcing
-$q<1$ — contradiction; and in the main sub-case
-$k_t+qk_m+1<x(\delta^+)/c<k_t/m+k_m(1+\rho_2/c)$, whence
-$(q-1)k_m+1<k_m\rho_2/c+k_t(1/m-1)\le k_m/m\le k_m/2$, impossible for
-$q\ge2$ (and for $k_m=0$ outright).
-*Case $s\notin S$* ($i_j$, $B_3=qi_1+i_2$): sharpened AL.6 and
-$p_1(\delta^-)\ge i_1$ give
-$k_t+qk_m+1<k_t/m+k_m(1{+}\rho_2/c)+(\rho_2i_2{+}d_3i_3)/c$, so
-$(q-1)k_m+1<(k_m{+}1)/m+1/m$; for $q\ge2$:
-$k_m+1<(k_m{+}2)/m\le(k_m{+}2)/2$, i.e. $k_m<0$ — contradiction.
-$\blacksquare$ `[AUDIT-NEW — falsified-first (588 flows incl. q≥2, zero
-violations); pending external review]`
+is feasible.
+
+*Proof.* Give thin arcs upper bound $1$, mid arcs upper bound $q$, and
+all arcs of load at least $d_2$ upper bound $+\infty$. Bounds are
+pointwise compatible: AL8 gives $n^0_{\rm lo}=0$ on thin arcs; on a mid
+arc, AL.5 and AL.6 give
+\[
+ n^0_{\rm lo}<x/c<d_2/c<2
+\]
+when the lower count is nonzero, hence its integral value is at most
+$1\le q$.
+
+It remains to check Hoffman. A cut with an infinite-capacity exit is
+automatic. For a finite nonempty cut, let $k_t,k_m$ count its thin and
+mid exits, put
+\[
+ B=b(S),\qquad L=n^0_{\rm lo}(\delta^-(S)),\qquad K=k_t+qk_m.
+\]
+Every exit has a strict load bound, so
+\[
+ x(\delta^+(S))<k_td_3+k_md_2. \tag{12.1}
+\]
+Suppose Hoffman fails. Integrality gives
+\[
+ K+1\le B+L. \tag{12.2}
+\]
+When $L>0$, sharpened AL.6 gives
+\[
+ cL<x(\delta^-(S))-\rho_1p_1(\delta^-(S)). \tag{12.3}
+\]
+
+If $s\in S$, the aggregate cut identity gives
+$cB\le x(\delta^+)-x(\delta^-)$. Combining this with (12.3), or using
+$L=0$ directly, yields
+\[
+ c(K+1)<k_td_3+k_md_2. \tag{12.4}
+\]
+Here $d_3\le c$, $d_2=c+\rho_2$, $\rho_2<c$, and $q\ge2$. Replacing
+$q$ by $2$ only decreases the left side, but even then the left side
+minus the right side is
+\[
+ k_t(c-d_3)+k_m(c-\rho_2)+c>0,
+\]
+contradicting (12.4).
+
+If $s\notin S$, then $B=-qi_1-i_2$ for the terminal-inside indicators
+$i_j$. If $L=0$, (12.2) contradicts $B\le0$. Otherwise the exact cut
+identity and $p_1(\delta^-)\ge i_1$ cancel the $\rho_1i_1$ term in
+(12.3), giving
+\[
+ c(K+1)
+ <k_td_3+k_md_2+\rho_2i_2+d_3i_3
+ \le k_td_3+k_md_2+\rho_2+d_3. \tag{12.5}
+\]
+Since $m\ge2$, $2d_3\le c$, while $\rho_2<d_3$. After again replacing
+$q$ by $2$, the left side of (12.5) minus its final right side is
+\[
+ k_t(c-d_3)+k_m(c-\rho_2)+(c-\rho_2-d_3)>0,
+\]
+a contradiction. A cut with no exit is successor-closed and is covered
+by L1's already proved cut inequality. Thus every Hoffman inequality
+holds, and integral feasibility follows. $\blacksquare$
+`SimultaneousCaps.lean` verifies the finite/infinite exit partition,
+pointwise compatibility, strict mass bound, both source placements with
+all terminal indicators, the successor-closed case, and the final
+integral carrier theorem `v1q2`.
 
 **Theorem CAP-M1 (absorbed caps, $m=1$).** For $m=1$ the system
 $$\{\tilde n\ge\tilde n_{\mathrm{lo}},\ \tilde n\le1\text{ on thin},\
 \tilde n\le q{+}1\text{ on mid},\ \operatorname{div}(\tilde n)=\tilde b\}$$
-is feasible. *Proof.* Pointwise: mid arcs have
-$\tilde n_{\mathrm{lo}}\le1\le q+1$ ($x'+\ell\le x<d_2=c{+}\rho_2<2c$).
-Violating $S$: exits thin ($u=1$) or mid ($u=q{+}1$); violation:
-$\tilde b(S)+\tilde n_{\mathrm{lo}}(\delta^-(S))\ge k_t+(q{+}1)k_m+1$.
-*Case $s\in S$* ($B=qo_1+o_2+o_3$; $d_3=c$): mass identity
-$x(\delta^+)-x(\delta^-)=cB+\rho_1o_1+\rho_2o_2\ge cB$; exits
-$x(\delta^+)<k_tc+k_m(c{+}\rho_2)$. Zero-sub-case: $B\ge k_t+(q{+}1)k_m+1$
-and $cB\le x(\delta^+)$ give $qk_m+1<k_m\rho_2/c<k_m$: $q<1$ —
-contradiction. Main sub-case: $k_t+(q{+}1)k_m+1<x(\delta^+)/c
-<k_t+k_m(1{+}\rho_2/c)$, so $qk_m+1<k_m\rho_2/c<k_m$ — same
-contradiction (and $k_m=0$ gives $1<0$).
-*Case $s\notin S$* ($B'=qi_1+i_2+i_3$): zero-sub-case impossible
-($-B'\ge1$); otherwise sharpened AL.6 and $p_1(\delta^-)\ge i_1$:
-$k_t+(q{+}1)k_m+1<k_t+k_m(1{+}\rho_2/c)+B'-B'+\rho_2i_2/c$, so
-$qk_m+1<(k_m{+}i_2)\rho_2/c<k_m+1$ — forcing $qk_m<k_m$, impossible for
-$k_m\ge1$; for $k_m=0$: $1<\rho_2/c<1$ — contradiction. $\blacksquare$
-`[AUDIT-NEW — falsified-first (t1cap: 0 violations incl. killing
-regime; zigzag attack in progress); pending external review]`
+is feasible.
+
+*Proof.* Use the same optional upper-bound construction as V1Q2, with
+mid cap $q+1$ and absorbed supply $\tilde b$. Pointwise compatibility is
+identical. For a finite nonempty cut write
+\[
+ \tilde B=\tilde b(S),\quad L=\tilde n_{\rm lo}(\delta^-(S)),\quad
+ K=k_t+(q+1)k_m.
+\]
+Now $m=1$ gives $d_3=c$, so (12.1) becomes
+\[
+ x(\delta^+)<k_tc+k_m(c+\rho_2). \tag{12.6}
+\]
+A violation again gives $K+1\le\tilde B+L$.
+
+For $s\in S$, the absorbed cut identity and (12.3) yield
+$c(K+1)<k_tc+k_m(c+\rho_2)$ (with the same direct argument when
+$L=0$). Since $q\ge1$, replacing $q+1$ by $2$ only weakens the left
+side, whose excess over the right side is
+$k_m(c-\rho_2)+c>0$.
+
+For $s\notin S$, $\tilde B=-qi_1-i_2-i_3$, so $L=0$ is impossible.
+The absorbed aggregate identity contains only residual terms
+$\rho_1i_1+\rho_2i_2$; (12.3) and
+$p_1(\delta^-)\ge i_1$ cancel the first. Hence
+\[
+ c(K+1)<k_tc+k_m(c+\rho_2)+\rho_2.
+\]
+After replacing $q+1$ by $2$, the left side exceeds the right by
+$k_m(c-\rho_2)+(c-\rho_2)>0$. The zero-exit case is the absorbed L1′
+successor-closed inequality. Hoffman therefore supplies the desired
+integral carrier. $\blacksquare$
+`SimultaneousCaps.lean` verifies the complete cut theorem `capM1_cut`
+and the resulting graph-level carrier theorem `capM1`.
 
 **Theorem NEG-V1 (refutation of the simultaneous caps at $q=1$,
 $m\ge2$).** The $q=1$ case of V1Q2's system is INFEASIBLE in general:
@@ -941,7 +1136,7 @@ $K=11,15,8,9$) and an exact rational flow such that the cut
 $S=\{$spine$\}\cup\{$terminals$\}$ has $b(S)=0$, all $K$ exits mid, and
 entering $n^0_{\mathrm{lo}}$-mass $K{+}1$ — violating Hoffman by one
 unit. Verified in exact arithmetic (`audits/2026-07-23/verification/t1zig.py`; certificates
-`experiments/legacy/results/t1zig-cert.jsonl`). **Status: False (exact certificates).**
+`experiments/legacy/results/t1zig-cert-full.jsonl`). **Status: False (exact certificates).**
 Structure of the witnesses: all terminals INSIDE $S$; the flow makes
 $K{+}1$ excursions out of $S$ re-entering on arcs with
 $x'+\ell>c$ while exiting through mid arcs just under $d_2$ — a
@@ -952,6 +1147,18 @@ be closed by "one capped carrier + Theorem TP"; the joint statement V3
 (carrier and two-path flow chosen together) is the correct target and
 remains open — empirically feasible on the zigzag witnesses and all
 corpora (t3direct's 1,647-flow record subsumes it on random corpora).
+
+A smaller self-contained certificate is now canonical. After clearing a
+common denominator it has demands
+$(346800,346800,122400)$, hence
+$m=2$, $c=244800$, $q=1$, and
+$\rho_1=\rho_2=102000$. Its violated cut has seven mid exits, eight
+entering arcs with $n^0_{\rm lo}=1$, and $b(S)=0$, so the exact Hoffman
+comparison is $8>7$. The complete 27-vertex, 41-arc flow table and formal
+derivation are in `Counterexamples.md`; `CapCounterexamples.lean` verifies
+the ranked DAG, all commodity balances, every window and cap calculation,
+and the literal nonexistence theorem `negV1_infeasible`. The refutation
+therefore no longer depends on trusting an optimization trace.
 
 **The $\rho_2>c/2$ corner, unified (m=1).** The audit's forced-pairing
 analysis shows: a mid arc $a$ can have $Q\cap R$ forced through it (cap
@@ -1011,10 +1218,20 @@ mid chain. Status:
   $s\in S$ AND downstream $s\notin S$) produced zero violations.
   Consequence: for $m=1$, $q\ge2$ the T4/triples face CANNOT be closed
   by caps; it is genuinely a selection problem there.
+  The canonical self-contained certificate now uses the smaller
+  $(12,11,6)$, $K=2$, $E=2$ witness, scaled by $150$ to integral demands
+  $(1800,1650,900)$ and integral commodity loads. Its cut has
+  $\widetilde b(S)=-1$, entering lower counts $1,2,1,2$, and two
+  S2X-capped exits, giving the literal Hoffman violation
+  $-1+6>4$. `Counterexamples.md` gives the complete 15-vertex,
+  19-arc table; `CapCounterexamples.lean` proves
+  `s2x_m1_q_ge_two_claim_is_false`.
 - **The $\rho_2>c/2$ corner is REALIZED as cap-infeasibility**
   (system PAIR1, $(12,11,6)$, $K=1$): mid arcs with FORCED
-  $\tilde n=2$ via $s\notin S$ witnesses exist. Gap G3's statement is
-  now known FALSE as a cap bound in the killing regime; per-arc
+  $\tilde n=2$ via $s\notin S$ witnesses exist. Precisely, the extra
+  **mid-arc** unit cap is false in the killing regime; this certificate
+  does not concern thin arcs, whose simultaneous unit caps are supplied by
+  CAP-M1. Per-arc
   pairing-safety at such arcs must come from $\pi$-coverage /
   $t_3$-reachability (in the realized witnesses $head(a^\ast)$ DOES
   reach $t_3$, so no forced pairing follows yet — whether forced
@@ -1093,8 +1310,9 @@ deficit-steered and fat-exit adversaries both empty at $q=1$
 (`t1dzig.py` deficit mode, `t1fat.py`) — **Computational evidence;
 not a proof.**
 
-**PC1 — partial proof (audit derivation; three of four witness classes
-closed).** Setting $m=1$; PC1 concerns $q=1$ (statements (a),(b) below
+**PC1 — historical partial proof (superseded for K40 by the audited
+replacement immediately below; retained as proof-development history).**
+Setting $m=1$; PC1 concerns $q=1$ (statements (a),(b) below
 hold for all $q\ge1$ where noted). Let $a^\ast$ be a mid arc
 ($c\le x_{a^\ast}<d_2$) and suppose the CAP-M1 system plus the extra
 cap $\tilde n_{a^\ast}\le1$ is infeasible, with Hoffman witness $W$
@@ -1162,6 +1380,213 @@ packing count or a counterexample. *(Note: `fq1.py` variant 1's
 designated cuts are crossing-shaped and produced no violation —
 weak evidence pending the targeted attack.)*
 
+### K40 audited replacement — the three preliminary PC1 witness classes
+
+This is the formal note corresponding exactly to
+`K3/Core/PC1Preliminary.lean`.  It replaces the compressed \(E(T)\)
+argument above.  It does **not** include the residual crossing class.
+
+Fix \(m=1\), a decomposed fractional flow \(x\), and a mid arc
+\(a^\ast\).  Thus \(c=d_3\) and
+\(d_2=c+\rho _2\).  Starting from the CAP-M1 upper bound, reduce only
+the cap at \(a^\ast\) from \(q+1\) to \(1\):
+\[
+ u^\ast(a)=
+ \begin{cases}
+ 1,&a=a^\ast,\\
+ 1,&a\ne a^\ast\text{ and }x_a<d_3,\\
+ q+1,&a\ne a^\ast\text{ and }d_3\le x_a<d_2,\\
+ +\infty,&\text{otherwise}.
+ \end{cases}
+\]
+A **PC1 cut witness** is a set \(W\subseteq V\) such that every exit
+has finite \(u^\ast\), \(a^\ast\in\delta^+(W)\), and the strict
+integer Hoffman inequality holds:
+\[
+ \sum_{a\in\delta^+(W)}u^\ast(a)+1
+ \le B(W)+L(W),                                      \tag{K40.1}
+\]
+where
+\[
+ B(W)=\sum_{v\in W}\widetilde b(v),\qquad
+ L(W)=\sum_{a\in\delta^-(W)}n^0_{\rm lo}(a).
+\]
+Let \(k_t\) and \(k_m\) be the numbers of thin and mid exits,
+respectively, with the designated exit included in \(k_m\).  Finiteness
+of the cut says precisely that every exit is thin or mid.  Since
+\(a^\ast\) is a mid exit, \(k_m\ge1\), and direct summation gives
+\[
+ \sum_{\delta^+(W)}u^\ast
+   =k_t+(q+1)k_m-q.                                  \tag{K40.2}
+\]
+This is the exact count convention used in every calculation below.
+
+**Theorem K40(a) (source-inside witnesses do not exist).**  For
+\(m=1\) and every \(q\ge1\), a PC1 cut witness satisfies \(s\notin W\).
+
+*Proof.*  Write
+\[
+ O=x(\delta^+(W)),\qquad I=x(\delta^-(W)).
+\]
+Every thin exit has mass \(<c\), every mid exit has mass
+\(<c+\rho _2\), and \(k_m\ge1\); hence
+\[
+ O<k_tc+k_m(c+\rho _2).                              \tag{K40.3}
+\]
+Suppose \(s\in W\).  Absorbed-carrier conservation gives
+\[
+ cB(W)\le O-I.                                       \tag{K40.4}
+\]
+If \(L(W)>0\), the sharp lower-window estimate gives
+\[
+ cL(W)<I-\rho _1\sum_{\delta^-(W)}p_1\le I.
+\]
+If \(L(W)=0\), the weaker \(cL(W)=0\le I\) suffices.  In either case,
+(K40.4) yields \(c(B+L)\le O\).  Multiplying (K40.1) by \(c>0\), then
+using (K40.2)--(K40.3), gives
+\[
+ c\bigl(k_t+(q+1)k_m-q+1\bigr)
+   <k_tc+k_m(c+\rho _2).
+\]
+After cancellation,
+\[
+ c\bigl(q(k_m-1)+1\bigr)<k_m\rho _2.                 \tag{K40.5}
+\]
+But \(q\ge1\) and \(k_m\ge1\) imply
+\[
+ q(k_m-1)+1\ge k_m,
+\]
+whereas \(\rho _2<c\).  Thus the left side of (K40.5) is at least
+\(k_mc\), strictly larger than its right side, a contradiction.
+\(\square\)
+
+**Theorem K40(b) (\(U_3\)-superset witnesses do not exist).**  Let
+\[
+ U_3=\{v:v\not\rightsquigarrow t_3\}.
+\]
+If \(\operatorname{head}(a^\ast)\in U_3\), then a PC1 cut witness
+cannot satisfy \(U_3\subseteq W\).
+
+*Proof.*  Membership \(a^\ast\in\delta^+(W)\) requires
+\(\operatorname{head}(a^\ast)\notin W\).  The two displayed
+inclusions would put the same head in \(W\).  \(\square\)
+
+For the remaining class we use the following exact entry lemma.
+
+**Lemma K40-E (zero-third-flow entry cost).**  Assume \(m=q=1\).  On
+an arc \(a\) with \(x^3_a=0\), put
+\(t=n^0_{\rm lo}(a)\).  If \(t>0\), then
+\[
+ t\le2,\qquad
+ \left(c+\frac{\rho _2}{2}\right)t<x_a.              \tag{K40.6}
+\]
+
+*Proof.*  Put \(p_i=x^i_a/d_i\).  Here
+\[
+ x'_a=c(p_1+p_2),\quad
+ x_a=(c+\rho _1)p_1+(c+\rho _2)p_2,\quad
+ \ell_a=\max\{0,\rho _2p_2-\rho _1(1-p_1)\}.
+\]
+The lower-count ceiling gives
+\[
+ t<\frac{x'_a+\ell_a}{c}.
+\]
+Since \(0\le p_1,p_2\le1\) and \(0\le\ell_a\le\rho _2<c\), the
+right-hand side is \(<3\); hence the positive integer \(t\) is at most
+two.
+
+If \(\ell_a=0\), then \(t<p_1+p_2\le2\), so \(t=1\).
+If \(\rho _2=0\), already \(x_a\ge c(p_1+p_2)>c\).  If
+\(\rho _2>0\), demand order at \(m=q=1\) gives
+\(\rho _2\le\rho _1\), and therefore
+\[
+ x_a\ge(c+\rho _2)(p_1+p_2)>c+\rho _2
+       >c+\rho _2/2.
+\]
+If \(\ell_a>0\), substitution of its positive branch into the ceiling
+inequality gives
+\[
+ ct<x_a-\rho _1.
+\]
+Because \(t\le2\) and \(\rho _2\le\rho _1\),
+\(\rho _2t/2\le\rho _1\); (K40.6) follows.  These two branches exhaust
+the maximum defining \(\ell_a\).  \(\square\)
+
+**Theorem K40(c) (\(U_3\)-subset witnesses do not exist).**  If
+\(m=q=1\), then no PC1 cut witness satisfies \(W\subseteq U_3\).
+
+*Proof.*  Suppose \(W\subseteq U_3\).  Theorem K40(a) gives
+\(s\notin W\), while \(t_3\notin U_3\) gives \(t_3\notin W\).  Let
+\[
+ i_1=\mathbf1[t_1\in W],\qquad i_2=\mathbf1[t_2\in W].
+\]
+Then
+\[
+ B(W)=-(i_1+i_2).                                    \tag{K40.7}
+\]
+Since \(U_3\) is successor-closed and commodity 3 cannot enter it,
+\(x^3_a=0\) on every \(a\in\delta^-(W)\).  At \(q=1\), (K40.1)--(K40.2)
+become
+\[
+ k_t+2k_m\le B(W)+L(W).                              \tag{K40.8}
+\]
+The left side is at least two and \(B(W)\le0\), so \(L(W)>0\).
+Summing Lemma K40-E over the entering arcs, with nonnegativity on
+zero-count arcs and strictness on at least one positive-count arc,
+gives
+\[
+ \left(c+\frac{\rho _2}{2}\right)L(W)<I.             \tag{K40.9}
+\]
+Exact aggregate-flow conservation for \(s\notin W\), together with
+(K40.7), is
+\[
+ I=O+c(i_1+i_2)+\rho _1i_1+\rho _2i_2.              \tag{K40.10}
+\]
+Equations (K40.7)--(K40.8) also give
+\[
+ L(W)\ge k_t+2k_m+i_1+i_2.                           \tag{K40.11}
+\]
+Combining (K40.3) and (K40.9)--(K40.11) would require
+\[
+ \left(c+\frac{\rho _2}{2}\right)
+   (k_t+2k_m+i_1+i_2)
+ <
+ k_tc+k_m(c+\rho _2)+c(i_1+i_2)
+   +\rho _1i_1+\rho _2i_2.                           \tag{K40.12}
+\]
+The left side minus the right side of (K40.12) is
+\[
+ \Delta(i_1,i_2)=
+ \frac{\rho _2}{2}k_t+ck_m+
+ i_1\!\left(\frac{\rho _2}{2}-\rho _1\right)
+ i_2\!\left(-\frac{\rho _2}{2}\right).
+\]
+All four terminal placements give a strictly positive lower bound:
+\[
+\begin{array}{c|c}
+(i_1,i_2)&\text{lower bound for }\Delta(i_1,i_2)\\ \hline
+(0,0)&c\\
+(1,0)&c+\rho _2/2-\rho _1>0\\
+(0,1)&c-\rho _2/2>0\\
+(1,1)&c-\rho _1>0.
+\end{array}
+\]
+Here \(k_t\ge0\), \(k_m\ge1\), \(\rho _2<c\), and \(\rho _1<c\).
+Thus (K40.12) is impossible in every placement.  \(\square\)
+
+**Consolidated K40 conclusion.**  Under \(m=q=1\),
+\(\operatorname{head}(a^\ast)\in U_3\), and the explicit path
+decompositions used above, every PC1 witness has
+\[
+ s\notin W,\qquad U_3\nsubseteq W,\qquad W\nsubseteq U_3.
+\]
+Hence only the residual crossing class remains.  In Lean these are,
+respectively, `PC1CutWitness.source_not_mem`,
+`PC1CutWitness.not_unreachableRegion_subset`,
+`PC1CutWitness.not_subset_unreachableRegion`, and the bundled theorem
+`pc1_preliminary_witness_classes`.  The later Q1/PC1D argument, not
+K40, is responsible for excluding the residual crossing class.
+
 **Internal review round on REVIEW-PACKET-2 (fresh-context agent;
 concordant with the external review, independently).** V1Q2 and CAP-M1:
 SOUND — with two improvements adopted: (i) the $k=0$ (successor-closed)
@@ -1181,13 +1606,15 @@ packet's aggregate inequalities admit $+1$-surplus violating shapes
 $\ell{>}0$/$t{\ge}2$ entries) — so NO assembly of the current per-arc
 bounds can prove S2X; yet 280,000 ordered-sequence LPs (DAG prefix
 constraints: units must exit before re-entering, fresh supply
-$\le d_i$) are ALL infeasible. **The missing S2X ingredient is an
-ordering/backward-mass lemma** (prefix-mass accounting along the
+$\le d_i$) are ALL infeasible. **The proposed missing S2X ingredient was
+an ordering/backward-mass lemma** (prefix-mass accounting along the
 topological order), and the reviewer's $+1$-surplus near-miss
-configurations are the sharpest test cases for it. This converges
-with open item F3 (excursion/backward-mass) — the same missing tool,
-now needed at $m=1$, $q=1$. S2X status: Open; designated route
-re-aimed at the ordering lemma; the packing-plus-multiplier plan of
+configurations are the sharpest test cases for it. This converged with
+the historical F3 excursion idea. K46 now records that F3 never became a
+quantified proposition and is retired; any replacement ordering lemma
+must be stated as a new item. This paragraph is also superseded by the
+later session-6 S2X proof. At this historical point S2X was open and its
+designated route was re-aimed at an ordering lemma; the packing-plus-multiplier plan of
 the previous entry is WITHDRAWN as a complete route (it cannot close
 the abstract $+1$ shapes).
 **PC1 partial proof unaffected:** its case (c) uses the branch-safe
@@ -1436,6 +1863,15 @@ Partially proved (mechanism established; general assembly open).**
 
 *Session-4 derivations; the exact reformulation and session-5
 counterexample record survived round-7 review. $m=1$, $q=1$.*
+
+**2026-07-25 supersession note.** Q2-01--Q2-04 have now been re-derived
+in a standalone rigorous note and fully graph-level Lean-verified in
+`proofs/Msverify/K3/Q2/Proof.md` and `Foundation.lean`. Those files
+supersede this compressed section. In particular, fixed-path feasibility
+quantifies **every finite-cap cut**; “bad cut” below refers only to a
+positive-baseline auxiliary discussion and is not a proved license to
+discard baseline-nonpositive cuts. Q2-03 proves a lower-positive entry,
+not that the eventual common path can use it.
 
 **Reformulation (exact).** Substituting $\nu:=\tilde n-\mathbf 1_\pi$,
 the PC2 joint system becomes: find an $s\to t_3$ path $\pi$ and an
