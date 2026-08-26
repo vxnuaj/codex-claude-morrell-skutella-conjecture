@@ -302,6 +302,10 @@ def best_frame(word, c, r1, r2, tin):
 def main():
     max_len = int(sys.argv[1]) if len(sys.argv) > 1 else 5
     formula_only = len(sys.argv) > 2 and sys.argv[2] == "formula"
+    shard_index = int(sys.argv[3]) if len(sys.argv) > 3 else 0
+    shard_count = int(sys.argv[4]) if len(sys.argv) > 4 else 1
+    if shard_count <= 0 or not 0 <= shard_index < shard_count:
+        raise ValueError("require 0 <= shard_index < shard_count")
     params = [
         (F(12), F(11), F(11)),
         (F(12), F(10), F(8)),
@@ -315,7 +319,11 @@ def main():
     column_failures = []
 
     for length in range(1, max_len + 1):
-        for raw in itertools.product(LETTERS, repeat=length):
+        for raw_index, raw in enumerate(
+            itertools.product(LETTERS, repeat=length)
+        ):
+            if raw_index % shard_count != shard_index:
+                continue
             word = list(raw)
             if sum(slot == ("O", "star") for slot in word) != 1:
                 continue
@@ -389,13 +397,20 @@ def main():
     print(
         f"checked {checked} violating PC1d "
         f"word/placement/parameter cases through length {max_len} "
-        f"({'formula only' if formula_only else 'exact columns'})"
+        f"({'coverage formula only' if formula_only else 'exact columns'}); "
+        f"word shard {shard_index}/{shard_count}"
     )
-    print(
-        f"uncovered={len(uncovered)}; "
-        f"formula failures={len(formula_failures)}; "
-        f"column failures={len(column_failures)}"
-    )
+    if formula_only:
+        print(
+            f"uncovered={len(uncovered)}; "
+            "exact Farkas formula/column checks not evaluated"
+        )
+    else:
+        print(
+            f"uncovered={len(uncovered)}; "
+            f"formula failures={len(formula_failures)}; "
+            f"column failures={len(column_failures)}"
+        )
     for item in uncovered[:10]:
         print("UNCOVERED:", item)
     for item in formula_failures[:10]:
@@ -403,8 +418,9 @@ def main():
     for item in column_failures[:10]:
         print("COLUMN:", item)
     assert not uncovered
-    assert not formula_failures
-    assert not column_failures
+    if not formula_only:
+        assert not formula_failures
+        assert not column_failures
 
 
 if __name__ == "__main__":

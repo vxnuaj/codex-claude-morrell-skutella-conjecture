@@ -3,8 +3,9 @@
 Date: 2026-07-23  
 Scope: the residual crossing-witness case of PC1 in
 [`../Core/Proof.md`](../Core/Proof.md) §12.
-Current status: **proved on paper, internally audited, pending external
-specialist review**. It is incorporated into the core proof at §18.
+Current status: **proved on paper, internally audited, and exactly
+Lean-verified; pending external specialist review**. It is incorporated
+into the core proof at §18.
 
 This file supplies the item that D16.1 could not express: the
 designated exit \(a^\ast\), its cap-one/count contribution, its
@@ -65,9 +66,13 @@ Z-REGION gives \(X^3_{a^\ast}=0\).
 Every other finite-cap exit is thin or mid: an arc above the mid
 range has infinite CAP-M1 capacity and cannot leave a finite
 Hoffman witness.  Thus its mass and count rows are exactly those
-listed above.  Entry targets and branch rows are the same ceiling
-rows used in §16; the proved range facts give \(t\le3\) and exclude
-target-3 branch B.  Entries of target zero remain as slots.
+listed above. Entry targets and branch rows are the same ceiling rows
+used in §16; the proved range facts give \(t\le3\) and exclude target-3
+branch B. In the full word, entries of target zero may remain as slots.
+In the equivalent retained word used below and in Lean, they are
+deleted: their raw target is zero, and their omitted normalized mass is
+nonnegative, so every required frame inequality is preserved in the
+needed direction.
 Lemma PRE gives every prefix row and per-commodity conservation gives
 the equalities.  Finally the integral strict Hoffman violation gives
 (2).  Every asserted model row is therefore a relaxation of a
@@ -442,3 +447,24 @@ all-length proof.  The independent audit of the model correspondence,
 terminal-thread RHS, two disjunctive state invariants, and terminal
 case table is [`reviews/InternalAudit.md`](reviews/InternalAudit.md);
 it found no substantive error.
+
+## 7. Exact Lean correspondence
+
+[`PC1Correspondence.lean`](PC1Correspondence.lean) formalizes the
+literal designated arc, exact raw cut identity, ordinary and group-3
+frame bounds, arbitrary-length two-state contradiction, CAP-M1
+comparison, extended Hoffman cut condition, and integral carrier. The
+public theorem is `pc1_q1`.
+
+Three scope checks are explicit in the formal proof:
+
+1. designated-exit uniqueness is derived from `Nodup` of the ordered
+   graph cut;
+2. the group-3 suffix begins at the actual opening block, after any
+   earlier ordinary blocks; and
+3. a failed PC1 cut is shown to contain the designated arc because
+   otherwise it would contradict the verified CAP-M1 cut condition.
+
+The zero third-commodity load of the designated arc is derived from
+path decomposition and head-unreachability. No finite campaign count is
+used in the formal proof.

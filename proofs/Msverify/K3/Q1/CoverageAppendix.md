@@ -4,9 +4,12 @@ Date: 2026-07-23
 Scope: S2X ordered model, \(m=q=1\), \(s\notin S\), all three
 terminals in \(S\).  
 Status at first writing: **candidate proof on paper**. Current status:
-proved on paper and incorporated into the placement-complete proof
-[`S2X.md`](S2X.md), with the internal audit recorded at
-[`reviews/InternalAudit.md`](reviews/InternalAudit.md).
+proved on paper, incorporated into the placement-complete proof
+[`S2X.md`](S2X.md), and exactly Lean-verified in
+[`S2XCombinatorics.lean`](S2XCombinatorics.lean) and
+[`OrderedModel.lean`](OrderedModel.lean), with the internal audit
+recorded at [`reviews/InternalAudit.md`](reviews/InternalAudit.md).
+External specialist review remains pending.
 
 This file replaces the open interleaving induction in the K3 core
 proof §17.4 by one exact certificate family and a four-level potential.

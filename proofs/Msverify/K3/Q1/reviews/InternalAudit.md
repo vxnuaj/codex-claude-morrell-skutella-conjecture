@@ -1,6 +1,8 @@
 # Adversarial review — Q1 closure candidates
 
-Date: 2026-07-23  
+Paper audit: 2026-07-23
+
+Lean correspondence audit: 2026-07-25
 Reviewed artifacts:
 
 - `../CoverageAppendix.md`
@@ -28,11 +30,12 @@ Subject to the already reviewed PRE/REL substrate and the three
 previously closed PC1 witness classes, the review supports:
 
 - S2X-q1: **proved on paper (internally audited; pending external
-  specialist review)**;
+  specialist review) and exactly Lean-verified**;
 - REL-PC1D and the residual PC1 crossing case: **proved on paper
-  (internally audited; pending external specialist review)**;
+  (internally audited; pending external specialist review) and exactly
+  Lean-verified**;
 - Lemma OM / queue item Q1: **proved on paper (internally audited;
-  pending external specialist review)**.
+  pending external specialist review) and exactly Lean-verified**.
 
 This does not prove \(m=1,q=1\), \(k=3\), or Conjecture 1.  Q2
 (the multi-relief covering induction) remains open and is still a
@@ -274,5 +277,38 @@ The dependency chain is now
 \boxed{\text{Q1 proved on paper}}\ \land\
 \boxed{\text{Q2 still open}}.
 \]
-No status above should be upgraded to externally reviewed or
-Lean-verified without those separate gates.
+No status above is upgraded to externally reviewed. The separate Lean
+gate is now closed by the exact graph-level formalization described in
+[`../Formalization.md`](../Formalization.md).
+
+## H. Lean correspondence re-audit (2026-07-25)
+
+The formal re-audit followed the proof in both directions: first from
+each graph witness to its ordered mass model, then from ordered-model
+infeasibility back through Hoffman sufficiency to an integral carrier.
+The following were checked as independent obligations rather than
+treated as notation:
+
+1. retained raw target minus exit capacity equals the literal strict
+   Hoffman cut expression;
+2. every omitted zero-target incoming arc has zero raw contribution and
+   nonnegative omitted mass;
+3. compression expands to the retained word and never creates an
+   uncharged noninitial entry run;
+4. S2X prefix, internal, global, and suffix inequalities use the correct
+   source and terminal indicators;
+5. PC1's designated letter is the original graph arc, occurs at most
+   once by `Nodup`, and carries zero group-3 mass by unreachability;
+6. the PC1 group-3 terminal thread begins at `openFirst`, not at the
+   beginning of the preceding ordinary segment;
+7. the CAP-M1 comparison forces the designated arc to leave every
+   hypothetically failed PC1 cut;
+8. lower/upper compatibility and optional infinite capacities are
+   discharged before Gale--Hoffman is invoked; and
+9. the public conjunction has exactly the S2X-q1 and PC1(d) carrier
+   conclusions and no Q2 or \(k=3\) conclusion.
+
+All nine obligations are theorem-checked for arbitrary finite lists and
+finite DAG instances. No gap was discovered. The finite Python
+campaigns remain computational evidence and were not used to close any
+implication.

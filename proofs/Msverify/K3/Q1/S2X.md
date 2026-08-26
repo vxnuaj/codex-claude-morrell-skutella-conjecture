@@ -3,8 +3,8 @@
 Date: 2026-07-23  
 Scope: D16.1, the S2X profile, \(m=q=1\), both source placements
 and all eight terminal placements.  
-Current status: **proved on paper, internally audited, pending external
-specialist review**. It is incorporated into
+Current status: **proved on paper, internally audited, and exactly
+Lean-verified; pending external specialist review**. It is incorporated into
 [`../Core/Proof.md`](../Core/Proof.md) §17.5.
 
 The proof has two components:
@@ -408,3 +408,18 @@ all-length proof. The independent audit in
 boundary RHS, the reset/suffix interpretation, all strict
 inequalities, and the mapping from full D16.1 to the grouped
 relaxation; it found no substantive error.
+
+## 8. Exact Lean correspondence
+
+[`S2XCorrespondence.lean`](S2XCorrespondence.lean) formalizes the
+graph-to-word map, every prefix/internal/global/suffix mass inequality,
+the exact raw Hoffman identity, arbitrary-length ordered-model
+infeasibility, the extended Hoffman cut condition, and the resulting
+integral carrier. The public theorem is `s2x_q1`.
+
+Zero-target incoming arcs are absent from the compressed Lean word.
+This is a proved relaxation, not a changed hypothesis: their raw
+contribution is zero, while their omitted normalized mass is
+nonnegative. The retention lemmas establish the needed inequality
+direction separately for every frame type. No finite campaign count is
+used in the formal proof.
