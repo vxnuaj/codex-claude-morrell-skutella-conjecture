@@ -9,6 +9,13 @@ review (`proofs/Msverify/K3/Q1/S2X.md`, `proofs/Msverify/K3/Q1/PC1D.md`,
 induction, remains open.  Thus Conjecture JS at \(m=1,q=1\), \(k=3\),
 and Conjecture 1 remain open.
 
+**2026-07-25 dependency-scope clarification.** Q2 is the only open
+mathematical input in the present \(m=q=1\) conditional assembly; it is
+not the only open input to general JS or \(k=3\). The selected
+target-rooted program also has separate open JS leaves for
+\(m=1,q\ge2\), \(m\ge2,q=1\), and \(m\ge2,q\ge2\). See
+[`../../proofs/Msverify/K3/Live/Proof.md`](../../proofs/Msverify/K3/Live/Proof.md).
+
 All notation is proofs/Msverify/K3/Core/Proof.md §0 (D0.1–D0.6). Fixed data: a finite DAG
 $D=(V,A)$; source $s$; terminals $t_1,t_2,t_3\ne s$; real demands
 $d_1\ge d_2\ge d_3>0$ with $d_3\nmid d_2$ (open regime — the complementary
@@ -77,6 +84,15 @@ any entering arc of a tight successor-closed set (SUB-T), nor at a
 single-exit all-terminals-outside bridge (Lemma ASH: $x_a=\sum d_i$, all
 patterns safe).
 
+**Stage-3 statement audit (2026-07-24).** The exact global propositions
+behind F2, F4, and F5 are respectively K43, K44, and K45 in
+`proofs/Msverify/K3/Core/OpenFaces.md` and its definition-only Lean
+companion. Historical F3/K46 is not a fourth theorem face: its `bwd`
+quantity, carrier/cut selection, and quantifiers were never defined, so it
+is preserved as an obsolete proof mechanism with no live dependency edge.
+K43--K45 are auxiliary targets of this proof architecture, not necessary
+conditions for the truth of JS and not an equivalent reformulation of it.
+
 ## G.4 Strongest proved sufficient conditions
 
 JS holds for $(instance,x)$ whenever any one of:
@@ -109,7 +125,8 @@ $(d_1,2k{-}1,k)$): here $n$ has value $2$ ($\tilde n$ value $3$), every
 quantity is minimal.  The session-6 Lemma OM proof closes the Q1
 selection/cap obstruction at paper level.  The only remaining
 dependency in the proved \(m=1,q=1\) assembly is Q2/PC2: a
-multi-relief \(s\)-to-\(t_3\) path covering every bad cut.  A proof or
+multi-relief \(s\)-to-\(t_3\) path satisfying the exact relief inequality
+on every finite-cap cut. A proof or
 refutation of JS restricted to $m=1$, $q=1$ would be decisive for the
 program's viability.
 
@@ -226,15 +243,35 @@ current decomposition is:
   designated-exit REL-PC1D correspondence and terminal-thread
   max-plus proof close every witness class on paper
   (`proofs/Msverify/K3/Q1/PC1D.md`).
-- **Lemma OM / Q1:** proved on paper, internally audited, pending
-  external specialist review (`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`).
-- **PC2 / Q2:** open. Its deficit-one and deficit-two lemmas are false
+- **Lemma OM / Q1:** proved on paper, internally audited, and exactly
+  graph-level Lean-verified; pending external specialist review
+  (`proofs/Msverify/K3/Q1/reviews/InternalAudit.md`).
+- **PC2 / Q2:** Q2-01--Q2-04 are fully graph-level Lean-verified; Q2-09
+  is open. Its deficit-one and deficit-two lemmas are false
   by exact graph-flow certificates. The former assertion that no
   absolute constant bound exists was unsupported and is withdrawn;
-  that separate question is open. The replacement must couple each
-  bad cut's deficit to the number of entries usable by one possibly
-  weaving \(s\)-to-\(t_3\) path. See
-  `proofs/Msverify/K3/Q2/DeficitBounds.md`.
+  that separate question is open. The replacement must select one
+  possibly weaving \(s\)-to-\(t_3\) path whose used lower-positive
+  entries, minus its thin exits, dominate every finite-cap cut's
+  baseline deficit. Q2-09a now supplies a path-independent shifted
+  residual in Lean. Q2-09b is adversarially audited and Lean-verified:
+  a fixed integral carrier with a feasible fractional \(t_3\)-unit
+  already admits one integral path. The remaining
+  existence/projection problem is stated in
+  `research/K3/Q2/HANDOFF.md`.
+  Exact residual-first positive controls show that neither an arbitrary
+  Q2-09a residual nor forced-arc cardinality with arbitrary tie-breaking
+  selects the path; unrestricted Q2 remains feasible on both controls.
+  A further positive-support control refutes the universal claim that
+  every minimum-doubled-mid carrier is labelable. The weaker existential
+  minimum-carrier claim and its lexicographic red-box-overlap tie-break
+  remain finitely supported conjectures, not proved Q2 implications.
+  A second positive-support control refutes globally minimizing the full
+  red-box distance as an every-minimizer rule; it does not refute the
+  lexicographic selector or Q2.
+  A third has a unique nonlabelable carrier nearest to the normalized
+  aggregate \(p_1+p_2+p_3\); all of its minimum-doubled-mid carriers
+  label, and Q2 remains feasible.
 
 Accordingly, the proved conditional assembly now waits on one item:
 \[

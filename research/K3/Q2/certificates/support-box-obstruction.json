@@ -1,0 +1,45 @@
+{
+  "id": "Q2-AUX-SUPPORT-BOX-01",
+  "status": "exact auxiliary refutation; Q2 itself is feasible",
+  "demands": ["13", "11", "7"],
+  "ordered_shared_subsets": [
+    [0, 1, 2],
+    [0, 1],
+    [0, 2],
+    [0, 1],
+    [0, 2],
+    [0, 1, 2]
+  ],
+  "path_weights_in_Instance_paths_order": [
+    ["0", "13", "0", "0", "0", "0", "0", "0", "0"],
+    ["0", "0", "15/2", "7/2", "0", "0", "0", "0", "0"],
+    ["0", "19/6", "0", "0", "11/3", "0", "1/6", "0", "0"]
+  ],
+  "routing_count": 729,
+  "exact_results": {
+    "unrestricted_Q2": true,
+    "Q2_with_P3_inside_positive_x3_support": false,
+    "BOX_G_carrier_with_upper_ceil_xprime_over_c": false
+  },
+  "unrestricted_Q2_witness_arc_ids": [
+    [7, 0, 19, 2, 10, 3, 16, 5, 13],
+    [7, 0, 19, 2, 10, 3, 16, 5, 17],
+    [7, 0, 19, 2, 10, 3, 16, 5, 21]
+  ],
+  "distinguishing_arc": {
+    "arc_id": 10,
+    "tail": "out2",
+    "head": "in3",
+    "total_load_x": "24",
+    "normalized_aggregate_xprime_over_c": "2",
+    "hard_lower_count": 2,
+    "commodity_3_flow": "0",
+    "unrestricted_witness_multiplicity": 3
+  },
+  "verification": "uv run python research/K3/Q2/verification/pc2_falsifier.py --instances 4 --flows 2 --exact-limit 10000",
+  "interpretation": [
+    "Graph reachability cannot be replaced by positive commodity-3 support reachability.",
+    "The experimental global BOX-G upper bound is false.",
+    "The valid Q2 witness uses fat-arc over-rounding and does not refute Q2."
+  ]
+}

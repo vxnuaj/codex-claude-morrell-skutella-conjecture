@@ -1,0 +1,56 @@
+{
+  "status": "exact positive-support obstruction to every full red-box-distance minimizer being labelable; not a Q2 counterexample",
+  "scope": "all arcs have positive aggregate flow; twenty distance minimizers include eighteen labelable and two nonlabelable carriers",
+  "positive_aggregate_support": true,
+  "instance": {
+    "name": "q2-minimum-red-box-distance-positive-support-tie-obstruction",
+    "nodes": [0, 1, 2, 3, 4, 5, 6],
+    "arcs": [
+      [0, 1],
+      [0, 2],
+      [0, 5],
+      [0, 6],
+      [1, 2],
+      [1, 3],
+      [1, 4],
+      [1, 5],
+      [2, 3],
+      [2, 4],
+      [2, 5],
+      [2, 6],
+      [3, 4],
+      [5, 6]
+    ],
+    "source": 0,
+    "terminals": [4, 5, 6],
+    "demands": [9, 8, 5]
+  },
+  "commodity": [
+    ["73/18", "89/18", "0", "0", "29/9", "1/18", "7/9", "0", "1/18", "73/9", "0", "0", "1/9", "0"],
+    ["5/9", "0", "67/9", "0", "1/18", "0", "0", "1/2", "0", "0", "1/18", "0", "0", "0"],
+    ["10/3", "0", "0", "5/3", "5/3", "0", "0", "5/3", "0", "0", "0", "5/3", "0", "5/3"]
+  ],
+  "expected_lower": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "routing_count": 168,
+  "carrier_count": 48,
+  "minimum_doubled_mid": 0,
+  "minimum_doubled_mid_carrier_count": 20,
+  "bad_minimum_doubled_mid_carrier_count": 0,
+  "distance_score_definition": "d3 * doubled_mid_count - (x3 mass on support + x3 mass on doubled mid arcs); differs from L1 distance only by the positive common factor d3 and an additive constant",
+  "minimum_distance_score_without_constant": "-20/3",
+  "minimum_distance_carrier_count": 20,
+  "labelable_minimum_distance_carrier_count": 18,
+  "bad_minimum_distance_carrier_count": 2,
+  "bad_carrier": [2, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0],
+  "bad_doubled_mid_arcs": [0],
+  "bad_decomposition": [
+    [1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+    [1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "q2_witness": [
+    [0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+    [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+  ]
+}

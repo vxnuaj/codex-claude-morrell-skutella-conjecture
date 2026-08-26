@@ -1,0 +1,47 @@
+{
+  "status": "exact positive-support obstruction to every minimum-doubled-mid carrier being labelable; not a Q2 counterexample",
+  "scope": "all arcs have positive aggregate flow; seven minimum carriers have cost one, six are labelable and one is not",
+  "positive_aggregate_support": true,
+  "instance": {
+    "name": "q2-minimum-doubled-mid-positive-support-tie-obstruction",
+    "nodes": [0, 1, 2, 3, 4, 5, 6],
+    "arcs": [
+      [0, 1],
+      [0, 3],
+      [0, 5],
+      [0, 6],
+      [1, 2],
+      [1, 3],
+      [1, 4],
+      [2, 3],
+      [2, 5],
+      [2, 6],
+      [3, 4],
+      [3, 5],
+      [3, 6],
+      [4, 5],
+      [5, 6]
+    ],
+    "source": 0,
+    "terminals": [4, 5, 6],
+    "demands": [9, 8, 5]
+  },
+  "commodity": [
+    ["9", "0", "0", "0", "2217/1696", "7839/1696", "651/212", "2217/1696", "0", "0", "1257/212", "0", "0", "0", "0"],
+    ["3017/477", "0", "799/477", "0", "3017/477", "0", "0", "6389/1908", "631/212", "0", "1586/477", "5/212", "0", "1586/477", "0"],
+    ["7057/1908", "1", "0", "575/1908", "5255/15264", "5689/1696", "0", "4895/15264", "0", "5/212", "8875/1908", "0", "5/212", "8875/1908", "8875/1908"]
+  ],
+  "expected_lower": [3, 0, 0, 0, 1, 1, 0, 0, 0, 0, 2, 0, 0, 1, 0],
+  "routing_count": 504,
+  "carrier_count": 8,
+  "minimum_doubled_mid": 1,
+  "minimum_carrier_count": 7,
+  "bad_minimum_carrier_count": 1,
+  "bad_carrier": [3, 0, 0, 0, 1, 2, 0, 0, 0, 1, 2, 0, 0, 1, 0],
+  "bad_doubled_mid_arcs": [5],
+  "q2_witness": [
+    [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0],
+    [1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1]
+  ]
+}
