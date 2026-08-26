@@ -1,7 +1,11 @@
 # New partial results on Morell–Skutella Conjecture 1
 
-**Status of these results: rigorous, modulo one published theorem (Morell–Skutella
-Theorem 4), whose exact statement we verified against the published paper.**
+**Status of these results: rigorous, with the published
+Morell–Skutella Theorem 4 and the planar/series-parallel graph-class
+theorems isolated as explicit inputs whose exact statements were
+source-verified.**  The externally certified cost/convex-hull equivalence
+is used only for comparison; the finite Conjecture 2 refutation below has
+its own direct averaging proof.
 They do not resolve Conjecture 1 in general; they resolve it exactly for $k=2$
 commodities (more generally, whenever the $k-1$ smallest demands form a
 divisibility chain) and give a nontrivial graph-independent purely additive
@@ -98,6 +102,14 @@ Lemma 2 gives $|y_a - x_a| \le e_1 + \rho_1 = d_1 = d_{\max}$. $\square$
 (Theorem A is the case $k=2$ of Theorem B. Theorem B strictly extends the
 Morell–Skutella divisible-demands case, which requires the chain to include
 $d_1$.)
+
+**Lemma R (open-regime reduction, \(k=3\)).** *If a three-commodity
+instance is a counterexample to Conjecture 1, then
+\(d_3\nmid d_2\).*
+
+*Proof.* If \(d_3\mid d_2\), the two smaller demands form the chain required
+by Theorem B, which supplies a routing inside the \(d_{\max}\) box.  This
+contradicts the definition of a counterexample. \(\square\)
 
 **Theorem C (purely additive two-sided bound for arbitrary demands).** *For
 every instance and every fractional flow $x$ there is an unsplittable flow $y$
@@ -287,6 +299,129 @@ For $k = 2$ these propositions say the "dangerous" arcs (those that *must*
 be covered by some chosen path, since $y_a = 0$ would violate the lower
 bound) always form a single chain threaded by flow paths — the geometric
 germ of Theorem A, though the proof above took the algebraic route instead.
+
+## Finite cost separation (B14--B16)
+
+Consider the seven vertices
+\[
+ \{s,u,v,w,t_1,t_2,t_3\}
+\]
+and the nine arcs
+\[
+ st_1,st_2,su,uv,ut_3,vt_1,vw,wt_2,wt_3.
+\]
+The demands are \((15,10,15)\).  The only nonzero costs are
+\(c(st_1)=2\), \(c(st_2)=3\), and \(c(ut_3)=2\).  The fractional aggregate
+loads, in the displayed arc order, are
+\[
+ (10,6,24,14,10,5,9,4,5),
+\]
+so its cost is \(2(10)+3(6)+2(10)=58\).
+
+There are exactly two source--terminal paths for each commodity:
+\[
+\begin{array}{c|c|c}
+ &\text{paid path}&\text{free path}\\ \hline
+t_1&st_1&su,uv,vt_1\\
+t_2&st_2&su,uv,vw,wt_2\\
+t_3&su,ut_3&su,uv,vw,wt_3 .
+\end{array}
+\]
+The displayed vector is a feasible fractional multiflow, not merely an
+arc vector: split commodities \(1,2,3\) between their paid and free paths
+in amounts
+\[
+ (10,5),\qquad (6,4),\qquad (10,5),
+\]
+respectively.  Each pair is nonnegative and sums to its demand.  Summing
+the six weighted path-incidence vectors gives, arc by arc,
+\[
+\begin{array}{c|ccccccccc}
+a&st_1&st_2&su&uv&ut_3&vt_1&vw&wt_2&wt_3\\ \hline
+x_a&10&6&5+4+10+5&5+4+5&10&5&4+5&4&5,
+\end{array}
+\]
+which is exactly the displayed aggregate load.  Thus flow conservation,
+the commodity values, and the aggregate identity all hold.
+
+Each paid choice costs \(30\), and every free choice costs \(0\).
+The path list is exhaustive because the outgoing arcs are respectively
+\(\{st_1,st_2,su\}\), \(\{uv,ut_3\}\), \(\{vt_1,vw\}\), and
+\(\{wt_2,wt_3\}\), while all terminals are sinks.
+
+**B14 (Goemans' cost conjecture is false).**  A routing of cost below \(60\)
+uses at most one paid path.  The four possibilities have an upper-bound
+violation of exactly \(16\):
+
+- no paid path: \(y(su)=40>24+15\);
+- only commodity 1 paid: \(y(vw)=25>9+15\);
+- only commodity 2 paid: \(y(uv)=30>14+15\);
+- only commodity 3 paid: \(y(su)=40>24+15\).
+
+Thus every routing satisfying \(y\le x+15\) costs at least \(60>58\).
+The bound \(60\) is attained when commodities 1 and 2 use their paid
+paths and commodity 3 uses its free path.  This refutes the arbitrary-cost
+upper-good routing assertion.
+
+**B15 (Morell--Skutella Conjecture 2 is false).**  Every two-sided-good
+routing is upper-good, so B14 says every such routing has cost at least
+\(60\).  If
+\[
+ x=\sum_{y\in Y}\lambda_y y,\qquad
+ \lambda_y\ge0,\qquad \sum_{y\in Y}\lambda_y=1,
+\]
+were a convex representation by two-sided-good unsplittable loads, cost
+linearity would give
+\[
+ 58=c^\mathsf Tx
+   =\sum_{y\in Y}\lambda_y c^\mathsf Ty
+   \ge\sum_{y\in Y}60\lambda_y=60,
+\]
+a contradiction.  Hence \(x\) is not in that convex hull, which directly
+refutes Conjecture 2.  The published finite convex-separation equivalence
+B15a independently identifies this convex-hull statement with the
+arbitrary-cost formulation; the project does not need B15a as a premise
+for the displayed averaging contradiction.
+
+**B16 (Conjecture 1 holds on this instance).**  With commodities 1 and 2
+paid and commodity 3 free, the integral loads are
+\[
+ (15,10,15,15,0,0,15,0,15).
+\]
+Their absolute deviations from \(x\) are
+\[
+ (5,4,9,1,10,5,6,4,10),
+\]
+all at most \(10<15\).  Hence this cost counterexample is not a
+Conjecture 1 counterexample.  Exhaustive enumeration gives four
+two-sided-good routings among the eight.
+
+The fractional commodity decomposition, all graph arcs, path-exhaustion
+arguments, eight-routing checks, costs, loads, the convex-hull
+contradiction, and the implications above are independently formalized in
+[`CostCounterexample.lean`](CostCounterexample.lean).
+
+## Necessary counterexample location (B17)
+
+Let a *counterexample* mean an instance with no routing inside the
+two-sided \(d_{\max}\) box.  The one-commodity case is immediate, and
+Theorem A excludes two commodities.  Theorem B shows that a counterexample
+must fail the chain-tail condition.  The externally certified planar and
+series-parallel results show that it must be nonplanar and outside the
+series-parallel class.
+
+For \(k=3\), Corollary D′ supplies a routing of error at most
+\(d_{\max}+d_{\min}/3\).  A counterexample has no routing of error at most
+\(d_{\max}\).  Consequently its minimum possible excess over
+\(d_{\max}\) lies in
+\[
+ (0,d_{\min}/3].
+\]
+This is an upper restriction on the excess; it does **not** say that a
+counterexample “evades” the \(d_{\min}/3\) routing.  That earlier wording
+reversed the implication and is withdrawn.  The exact logical composition,
+with the planar and series-parallel theorems supplied as explicit premises,
+is verified in [`Location.lean`](Location.lean).
 
 ## Remarks
 

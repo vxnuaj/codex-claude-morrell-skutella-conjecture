@@ -1,9 +1,10 @@
 # Established theorem compendium
 
 [`Proof.md`](Proof.md) contains the complete statements and paper
-proofs of Theorems A, B, C, D/D′, and E. Its historical Theorem F
-section has been superseded after a fresh audit found false arithmetic
-in parts (3)--(4).
+proofs of Theorems A, B, C, D/D′, E, the structural propositions,
+the exact cost separation, and the counterexample-location corollary.
+Its historical Theorem F section has been superseded after a fresh audit
+found false arithmetic in parts (3)--(4).
 
 The authoritative replacement is
 [`TheoremF.md`](TheoremF.md), with exact Lean formalization in
@@ -19,9 +20,23 @@ equivalence, and the `k=3` dichotomy lemma. Their individual statuses
 and hypotheses are stated in the proof itself and summarized in
 [`../../../docs/STATUS.md`](../../../docs/STATUS.md).
 
-The detailed K2 formalization package is
-[`../K2/`](../K2/). Among the remaining results in this compendium,
-Theorems B--E are not claimed to be Lean-verified.
+The complete Stage 2 Lean package is split by mathematical role:
+
+- [`General.lean`](General.lean): B01--B08, including full graph lifts;
+- [`SpliceEquivalence.lean`](SpliceEquivalence.lean): B09 route-language
+  and actual-DAG splice machinery;
+- [`SpliceDAG.lean`](SpliceDAG.lean): B09's honest transition DAG and exact
+  `AbstractConjecture ↔ GraphConjecture`; B09a remains open;
+- [`TheoremF.lean`](TheoremF.lean): B10/B10x/B11 and the exact B11a
+  proposition;
+- [`Structural.lean`](Structural.lean): B12--B13;
+- [`CostCounterexample.lean`](CostCounterexample.lean): B14--B16;
+- [`Location.lean`](Location.lean): B17.
+
+[`Formalization.md`](Formalization.md) gives the declaration-level
+correspondence. The older [`../K2/`](../K2/) package remains as a useful
+partial rational specialization, but it is no longer the formalization
+boundary for Theorem A.
 
 The exact statements and proof/formalization boundary for the classical
 and published inputs used here are recorded in

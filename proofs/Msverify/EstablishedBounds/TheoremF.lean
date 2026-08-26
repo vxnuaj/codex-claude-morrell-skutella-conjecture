@@ -491,6 +491,15 @@ theorem good_of_coupled_safe (hsafe : L.CoupledSafe) : L.Good :=
 
 end PeelRoundLeaf
 
+/-- B11a, the exact open premise isolated as a proposition.  Merely
+defining this proposition does not prove that it holds for the actual
+three-commodity peel-and-round construction. -/
+def UniversalCoupledFeasibility
+    {Instance Flow Leaf Arc : Type*}
+    (leafData : Instance → Flow → Leaf → PeelRoundLeaf Arc 𝕜) : Prop :=
+  ∀ (I : Instance) (x : Flow), ∃ leaf : Leaf,
+    (leafData I x leaf).CoupledSafe
+
 /-- B11, exact conditional form: global feasibility of the level-1
 constrained rounding implies a good leaf. -/
 theorem levelOne_constrained_rounding_reduction
@@ -519,6 +528,15 @@ theorem coupled_constrained_rounding_reduction
   intro I x
   obtain ⟨leaf, hs⟩ := hfeasible I x
   exact ⟨leaf, (leafData I x leaf).good_of_coupled_safe hs⟩
+
+/-- B11 restated directly from the named B11a premise. -/
+theorem good_leaf_of_universalCoupledFeasibility
+    {Instance Flow Leaf Arc : Type*}
+    (leafData : Instance → Flow → Leaf → PeelRoundLeaf Arc 𝕜)
+    (hfeasible : UniversalCoupledFeasibility leafData) :
+    ∀ (I : Instance) (x : Flow), ∃ leaf : Leaf,
+      (leafData I x leaf).Good :=
+  coupled_constrained_rounding_reduction leafData hfeasible
 
 namespace OriginalTextCounterexamples
 

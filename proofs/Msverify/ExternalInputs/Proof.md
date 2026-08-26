@@ -125,6 +125,46 @@ No acyclicity is needed. Integrality does require integral capacities; the
 real-capacity max/min equality alone would not supply the integer flow used
 by TP.
 
+### Exact Lean correspondence and formal audit
+
+The theorem
+`ExternalInputs.integralSTFlow_iff_cut` formalizes the displayed
+equivalence, with finite types \(V,A\), endpoint maps
+`tail head : A → V`, hypotheses \(s\ne t\), \(0\le r\), and
+\(0\le c_a\), and integer-valued arc functions. No acyclicity, simplicity,
+or prohibition on parallel or antiparallel arcs occurs in its statement.
+
+The Lean proof expands every step of the augmenting-path argument:
+
+1. `FeasibleBelow` is a finite set because each arc value lies in the
+   finite integer interval \([0,c_a]\). The zero flow belongs to it, so a
+   member maximizing source divergence exists.
+2. Residual reachability is the reflexive-transitive closure of the exact
+   forward/backward residual relation. `FiniteRelation.lean` proves cycle
+   erasure for an arbitrary relation chain: the resulting list has no
+   repeated vertex and retains both endpoints and every retained
+   consecutive relation.
+3. `augment_simple_residual_chain` inducts on that simple list. It records
+   the support changed by the suffix. Since the first vertex does not occur
+   in the suffix, the first residual arc was not changed by the suffix;
+   its original residual inequality therefore supplies the required
+   capacity bound. The divergence calculation is performed at every
+   vertex, including either orientation of every backward copy.
+4. If \(t\) is not reachable, every original arc leaving the reachable set
+   is saturated and every original arc entering it carries zero. The
+   crossing identity then identifies the current flow value with that
+   cut's capacity.
+5. If the maximum value below \(r\) were smaller than \(r\), residual
+   reachability of \(t\) would contradict maximality, while
+   non-reachability would contradict the assumed cut lower bound. Hence
+   the selected value is exactly \(r\).
+
+The converse theorem `stCutCondition_of_flow` uses the crossing identity
+and the four terminal-membership contributions explicitly. An axiom-footprint
+audit of the final equivalence reports only Mathlib's standard
+`propext`, `Classical.choice`, and `Quot.sound`; there is no project axiom
+or admitted proposition.
+
 ## E02. Gale--Hoffman integral bounded transshipment
 
 ### Exact finite-upper statement
@@ -264,6 +304,33 @@ its finite inequality true. The finite theorem gives a feasible integral
 transshipment, which also satisfies the original infinite bounds.
 \(\square\)
 
+For the standing hypotheses \(0\le\ell\le u\), one explicit choice used by
+the Lean proof is
+
+\[
+M=\sum_{v\in V}|b(v)|+\sum_{a\in A}\ell_a.        \tag{E02.4}
+\]
+
+Indeed, if an infinite-upper arc leaves \(S\), the replaced outgoing
+capacity is at least \(M\): that arc contributes \(M\), and every other
+finite replacement is nonnegative. Moreover
+
+\[
+b(S)\le\sum_{v\in S}|b(v)|
+     \le\sum_{v\in V}|b(v)|,
+\qquad
+\ell(\delta^-(S))\le\sum_{a\in A}\ell_a.
+\]
+
+Consequently
+\[
+u_M(\delta^+(S))-\ell(\delta^-(S))
+\ge M-\sum_{a\in A}\ell_a
+=\sum_{v\in V}|b(v)|
+\ge b(S),
+\]
+which verifies every cut made finite by (E02.4).
+
 ### Source and adversarial scope check
 
 The precise source is Schrijver, *Combinatorial Optimization: Polyhedra and
@@ -277,6 +344,37 @@ The sign conversion, both placements of the new vertex \(r\), the
 checked explicitly. The earlier repository citation to a
 “Corollary 12.2a-type derivation” was imprecise and is superseded by the
 exact citation above.
+
+### Exact Lean correspondence and formal audit
+
+`ExternalInputs.boundedTransshipment_iff_cutCondition` proves the exact
+finite-upper equivalence. Its sufficiency proof is expanded in
+`Shared/IntegralTransshipment.lean`:
+
+1. subtracting the lower-bound function replaces \(b\) by
+   \(b-\operatorname{div}\ell\) and capacities by \(u-\ell\);
+2. the auxiliary graph has two fresh vertices, one source arc and one sink
+   arc for every original vertex, and all original residual-capacity arcs;
+3. for an arbitrary auxiliary cut \(W\), Lean defines
+   \(S=\{v:v\in W\}\) and proves the complete capacity identity containing
+   original crossings, positive shifted balance outside \(S\), and negative
+   shifted balance inside \(S\);
+4. E01 supplies a flow of the total positive shifted balance; divergence
+   at both fresh vertices and equality-from-sums prove that every auxiliary
+   source and sink arc is saturated individually;
+5. conservation at each original vertex then gives the shifted divergence,
+   and adding \(\ell\) produces the requested bounded transshipment.
+
+For infinite uppers, `ExtendedUpper` is `Option ℤ`, with `none` representing
+\(+\infty\). `ExtendedHoffmanCutCondition` makes a cut automatic precisely
+when an infinite-upper arc leaves it.
+`extendedBoundedTransshipment_iff_cut` proves both directions and implements
+the explicit replacement (E02.4). Thus the formal statement covers the
+finite theorem and the stated \(+\infty\) extension, not merely a finite
+surrogate.
+
+An axiom-footprint audit of the finite and extended equivalences reports
+only `propext`, `Classical.choice`, and `Quot.sound`.
 
 ## E03. Morell--Skutella Theorem 4
 
@@ -614,8 +712,8 @@ vector and are orthogonal to the directed single-source DAG conjecture.
 
 ## Final boundary verdict
 
-- E01 and E02 are proved self-containedly above and used as classical
-  inputs. Their full Lean sufficiency proofs remain absent.
+- E01 and E02 are proved self-containedly above and fully Lean-verified,
+  including E02's \(+\infty\)-upper extension.
 - E03 is the only published nonclassical theorem on which the repository's
   established new bounds logically depend.
 - E04--E12 are context, exclusions, or conditional consequences. They are

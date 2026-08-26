@@ -5,17 +5,18 @@ This module does not install any external theorem as an axiom.
 
 It formalizes:
 * the exact finite bounded-transshipment and cut predicates for E02;
-* necessity of the E02 cut inequalities;
-* the exact integer s-t decision predicates for E01 and their necessity;
-* E01 sufficiency conditional on an explicit E02 sufficiency hypothesis;
+* necessity and sufficiency of the finite E02 cut inequalities;
+* the exact integer s-t decision predicates for E01 and both directions
+  of integral max-flow/min-cut;
+* the separate reduction of E01 to an explicit E02 sufficiency hypothesis;
 * statement interfaces for E03 (MS4) and E10 (Liu--Reis);
 * reusable conclusion predicates for the remaining published bounds.
 
-Definitions named `GaleHoffmanSufficiency`, `MorellSkutella4`, and
-`LiuReisStatement` are propositions. Defining a proposition does not prove
-it. See Formalization.md.
+`GaleHoffmanSufficiency` is a proposition proved below by
+`galeHoffmanSufficiency`. `MorellSkutella4` and `LiuReisStatement` remain
+uninhabited proposition interfaces. See Formalization.md.
 -/
-import Msverify.Shared.DirectedCuts
+import Msverify.Shared.IntegralTransshipment
 
 namespace Msverify.ExternalInputs
 
@@ -67,14 +68,35 @@ theorem boundedTransshipment_implies_cutCondition
           ∑ a ∈ inCut tail head S, ell a :=
       sub_le_sub hout hin
 
-/-- The unproved sufficiency half of finite E02, exposed as a proposition
-for a fixed finite directed multigraph. No inhabitant is declared here. -/
+/-- The sufficiency half of finite E02 as a proposition for a fixed finite
+directed multigraph. `galeHoffmanSufficiency` below proves it. -/
 def GaleHoffmanSufficiency : Prop :=
   ∀ (ell upper : A → ℤ) (b : V → ℤ),
     (∀ a, 0 ≤ ell a ∧ ell a ≤ upper a) →
     (∑ v, b v) = 0 →
     HoffmanCutCondition tail head ell upper b →
     ∃ n : A → ℤ, BoundedTransshipment tail head ell upper b n
+
+/-- Unconditional finite-upper Gale--Hoffman sufficiency. -/
+theorem galeHoffmanSufficiency : GaleHoffmanSufficiency tail head := by
+  intro ell upper b hbounds hsum hcut
+  obtain ⟨flow, hflowBounds, hflowDiv⟩ :=
+    boundedTransshipment_of_cut tail head
+      (fun a => (hbounds a).2) hsum hcut
+  exact ⟨flow, hflowBounds, hflowDiv⟩
+
+/-- Exact finite-upper E02 equivalence. -/
+theorem boundedTransshipment_iff_cutCondition
+    {ell upper : A → ℤ} {b : V → ℤ}
+    (hbounds : ∀ a, 0 ≤ ell a ∧ ell a ≤ upper a)
+    (hsum : (∑ v, b v) = 0) :
+    (∃ flow : A → ℤ,
+      BoundedTransshipment tail head ell upper b flow) ↔
+        HoffmanCutCondition tail head ell upper b := by
+  constructor
+  · rintro ⟨flow, hflow⟩
+    exact boundedTransshipment_implies_cutCondition tail head hflow
+  · exact galeHoffmanSufficiency tail head ell upper b hbounds hsum
 
 /-- Divergence vector for an integral s-t flow of value `r`. -/
 def stBalance (s t : V) (r : ℤ) (v : V) : ℤ :=
@@ -155,8 +177,55 @@ theorem hoffmanCutCondition_of_stCutCondition
       simpa [hs, ht] using hneg
     · simpa [hs, ht] using hnonneg
 
+omit [Fintype V] in
+/-- The two endpoint-balance notations agree when the terminals are
+distinct. -/
+theorem endpointBalance_eq_stBalance
+    {s t : V} (hst : s ≠ t) (r : ℤ) (v : V) :
+    endpointBalance s t r v = stBalance s t r v := by
+  unfold endpointBalance stBalance
+  by_cases hvs : v = s
+  · subst v
+    simp [hst]
+  · by_cases hvt : v = t
+    · subst v
+      simp [hvs]
+    · simp [hvs, hvt]
+
+/-- Unconditional integral max-flow sufficiency.  The proof in
+`Shared.IntegralMaxFlow` chooses a maximum member of the finite capacity
+box, augments along a simple residual chain when possible, and otherwise
+extracts a saturated residual-reachability cut. -/
+theorem stFlow_of_cut
+    {s t : V} {r : ℤ} {capacity : A → ℤ}
+    (hst : s ≠ t) (hr : 0 ≤ r) (hcap : ∀ a, 0 ≤ capacity a)
+    (hcut : STCutCondition tail head s t r capacity) :
+    ∃ flow : A → ℤ, IntegralSTFlow tail head s t r capacity flow := by
+  classical
+  obtain ⟨flow, hbound, hdiv⟩ :=
+    integralSTFlow_of_cut tail head hst hr hcap hcut
+  refine ⟨flow, hbound, ?_⟩
+  intro v
+  rw [hdiv]
+  exact endpointBalance_eq_stBalance hst r v
+
+/-- **E01, exact decision form.** For distinct terminals, nonnegative
+integer target and capacities, the cut inequalities are equivalent to an
+integral flow of exactly that value. -/
+theorem integralSTFlow_iff_cut
+    {s t : V} {r : ℤ} {capacity : A → ℤ}
+    (hst : s ≠ t) (hr : 0 ≤ r) (hcap : ∀ a, 0 ≤ capacity a) :
+    (∃ flow : A → ℤ,
+      IntegralSTFlow tail head s t r capacity flow) ↔
+        STCutCondition tail head s t r capacity := by
+  constructor
+  · rintro ⟨flow, hflow⟩
+    exact stCutCondition_of_flow tail head hst hflow
+  · exact stFlow_of_cut tail head hst hr hcap
+
 /-- E01 sufficiency derived from an *explicit* E02 sufficiency hypothesis.
-This theorem is conditional and therefore is not a Lean proof of E01. -/
+This remains useful as a dependency reduction, but E01 no longer depends
+on it: `stFlow_of_cut` is unconditional. -/
 theorem stFlow_of_galeHoffman
     {s t : V} {r : ℤ} {capacity : A → ℤ}
     (hGH : GaleHoffmanSufficiency tail head)
